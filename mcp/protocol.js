@@ -1,6 +1,6 @@
 import { tools } from './contract.js'
 import { json,body } from './auth.js'
-export const serviceVersion='0.4.0'
+export const serviceVersion='0.5.0'
 const versions=['2025-11-25','2025-06-18','2025-03-26']
 const envelope=(id,result)=>json({jsonrpc:'2.0',id,result})
 const error=(id,code,message,status=200)=>json({jsonrpc:'2.0',id,error:{code,message}},status)
@@ -20,6 +20,11 @@ export async function protocol(request,bridge) {
     const {name,arguments:args={}}=m.params||{}
     if(!tools.some(t=>t.name===name)||!args||typeof args!=='object'||Array.isArray(args))return error(id,-32602,'Unknown tool or invalid arguments')
     try {
+      if(name==='set_words'||name==='add_words'){
+        const limit=name==='add_words'?100:300,mots=args.mots;
+        if(!Array.isArray(mots)||!mots.length||mots.length>limit||mots.some(w=>!w||typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');
+        if(name==='add_words'&&args.complementaires!==undefined&&typeof args.complementaires!=='boolean')throw Error('Option complementaires invalide');
+      }
       if(name==='generate_grid'){
         if(!Number.isInteger(args.colonnes)||!Number.isInteger(args.lignes)||args.colonnes<3||args.colonnes>30||args.lignes<3||args.lignes>30)throw Error('Dimensions invalides');
         if(args.mots_complementaires!==undefined&&typeof args.mots_complementaires!=='boolean')throw Error('Option mots_complementaires invalide');
