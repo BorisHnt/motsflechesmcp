@@ -1,6 +1,6 @@
 import { tools } from './contract.js'
 import { json,body } from './auth.js'
-export const serviceVersion='0.5.0'
+export const serviceVersion='0.6.0'
 const versions=['2025-11-25','2025-06-18','2025-03-26']
 const envelope=(id,result)=>json({jsonrpc:'2.0',id,result})
 const error=(id,code,message,status=200)=>json({jsonrpc:'2.0',id,error:{code,message}},status)
