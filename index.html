@@ -1,17 +1,31 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mots fléchés</title><style>
 *{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:14px system-ui}header{border-bottom:1px solid #ddd;padding:20px 5%;display:flex;align-items:center;justify-content:space-between}h1{font-size:17px;margin:0}main{max-width:1100px;margin:auto;padding:36px 20px;text-align:center}.bar{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}button,.upload{font:inherit;background:white;border:1px solid #222;padding:10px 15px;cursor:pointer}button.primary{background:#111;color:#fff}button:disabled{opacity:.35;cursor:not-allowed}input[type=file]{display:none}p{color:#666;line-height:1.6}.hint{font-size:12px}#status{min-height:24px}.wrap{overflow:auto;margin:35px auto}.grid{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));width:max-content;margin:auto;border-top:1px solid;border-left:1px solid}.cell{width:var(--cell);height:var(--cell);border-right:1px solid;border-bottom:1px solid;display:flex;justify-content:center;align-items:center;font-size:20px}.empty{background:#222}.clue{background:#eee;position:relative;font-size:9px;line-height:1.1;padding:3px;overflow:hidden;overflow-wrap:anywhere}.arrow{font-size:15px;font-weight:bold;position:absolute;bottom:0;right:2px}.letter{font-weight:600}.solution .answer{visibility:visible}.answer{visibility:hidden}.legend{max-width:700px;margin:20px auto;text-align:left}details{text-align:left;max-width:700px;margin:30px auto}textarea{width:100%;height:100px;border:1px solid #ccc;padding:10px}@media print{header,.bar,details,.hint,#status,.legend{display:none!important}main{padding:0}.wrap{overflow:visible;margin:0}.grid{--cell:min(8mm,calc(180mm / var(--cols)))!important}.cell{font-size:10pt}.clue{font-size:5pt}.arrow{font-size:9pt}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{margin:12mm}}
 
-/* The bold rules separate adjacent letters that belong to distinct answers. */
-.cell{position:relative}.clue{padding:0;display:flex;flex-direction:column;align-items:stretch;justify-content:stretch;overflow:visible;background:#e7e7e7}.clue-part{position:relative;display:flex;flex:1;align-items:center;justify-content:center;text-align:center;padding:2px 3px 11px;min-height:0;min-width:0;overflow:hidden;font-size:clamp(7px,calc(var(--cell)*.155),12px);line-height:1.04;overflow-wrap:anywhere}.clue-part+.clue-part{border-top:1px solid #444}.clue-part.long{font-size:clamp(6px,calc(var(--cell)*.115),9px)}.clue-part .direction{position:absolute;bottom:0;right:3px;font-size:clamp(10px,calc(var(--cell)*.23),16px);font-weight:800;line-height:1;color:#171717}.clue-part.filler{background:#eeeeee}.entry-arrow{position:absolute;font-size:clamp(9px,calc(var(--cell)*.24),16px);line-height:1;font-weight:800;color:#111;z-index:2;pointer-events:none;background:#fff}.from-left{left:1px;top:50%;transform:translateY(-50%)}.from-right{right:1px;top:50%;transform:translateY(-50%)}.from-top{top:0;left:50%;transform:translateX(-50%)}.from-bottom{bottom:0;left:50%;transform:translateX(-50%)}.bar-right{border-right:3px solid #222}.bar-bottom{border-bottom:3px solid #222}.options{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}.options label{display:flex;align-items:center;gap:5px}.metrics{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;color:#444;margin-top:12px}.metrics span{border:1px solid #ddd;padding:5px 8px;font-size:12px}.grid .empty{background:#222}.letter .answer{font-size:clamp(13px,calc(var(--cell)*.35),25px)}@media print{.options,.metrics{display:none!important}.grid{--cell:min(18mm,calc(180mm / var(--cols,10)))!important}.clue-part{font-size:clamp(4pt,calc(var(--cell)*.15),8pt);padding:1px 2px 8px}.clue-part.long{font-size:clamp(3pt,calc(var(--cell)*.115),6pt)}.clue-part .direction,.entry-arrow{font-size:clamp(6pt,calc(var(--cell)*.22),12pt)}.letter .answer{font-size:clamp(8pt,calc(var(--cell)*.32),16pt)}} 
-
-/* Deux départs issus du même côté restent lisibles. */
-.entry-arrow.pair-first.from-left,.entry-arrow.pair-first.from-right{top:29%}
-.entry-arrow.pair-second.from-left,.entry-arrow.pair-second.from-right{top:70%}
-.entry-arrow.pair-first.from-top,.entry-arrow.pair-first.from-bottom{left:29%}
-.entry-arrow.pair-second.from-top,.entry-arrow.pair-second.from-bottom{left:70%}
+/* Newspaper-style clues: each definition has exactly one boundary arrow. */
+.cell{position:relative}
+.clue{padding:0;display:flex;flex-direction:column;align-items:stretch;justify-content:stretch;overflow:visible;background:#f0f0f0}
+.clue.split-columns{flex-direction:row}
+.clue-part{position:relative;display:flex;flex:1 1 0;align-items:center;justify-content:center;text-align:center;padding:calc(var(--cell)*.035);min-height:0;min-width:0;overflow:hidden;font-size:calc(var(--cell)*var(--clue-scale,.155));line-height:1.04;cursor:default}
+.clue-part+.clue-part{border-top:1px solid #444}
+.split-columns .clue-part+.clue-part{border-top:0;border-left:1px solid #444}
+.clue-text{display:block;width:100%;min-width:0;overflow-wrap:normal;word-break:normal;hyphens:auto}
+.clue-part:focus-visible{outline:2px solid #307f99;outline-offset:-2px}
+.clue-part.active-clue{background:#d9edf1}
+.letter.active-word{background:#e8f4f6}
+.entry-arrow{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;color:#111;z-index:2}
+.entry-arrow.active-arrow{color:#176b84}
+.bar-right{border-right:3px solid #222}
+.bar-bottom{border-bottom:3px solid #222}
+.options{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}
+.options label{display:flex;align-items:center;gap:5px}
+.metrics{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;color:#444;margin-top:12px}
+.metrics span{border:1px solid #ddd;padding:5px 8px;font-size:12px}
+.grid .empty{background:#222}
+.letter .answer{font-size:clamp(13px,calc(var(--cell)*.35),25px)}
+@media print{.options,.metrics{display:none!important}.grid{--cell:min(18mm,calc(180mm / var(--cols,10)))!important}.letter .answer{font-size:clamp(8pt,calc(var(--cell)*.32),16pt)}.clue-part.active-clue{background:#f0f0f0}.letter.active-word{background:white}.entry-arrow.active-arrow{color:#111}}
 .crossing-good{color:#176739;border-color:#a6caae!important;background:#f4faf5}
 .crossing-warn{color:#8e5016;border-color:#d6b895!important;background:#fff9ef}
-</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><script id="generator-source" type="text/plain">
+</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création · v3.1</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><script id="generator-source" type="text/plain">
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
   {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
@@ -1693,33 +1707,103 @@ async function generateGrid({allowFiller=$('#fillers').checked,budgetMs=Number($
   }finally{generating=false;$('#generate').disabled=false;$('#generate').textContent='Générer'}
 }
 $('#generate').onclick=()=>generateGrid().catch(err=>status.textContent=err.message);
+// A split is determined by the actual exits, not by the generator's insertion order.
+function clueLayout(items){
+  if(items.length<2)return {columns:false,items:[...items]};
+  const [a,b]=items,side=e=>e==='left'||e==='right';
+  const columns=a.exit===b.exit?!side(a.exit):side(a.exit)&&side(b.exit);
+  const priority=columns?{left:0,up:1,down:1,right:2}:{up:0,left:1,right:1,down:2};
+  const bent=i=>i.dir==='h'?i.exit!=='right':i.exit!=='down';
+  return {columns,items:[...items].sort((a,b)=>priority[a.exit]-priority[b.exit]||Number(bent(b))-Number(bent(a)))};
+}
+function clueAnchor(layout,item,index){
+  if(layout.items.length<2)return 50;
+  const side=item.exit==='left'||item.exit==='right';
+  return (layout.columns?!side:side)?(index===0?25:75):50;
+}
+function arrowPath(exit,dir,anchor){
+  // Start exactly on the common edge, then turn inside the first letter.
+  // The final segment always points in the answer's reading direction.
+  const a=anchor;
+  if(exit==='right')return dir==='h'?[[0,a],[18,a]]:[[0,a],[12,a],[12,a+16]];
+  if(exit==='left')return [[100,a],[88,a],[88,a+16]];
+  if(exit==='down')return dir==='v'?[[a,0],[a,18]]:[[a,0],[a,12],[a+16,12]];
+  if(exit==='up')return [[a,100],[a,88],[a+16,88]];
+  throw Error('Sortie de flèche inconnue');
+}
+function makeArrow(item,anchor){
+  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('class','entry-arrow');svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('aria-hidden','true');
+  const points=arrowPath(item.exit,item.dir,anchor),tip=points[points.length-1],prev=points[points.length-2];
+  const dx=Math.sign(tip[0]-prev[0]),dy=Math.sign(tip[1]-prev[1]),base=[tip[0]-dx*8,tip[1]-dy*8];
+  const line=document.createElementNS(ns,'polyline');line.setAttribute('points',points.slice(0,-1).concat([base]).map(p=>p.join(',')).join(' '));
+  line.setAttribute('fill','none');line.setAttribute('stroke','currentColor');line.setAttribute('stroke-width','2.4');line.setAttribute('stroke-linejoin','round');line.setAttribute('stroke-linecap','square');
+  const head=document.createElementNS(ns,'polygon');head.setAttribute('points',[tip,[base[0]-dy*4.5,base[1]+dx*4.5],[base[0]+dy*4.5,base[1]-dx*4.5]].map(p=>p.join(',')).join(' '));head.setAttribute('fill','currentColor');
+  svg.append(line,head);return svg;
+}
+function fitClues(){
+  // Use proportional text sizes so the print layout scales along with the cells.
+  for(const part of grid.querySelectorAll('.clue-part')){
+    const t=part.firstElementChild;if(!part.clientWidth||!part.clientHeight)continue;
+    const style=getComputedStyle(part),maxHeight=part.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+    let scale=.16;
+    t.style.overflowWrap='normal';
+    for(;scale>=.055;scale-=.005){
+      part.style.setProperty('--clue-scale',scale.toFixed(3));
+      if(t.scrollWidth<=t.clientWidth+1&&t.scrollHeight<=maxHeight+1)break;
+    }
+    if(scale<.055){
+      // Long unbreakable terms may need an emergency line break; never silently truncate.
+      t.style.overflowWrap='anywhere';
+      for(scale=.10;scale>=.035;scale-=.005){
+        part.style.setProperty('--clue-scale',scale.toFixed(3));
+        if(t.scrollHeight<=maxHeight+1)break;
+      }
+    }
+  }
+}
 function render(g){
   lastGrid=g;grid.innerHTML='';grid.className='grid';const cols=g.width;
   grid.style.setProperty('--cols',cols);grid.style.setProperty('--cell',Math.max(32,Math.min(76,Math.floor(850/cols)))+'px');
-  const opposite={right:'left',left:'right',down:'top',up:'bottom'};
+  const nodes=new Map(),links=[],highlights=new Map();
   for(let y=0;y<g.height;y++)for(let x=0;x<g.width;x++){
-    let c=g.cells.get(x+','+y),el=document.createElement('div');el.className='cell '+(!c?'empty':c.type);
+    const pos=x+','+y,c=g.cells.get(pos),el=document.createElement('div');el.className='cell '+(!c?'empty':c.type);nodes.set(pos,el);
     if(c?.type==='letter'){
       let a=document.createElement('span');a.className='answer';a.textContent=c.char;el.append(a);
       const right=g.cells.get((x+1)+','+y),below=g.cells.get(x+','+(y+1));
       if(right?.type==='letter'&&(!c.words.h||c.words.h!==right.words.h))el.classList.add('bar-right');
       if(below?.type==='letter'&&(!c.words.v||c.words.v!==below.words.v))el.classList.add('bar-bottom');
-      for(const start of c.starts){const t=document.createElement('span');const same=c.starts.filter(a=>a.exit===start.exit);t.className='entry-arrow from-'+opposite[start.exit]+(same.length>1?(same.indexOf(start)===0?' pair-first':' pair-second'):'');t.textContent=start.arrow;t.title='Départ du mot '+(start.dir==='h'?'horizontal':'vertical');el.append(t)}
     }
     if(c?.type==='clue'){
-      for(let item of c.items){
-        const part=document.createElement('div');part.className='clue-part'+(item.text.length>34?' long':'')+(item.filler?' filler':'');part.title=item.text;
-        if(c.items.length===2&&item.text.length>25)part.classList.add('long');
-        const t=document.createElement('span');t.textContent=item.text;const arrow=document.createElement('span');arrow.className='direction';arrow.textContent=item.arrow;part.append(t,arrow);el.append(part)
-      }
+      const layout=clueLayout(c.items);if(layout.columns)el.classList.add('split-columns');
+      layout.items.forEach((item,index)=>{
+        const part=document.createElement('div');part.className='clue-part';part.title=item.text;part.tabIndex=0;
+        part.setAttribute('aria-label',item.text+' — '+(item.dir==='h'?'horizontal':'vertical')+', '+item.length+' lettres');
+        const t=document.createElement('span');t.className='clue-text';t.textContent=item.text;part.append(t);el.append(part);
+        links.push({part,item,anchor:clueAnchor(layout,item,index)});
+      });
     }
     grid.append(el);
   }
+  for(const {part,item,anchor} of links){
+    const first=nodes.get(item.start);if(!first)continue;
+    const arrow=makeArrow(item,anchor);first.append(arrow);
+    const [x,y]=item.start.split(',').map(Number),horizontal=item.dir==='h';
+    const answerCells=Array.from({length:item.length},(_,i)=>nodes.get((x+(horizontal?i:0))+','+(y+(horizontal?0:i)))).filter(Boolean);
+    let hovered=false,focused=false,active=false;
+    const highlight=()=>{const on=hovered||focused;if(on===active)return;active=on;part.classList.toggle('active-clue',on);arrow.classList.toggle('active-arrow',on);for(const n of answerCells){const count=(highlights.get(n)||0)+(on?1:-1);highlights.set(n,count);n.classList.toggle('active-word',count>0)}};
+    part.addEventListener('pointerenter',()=>{hovered=true;highlight()});
+    part.addEventListener('pointerleave',()=>{hovered=false;highlight()});
+    part.addEventListener('focus',()=>{focused=true;highlight()});
+    part.addEventListener('blur',()=>{focused=false;highlight()});
+  }
+  fitClues();
   show=false;$('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;
   const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s) · '+st.crossingCoverage+' % de lettres croisées'+(st.strict?' · grille intégralement croisée':' · grille partiellement croisée');
   const metrics=$('#metrics');metrics.replaceChildren();for(const [t,className] of [[g.placed.length+' mots',''],[st.theme+' du thème',''],[st.fillers+' de complément',''],[st.crossings+'/'+st.letters+' lettres croisées',st.uncrossed===0?'crossing-good':'crossing-warn'],[st.components+' ensemble(s)',st.components===1?'crossing-good':'crossing-warn'],[st.separationBars+' séparateur(s)',st.separationBars===0?'crossing-good':'crossing-warn'],[st.bentArrows+' flèches coudées',''],[st.doubleClues+' cases doubles',''],[st.restarts+' recherches','']]){const el=document.createElement('span');el.textContent=t;if(className)el.className=className;metrics.append(el)}
   $('#unplaced').textContent=(g.pending.length?'Mots importés non utilisés : '+g.pending.map(x=>x.word).join(', '):'Tous les mots importés ont été utilisés.')+(st.fillers?' · Compléments : '+g.placed.filter(w=>w.filler).map(w=>w.word).join(', '):'');
 }
+window.addEventListener('resize',fitClues);window.addEventListener('beforeprint',fitClues);window.addEventListener('afterprint',fitClues);
 $('#solution').onclick=()=>{show=!show;grid.classList.toggle('solution',show);$('#solution').textContent=show?'Masquer le corrigé':'Afficher le corrigé'};$('#print').onclick=()=>window.print();
 const mcpOrigin='https://mots-fleches-mcp.boris-hanicotte.workers.dev';let socket=null;
 $('#mcp-connect').onclick=async()=>{const key=$('#mcp-key').value;if(!key){$('#mcp-status').textContent='Saisis la clé propriétaire.';return}try{const r=await fetch(mcpOrigin+'/pair',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key})});const result=await r.json();if(!r.ok)throw Error(result.error||'Connexion refusée');$('#mcp-key').value='';if(socket)socket.close();socket=new WebSocket(mcpOrigin.replace('https:','wss:')+'/bridge',['motsfleches.v1',result.token]);socket.onopen=()=>$('#mcp-status').textContent='Connecté';socket.onclose=()=>$('#mcp-status').textContent='Déconnecté';socket.onerror=()=>$('#mcp-status').textContent='Erreur de connexion';socket.onmessage=async e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.type!=='command')return;try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),moteur:'3.0',options:{mots_complementaires:$('#fillers').checked,duree_ms:Number($('#search-time').value)},reserve_complementaire:entries($('#custom-fillers')).map(x=>({mot:x.word,definition:x.clue})),grille:lastGrid?{statistiques:lastGrid.stats,cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_complementaires:lastGrid.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){if(generating)throw Error('Génération en cours');const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>300||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;lastSignature=null;grid.innerHTML='';$('#metrics').replaceChildren();$('#unplaced').textContent='';savePreferences();$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='add_words'){
