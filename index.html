@@ -5,7 +5,7 @@
 .cell{position:relative}
 .clue{padding:0;display:flex;flex-direction:column;align-items:stretch;justify-content:stretch;overflow:visible;background:#f0f0f0}
 .clue.split-columns{flex-direction:row}
-.clue-part{position:relative;display:flex;flex:1 1 0;align-items:center;justify-content:center;text-align:center;padding:calc(var(--cell)*.035);min-height:0;min-width:0;overflow:hidden;font-size:calc(var(--cell)*var(--clue-scale,.155));line-height:1.04;cursor:default}
+.clue-part{position:relative;display:flex;flex:1 1 0;align-items:center;justify-content:center;text-align:center;padding:calc(var(--cell)*.035);min-height:0;min-width:0;overflow:hidden;font-size:calc(var(--cell)*var(--clue-scale,.15));line-height:1.04;cursor:default}
 .clue-part+.clue-part{border-top:1px solid #444}
 .split-columns .clue-part+.clue-part{border-top:0;border-left:1px solid #444}
 .clue-text{display:block;width:100%;min-width:0;overflow-wrap:normal;word-break:normal;hyphens:auto}
@@ -21,11 +21,11 @@
 .metrics{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;color:#444;margin-top:12px}
 .metrics span{border:1px solid #ddd;padding:5px 8px;font-size:12px}
 .grid .empty{background:#222}
-.letter .answer{font-size:clamp(13px,calc(var(--cell)*.35),25px)}
+.letter .answer{font-size:clamp(10px,calc(var(--cell)*.33),22px)}
 @media print{.options,.metrics{display:none!important}.grid{--cell:min(18mm,calc(180mm / var(--cols,10)))!important}.letter .answer{font-size:clamp(8pt,calc(var(--cell)*.32),16pt)}.clue-part.active-clue{background:#f0f0f0}.letter.active-word{background:white}.entry-arrow.active-arrow{color:#111}}
 .crossing-good{color:#176739;border-color:#a6caae!important;background:#f4faf5}
 .crossing-warn{color:#8e5016;border-color:#d6b895!important;background:#fff9ef}
-</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création · v3.2</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille. La connexion reprend automatiquement après un rechargement, pendant 24 h maximum dans cet onglet.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><script id="generator-source" type="text/plain">
+</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création · v3.3</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille. La connexion reprend automatiquement après un rechargement, pendant 24 h maximum dans cet onglet.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><script id="generator-source" type="text/plain">
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
   {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
@@ -1760,7 +1760,7 @@ function fitClues(){
   for(const part of grid.querySelectorAll('.clue-part')){
     const t=part.firstElementChild;if(!part.clientWidth||!part.clientHeight)continue;
     const style=getComputedStyle(part),maxHeight=part.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
-    let scale=.16;
+    let scale=.15;
     t.style.overflowWrap='normal';
     for(;scale>=.055;scale-=.005){
       part.style.setProperty('--clue-scale',scale.toFixed(3));
@@ -1778,7 +1778,7 @@ function fitClues(){
 }
 function render(g){
   lastGrid=g;grid.innerHTML='';grid.className='grid';const cols=g.width;
-  grid.style.setProperty('--cols',cols);grid.style.setProperty('--cell',Math.max(32,Math.min(76,Math.floor(850/cols)))+'px');
+  grid.style.setProperty('--cols',cols);grid.style.setProperty('--cell',Math.max(30,Math.min(64,Math.floor(740/cols)))+'px');
   const nodes=new Map(),links=[],highlights=new Map();
   for(let y=0;y<g.height;y++)for(let x=0;x<g.width;x++){
     const pos=x+','+y,c=g.cells.get(pos),el=document.createElement('div');el.className='cell '+(!c?'empty':c.type);nodes.set(pos,el);
