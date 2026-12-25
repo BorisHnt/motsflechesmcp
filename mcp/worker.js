@@ -67,10 +67,11 @@ export class StudioBridge extends DurableObject {
     if(!selected)throw Error(s.length>1?'Several studio tabs connected; specify studio_id from studio_status':'Site offline; open the crossword site and connect MCP')
     if([...this.pending.values()].some(p=>p.ws===selected.ws))throw Error('Studio busy; wait for its current command')
     const id=crypto.randomUUID(),{studio_id,...parameters}=args
+    const timeout=name==='generate_grid'?18000:8000
     return new Promise((resolve,reject)=>{
-      const timer=setTimeout(()=>{this.pending.delete(id);reject(Error('Studio did not acknowledge; inspect the project before retrying'))},8000)
+      const timer=setTimeout(()=>{this.pending.delete(id);reject(Error('Studio did not acknowledge; inspect the project before retrying'))},timeout)
       this.pending.set(id,{ws:selected.ws,resolve,reject,timer})
-      try{selected.ws.send(JSON.stringify({type:'command',id,name,args:parameters,deadline:Date.now()+7000}))}
+      try{selected.ws.send(JSON.stringify({type:'command',id,name,args:parameters,deadline:Date.now()+timeout-1000}))}
       catch(e){clearTimeout(timer);this.pending.delete(id);reject(Error('Studio disconnected'))}
     })
   }
