@@ -30,7 +30,7 @@ export class StudioBridge extends DurableObject {
     const pair=new WebSocketPair(),client=pair[0],server=pair[1]
     this.ctx.acceptWebSocket(server)
     const id=crypto.randomUUID()
-    server.serializeAttachment({id,authenticated:true,keyId:await hash(this.env.OWNER_KEY),origin})
+    server.serializeAttachment({id,authenticated:true,keyId:await hash(this.env.MCP_SERVER),origin})
     server.send(JSON.stringify({type:'ready',studio_id:id}))
     return new Response(null,{status:101,webSocket:client,headers:{'Sec-WebSocket-Protocol':'motsfleches.v1'}})
   }
@@ -52,7 +52,7 @@ export class StudioBridge extends DurableObject {
   }
   async sockets() {
     if(!ready(this.env))return []
-    const keyId=await hash(this.env.OWNER_KEY),list=[]
+    const keyId=await hash(this.env.MCP_SERVER),list=[]
     for(const ws of this.ctx.getWebSockets()){
       const a=ws.deserializeAttachment()
       if(a?.authenticated&&a.keyId===keyId&&ws.readyState===1)list.push({ws,id:a.id})
@@ -87,10 +87,10 @@ export default {
       const headers=cors(origin)
       if(request.method==='OPTIONS')return new Response(null,{status:204,headers})
       if(request.method!=='POST')return json({error:'POST required'},405,headers)
-      if(!ready(env))return json({error:'Configure OWNER_KEY first'},503,headers)
+      if(!ready(env))return json({error:'Configure MCP_SERVER first'},503,headers)
       try {
         const {key}=JSON.parse(await body(request,1024))
-        if(!await equal(key,env.OWNER_KEY))return json({error:'Invalid owner key'},401,headers)
+        if(!await equal(key,env.MCP_SERVER))return json({error:'Invalid owner key'},401,headers)
         return json({token:await issue(env,'browser',{origin})},200,headers)
       }catch{return json({error:'Invalid request'},400,headers)}
     }
