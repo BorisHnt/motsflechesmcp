@@ -1,15 +1,487 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mots fléchés</title><style>
 *{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:14px system-ui}header{border-bottom:1px solid #ddd;padding:20px 5%;display:flex;align-items:center;justify-content:space-between}h1{font-size:17px;margin:0}main{max-width:1100px;margin:auto;padding:36px 20px;text-align:center}.bar{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}button,.upload{font:inherit;background:white;border:1px solid #222;padding:10px 15px;cursor:pointer}button.primary{background:#111;color:#fff}button:disabled{opacity:.35;cursor:not-allowed}input[type=file]{display:none}p{color:#666;line-height:1.6}.hint{font-size:12px}#status{min-height:24px}.wrap{overflow:auto;margin:35px auto}.grid{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));width:max-content;margin:auto;border-top:1px solid;border-left:1px solid}.cell{width:var(--cell);height:var(--cell);border-right:1px solid;border-bottom:1px solid;display:flex;justify-content:center;align-items:center;font-size:20px}.empty{background:#222}.clue{background:#eee;position:relative;font-size:9px;line-height:1.1;padding:3px;overflow:hidden;overflow-wrap:anywhere}.arrow{font-size:15px;font-weight:bold;position:absolute;bottom:0;right:2px}.letter{font-weight:600}.solution .answer{visibility:visible}.answer{visibility:hidden}.legend{max-width:700px;margin:20px auto;text-align:left}details{text-align:left;max-width:700px;margin:30px auto}textarea{width:100%;height:100px;border:1px solid #ccc;padding:10px}@media print{header,.bar,details,.hint,#status,.legend{display:none!important}main{padding:0}.wrap{overflow:visible;margin:0}.grid{--cell:min(8mm,calc(180mm / var(--cols)))!important}.cell{font-size:10pt}.clue{font-size:5pt}.arrow{font-size:9pt}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{margin:12mm}}
-</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="12" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="12" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details></main><script>
+
+/* The bold rules separate adjacent letters that belong to distinct answers. */
+.cell{position:relative}.clue{padding:0;display:flex;flex-direction:column;align-items:stretch;justify-content:stretch;overflow:visible;background:#e7e7e7}.clue-part{position:relative;display:flex;flex:1;align-items:center;justify-content:center;text-align:center;padding:2px 3px 11px;min-height:0;min-width:0;overflow:hidden;font-size:clamp(7px,calc(var(--cell)*.155),12px);line-height:1.04;overflow-wrap:anywhere}.clue-part+.clue-part{border-top:1px solid #444}.clue-part.long{font-size:clamp(6px,calc(var(--cell)*.115),9px)}.clue-part .direction{position:absolute;bottom:0;right:3px;font-size:clamp(10px,calc(var(--cell)*.23),16px);font-weight:800;line-height:1;color:#171717}.clue-part.filler{background:#eeeeee}.entry-arrow{position:absolute;font-size:clamp(9px,calc(var(--cell)*.24),16px);line-height:1;font-weight:800;color:#111;z-index:2;pointer-events:none;background:#fff}.from-left{left:1px;top:50%;transform:translateY(-50%)}.from-right{right:1px;top:50%;transform:translateY(-50%)}.from-top{top:0;left:50%;transform:translateX(-50%)}.from-bottom{bottom:0;left:50%;transform:translateX(-50%)}.bar-right{border-right:3px solid #222}.bar-bottom{border-bottom:3px solid #222}.options{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}.options label{display:flex;align-items:center;gap:5px}.metrics{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;color:#444;margin-top:12px}.metrics span{border:1px solid #ddd;padding:5px 8px;font-size:12px}.grid .empty{background:#222}.letter .answer{font-size:clamp(13px,calc(var(--cell)*.35),25px)}@media print{.options,.metrics{display:none!important}.grid{--cell:min(18mm,calc(180mm / var(--cols,10)))!important}.clue-part{font-size:clamp(4pt,calc(var(--cell)*.15),8pt);padding:1px 2px 8px}.clue-part.long{font-size:clamp(3pt,calc(var(--cell)*.115),6pt)}.clue-part .direction,.entry-arrow{font-size:clamp(6pt,calc(var(--cell)*.22),12pt)}.letter .answer{font-size:clamp(8pt,calc(var(--cell)*.32),16pt)}} 
+</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details></main><script id="generator-source" type="text/plain">
+// Fixed-board constraint search. Each answer has a direction and a clue exit.
+const ARROWS = [
+  {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
+  {dir:'h',exit:'down',dx:0,dy:1,symbol:'↳'},
+  {dir:'h',exit:'up',dx:0,dy:-1,symbol:'↱'},
+  {dir:'v',exit:'down',dx:0,dy:1,symbol:'↓'},
+  {dir:'v',exit:'right',dx:1,dy:0,symbol:'↴'},
+  {dir:'v',exit:'left',dx:-1,dy:0,symbol:'⬐'}
+];
+const FILLER_TEXT = `AI;Possède (avoir)
+AS;Carte maîtresse
+AU;À le
+CE;Adjectif démonstratif
+CI;Opposé de là
+DE;Préposition
+DU;De le
+EL;Article espagnol
+EN;Préposition
+ES;Verbe être
+ET;Conjonction
+EU;Possédé
+EX;Ancien partenaire
+FI;Marque le dédain
+IL;Pronom masculin
+JE;Première personne
+LA;Note de musique
+LE;Article masculin
+LI;Unité chinoise
+LU;Parcouru des yeux
+MA;À moi
+ME;Pronom personnel
+MI;Note de musique
+MU;Mis en mouvement
+NE;Marque la négation
+NI;Conjonction négative
+NO;Non en anglais
+NU;Sans vêtement
+OC;Ancien oui
+OH;Cri de surprise
+ON;Pronom indéfini
+OR;Métal jaune
+OS;Partie du squelette
+OU;Alternative
+PI;Constante du cercle
+PU;Eu la possibilité
+RE;Note de musique
+RI;Fait preuve de gaieté
+RU;Petit ruisseau
+SA;À elle ou lui
+SE;Pronom réfléchi
+SI;Note de musique
+SU;Connu
+TA;À toi
+TE;Pronom personnel
+TU;Deuxième personne
+UN;Article indéfini
+US;Coutumes
+UT;Ancien do
+VA;Se déplace
+VU;Aperçu
+ABRI;Refuge
+AGE;Nombre d’années
+AIDE;Assistance
+AILE;Membre d’oiseau
+AIRE;Surface
+AIL;Condiment
+AIR;Atmosphère
+AMI;Proche
+ANE;Équidé
+ARC;Courbe
+ART;Création
+AXE;Ligne centrale
+BAC;Récipient
+BAIE;Anse marine
+BAL;Soirée dansante
+BAR;Poisson ou comptoir
+BAS;Opposé de haut
+BEC;Bouche d’oiseau
+BIC;Stylo courant
+BLE;Céréale
+BOA;Grand serpent
+BOL;Récipient rond
+BON;Pas mauvais
+BUS;Transport collectif
+CAP;Direction
+CAR;Parce que
+CAS;Situation
+CEP;Pied de vigne
+CIL;Poil de paupière
+CLE;Ouvre une serrure
+COL;Passage montagneux
+COQ;Mâle de la poule
+COR;Instrument à vent
+COU;Porte la tête
+CRI;Appel sonore
+CRU;Non cuit
+CUBE;Solide à six faces
+DAME;Femme ou pièce d’échecs
+DEFI;Challenge
+DEUX;Après un
+DIEU;Divinité
+DIX;Après neuf
+DOS;Opposé du ventre
+DUO;Ensemble de deux
+EAU;Liquide vital
+ECHO;Son répété
+ECRU;Non teint
+ELAN;Grand cervidé
+ELU;Choisi par vote
+EMU;Touché
+EPEE;Arme blanche
+EPI;Tige garnie de grains
+ERRE;Vitesse d’un navire
+EST;Le levant
+ETE;Saison chaude
+ETUI;Petit coffret
+EVE;Personnage biblique
+FAX;Télécopie
+FEE;Magicienne
+FER;Métal courant
+FEU;Flamme
+FIL;Brin textile
+FIN;Terme
+FOI;Croyance
+FOL;Qui manque de raison
+FOU;Pièce d’échecs
+FRAC;Habit de cérémonie
+GAI;Joyeux
+GARE;Arrêt ferroviaire
+GAZ;État de la matière
+GEL;Eau solidifiée
+GITE;Logis
+GOLF;Sport de précision
+GOUT;Un des cinq sens
+GRE;Volonté
+GRIS;Entre noir et blanc
+HOUX;Arbuste à baies rouges
+HUE;Cri au cheval
+ILE;Terre entourée d’eau
+ION;Atome chargé
+IRA;Se rendra
+IRE;Colère
+JEU;Divertissement
+JET;Projection
+JOLI;Agréable à voir
+JOUR;Opposé de nuit
+JUS;Liquide extrait
+LAC;Étendue d’eau
+LAD;Garçon d’écurie
+LAIT;Boisson blanche
+LAME;Partie tranchante
+LAP;Tour de piste en anglais
+LARD;Gras de porc
+LAS;Fatigué
+LAVE;Roche fondue
+LEU;Monnaie roumaine
+LIEN;Attache
+LIEU;Endroit
+LIS;Fleur blanche
+LIT;Meuble pour dormir
+LOI;Règle juridique
+LOIN;À distance
+LOT;Ensemble attribué
+LOUP;Canidé sauvage
+LUX;Unité d’éclairement
+LYS;Fleur héraldique
+MAIN;Extrémité du bras
+MAL;Opposé de bien
+MARS;Mois du printemps
+MAT;Non brillant
+MEL;Courriel
+MER;Étendue salée
+MET;Plat cuisiné
+MIEL;Produit des abeilles
+MIE;Intérieur du pain
+MINE;Carrière souterraine
+MIR;Station spatiale russe
+MIX;Mélange
+MODE;Façon
+MOI;Pronom tonique
+MOIS;Douzième de l’an
+MOL;Unité de quantité de matière
+MOT;Unité de vocabulaire
+MUE;Changement de peau
+MUR;Paroi
+NEF;Partie d’église
+NEON;Gaz rare
+NEZ;Organe de l’odorat
+NID;Abri d’oiseau
+NOM;Désignation
+NON;Refus
+NOS;À nous
+NUIT;Absence de jour
+NUL;Sans valeur
+OEIL;Organe de la vue
+OIE;Palmipède
+ONDE;Perturbation propagée
+ONT;Possèdent
+ORAL;Par la parole
+OURS;Grand plantigrade
+OVNI;Objet volant non identifié
+PAIN;Aliment de farine
+PAL;Pieu
+PAN;Partie de mur
+PAR;Préposition
+PAS;Enjambée
+PAT;Égalité aux échecs
+PAYS;Territoire national
+PEAU;Enveloppe du corps
+PEU;Pas beaucoup
+PIC;Sommet pointu
+PIE;Oiseau bavard
+PILE;Source électrique
+PIN;Conifère
+PIS;Mamelle
+PLI;Marque de pliure
+POT;Récipient
+PRE;Prairie
+PRO;Professionnel
+PUR;Sans mélange
+QUAI;Bord de voie
+RAC;Raccord abrégé
+RAIE;Poisson plat
+RAM;Mémoire vive
+RANG;Alignement
+RAT;Rongeur
+RARE;Peu commun
+RAZ;Courant marin
+REIN;Organe filtrant
+RELA;Note la précédée de ré
+REVE;Image du sommeil
+RIDE;Pli de peau
+RIME;Son final
+RIZ;Céréale asiatique
+ROBE;Vêtement
+ROC;Rocher
+ROI;Monarque
+ROLE;Fonction
+ROSE;Fleur
+ROUE;Élément circulaire
+RUE;Voie urbaine
+SAC;Contenant souple
+SAIN;En bonne santé
+SALE;Pas propre
+SANG;Liquide circulant
+SAS;Passage étanche
+SAUT;Bond
+SEC;Sans eau
+SEL;Condiment blanc
+SENS;Signification
+SET;Manche au tennis
+SILE;Silure (nom ancien)
+SITE;Emplacement
+SKI;Glisse sur neige
+SOC;Pièce de charrue
+SOI;Pronom réfléchi
+SOIR;Fin du jour
+SOL;Surface terrestre
+SOM;Monnaie du Kirghizistan
+SON;Vibration audible
+SOR;Hareng fumé
+SOT;Peu intelligent
+SOU;Ancienne monnaie
+SPA;Établissement thermal
+SUD;Point cardinal
+SUR;Certain
+TAC;Bruit bref
+TAIE;Enveloppe d’oreiller
+TAN;Écorce pour le cuir
+TAS;Amas
+TAUX;Proportion
+TEL;De cette sorte
+TIR;Action de lancer
+TOC;Bruit sec
+TOI;Pronom tonique
+TON;Nuance
+TOP;Sommet
+TOR;Éminence rocheuse
+TORT;Erreur
+TOUR;Rotation
+TOUT;En totalité
+TRI;Classement
+TROC;Échange
+TURF;Courses hippiques
+TUTU;Jupe de danseuse
+TYPE;Catégorie
+UNE;Article féminin
+UNI;Sans motif
+URE;Aurochs
+USE;A servi
+VAN;Véhicule à chevaux
+VASE;Récipient décoratif
+VAU;Lettre hébraïque
+VENT;Air en mouvement
+VERS;En direction de
+VERT;Couleur végétale
+VIDE;Sans contenu
+VIE;Existence
+VIN;Boisson de raisin
+VISA;Autorisation d’entrée
+VIS;Pièce filetée
+VOIE;Chemin
+VOL;Déplacement aérien
+VOTE;Suffrage
+YAK;Bovidé du Tibet
+YEN;Monnaie japonaise
+ZEN;Serein`;
+const FILLERS=FILLER_TEXT.split('\n').map(s=>{const [word,clue]=s.split(';');return {word,clue,filler:true}}).filter(w=>!['RELA','RAC','SILE','SOM','SOR','URE','VAU','LEU','LAP','LAD','EL','NO','LI','MEL','BIC','TAC'].includes(w.word));
+function generate(words,width,height,{allowFiller=true, budgetMs=2500, random=Math.random}={}){
+  const n=width*height, started=Date.now(), deadline=started+budgetMs, key=(x,y)=>x+','+y;
+  const xy=p=>[p%width,Math.floor(p/width)], index=(x,y)=>x>=0&&x<width&&y>=0&&y<height?y*width+x:-1;
+  const unique=new Map(); for(const w of words)if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,{...w,filler:false});
+  if(allowFiller)for(const w of FILLERS)if(w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,w);
+  const pool=[...unique.values()], byLength=new Map();
+  pool.forEach((w,id)=>{w.id=id;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(w)});
+  const lengths=[...byLength.keys()].sort((a,b)=>b-a), board=Array(n).fill(null), used=new Set(), placements=[], skipped=new Set();
+  let occupied=0,crosses=0,theme=0,bends=0, doubles=0,best=null, nodes=0,restarts=0;
+  function geometry(start,len,arrow){
+    const [x,y]=xy(start),h=arrow.dir==='h',cx=x-arrow.dx,cy=y-arrow.dy,clue=index(cx,cy),end=index(x+(h?len-1:0),y+(h?0:len-1));
+    if(clue<0||end<0)return null;
+    const path=Array.from({length:len},(_,i)=>start+i*(h?1:width));
+    if(path.includes(clue))return null;
+    return {start,clue,arrow,path};
+  }
+  function candidates(anchor, limit=14, crossOnly=false){
+    const [ax,ay]=xy(anchor), out=[], seen=new Set();
+    function check(g,len){
+      if(!g||skipped.has(g.clue)||g.path.some(p=>skipped.has(p)))return;
+      const signature=g.start+':'+g.clue+':'+g.arrow.dir+':'+len;
+      if(seen.has(signature))return;seen.add(signature);
+      const c=board[g.clue],d=g.arrow.dir;
+      if(c&&(c.type!=='clue'||c.items.length>=2||c.items.some(i=>i.exit===g.arrow.exit)))return;
+      let fresh=c?0:1,cross=0,pattern=[];
+      for(const p of g.path){const v=board[p];if(v){if(v.type!=='letter'||v.dirs.includes(d))return;cross++;pattern.push(v.char)}else{fresh++;pattern.push(null)}}
+      if(crossOnly&&(!cross||fresh))return;
+      if(!crossOnly&&!fresh)return;
+      // Exact character constraints at crossings; prefer thematic entries.
+      let count=0;
+      for(const w of byLength.get(len)){
+        if(used.has(w.id)||pattern.some((v,i)=>v&&v!==w.word[i]))continue;
+        const bend=g.arrow.symbol!=='→'&&g.arrow.symbol!=='↓';
+        const near=(p)=>{const [x,y]=xy(p);return [[x-1,y],[x+1,y],[x,y-1],[x,y+1]].reduce((s,[u,v])=>s+(index(u,v)>=0&&board[index(u,v)]?1:0),0)};
+        // More coverage, crossings and shared definitions; mildly favor thematic words.
+        const score=fresh*2.35+cross*4.8+(c?3.5:0)+(w.filler?0:6)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2;
+        out.push({...g,w,score,fresh,cross,bend});if(++count>=7&&cross===0)break;
+      }
+    }
+    for(const len of lengths)for(const arrow of ARROWS){
+      const h=arrow.dir==='h';
+      const first=index(ax+arrow.dx,ay+arrow.dy);
+      if(first>=0)check(geometry(first,len,arrow),len);
+      for(let o=0;o<len;o++){const first=index(ax-(h?o:0),ay-(h?0:o));if(first>=0)check(geometry(first,len,arrow),len)}
+    }
+    out.sort((a,b)=>b.score-a.score);return out.slice(0,limit);
+  }
+  function place(g){
+    const {w,clue,path,arrow}=g,d=arrow.dir,prev=[board[clue],...path.map(p=>board[p])];
+    let c=board[clue];
+    const item={text:w.clue,dir:d,exit:arrow.exit,arrow:arrow.symbol,start:key(...xy(g.start)),word:w.word,length:w.word.length,filler:!!w.filler};
+    board[clue]={type:'clue',items:[...(c?.items||[]),item],dirs:[...(c?.dirs||[]),d]};
+    path.forEach((p,i)=>{const old=board[p];board[p]={type:'letter',char:w.word[i],dirs:[...(old?.dirs||[]),d],words:{...(old?.words||{}),[d]:w.word},starts:[...(old?.starts||[]),...(i===0?[{dir:d,exit:arrow.exit,arrow:arrow.symbol,clue:key(...xy(clue))}]:[])]}});
+    used.add(w.id);placements.push(g);occupied+=g.fresh;crosses+=g.cross;theme+=!w.filler;bends+=g.bend;doubles+=!!c;
+    return ()=>{board[clue]=prev[0];path.forEach((p,i)=>board[p]=prev[i+1]);used.delete(w.id);placements.pop();occupied-=g.fresh;crosses-=g.cross;theme-=!w.filler;bends-=g.bend;doubles-=!!c};
+  }
+  function snapshot(){
+    const score=occupied*100000+crosses*10+theme*7+doubles*4+bends*0.4+placements.length;
+    if(best&&score<=best.score)return;
+    const cells=new Map();board.forEach((v,p)=>{if(v)cells.set(key(...xy(p)),v)});
+    const placed=placements.map(g=>g.w), placedWords=new Set(placed.map(w=>w.word));
+    best={cells,placed,pending:words.filter(w=>!placedWords.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied,empty:n-occupied,crossings:crosses,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:Math.round(1000*occupied/n)/10}};
+  }
+  function choose(){
+    let count=-Infinity,pick=-1;
+    for(let p=0;p<n;p++)if(!board[p]&&!skipped.has(p)){
+      const [x,y]=xy(p);let a=0;
+      for(const [u,v] of [[x-1,y],[x+1,y],[x,y-1],[x,y+1]]){const q=index(u,v);a+=q<0||skipped.has(q)?2:board[q]?.type==='clue'?2:board[q]?1:0}
+      a+=random()*1.8;if(a>count){count=a;pick=p}
+    }
+    return pick;
+  }
+  function improve(){
+    // Add crossing words without consuming spaces, where a compatible clue can be shared.
+    const undo=[];
+    for(let p=0;p<n&&Date.now()<deadline;p++)if(board[p]?.type==='clue'&&board[p].items.length<2){
+      let options=candidates(p,2,true).filter(g=>g.clue===p&&g.cross>=2);
+      if(options.length)undo.push(place(options[0]));
+    }
+    snapshot();while(undo.length)undo.pop()();
+  }
+  function search(stop,nodesLimit){
+    if(Date.now()>=stop||nodes++>=nodesLimit)return;
+    snapshot();const p=choose();if(p<0){improve();return;}
+    const opts=candidates(p,6);
+    // Try the highest scoring placement, then alternatives (backtracking).
+    for(const g of opts){if(Date.now()>=stop||nodes>=nodesLimit)break;
+      const undo=place(g);search(stop,nodesLimit);undo();
+      if(best?.stats.empty===0&&nodes>=nodesLimit-3)break;
+    }
+    if(Date.now()<stop&&nodes<nodesLimit){skipped.add(p);search(stop,nodesLimit);skipped.delete(p)}
+  }
+  // Random-restart bounded search: retain best complete or partial grid.
+  do{
+    restarts++;let slice=Math.min(deadline,Date.now()+Math.max(80,Math.min(350,budgetMs/4)));
+    search(slice,nodes+Math.max(80,n*3));
+  }while(Date.now()<deadline);
+  if(!best)snapshot();
+  best.stats.restarts=restarts;best.stats.nodes=nodes;best.stats.elapsedMs=Date.now()-started;return best;
+}
+
+
+</script><script>
 const $=s=>document.querySelector(s),data=$('#data'),grid=$('#grid'),status=$('#status');let show=false,lastGrid=null;
 function parse(text){let sep=text.split('\n')[0].includes(';')?';':',';let rows=[],row=[],field='',q=false;for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(q&&text[i+1]==='"'){field+='"';i++}else q=!q}else if(c===sep&&!q){row.push(field);field=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(field);if(row.some(x=>x.trim()))rows.push(row);row=[];field=''}else field+=c}row.push(field);if(row.some(x=>x.trim()))rows.push(row);return rows}
 function entries(){let rows=parse(data.value);if(rows[0]&&/^(mot|word)$/i.test(rows[0][0].trim()))rows.shift();return rows.map((r,i)=>({word:(r[0]||'').trim().toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\-']/g,''),clue:(r[1]||'').trim(),line:i+1})).filter(x=>x.word&&x.clue&&/^[A-Z]+$/.test(x.word))}
-$('#file').onchange=async e=>{let f=e.target.files[0];if(!f)return;data.value=await f.text();status.textContent=`${entries().length} mots valides importés.`};
-function attempt(words,width,height){let cells=new Map(),placed=[],pending=words.slice(),key=(x,y)=>x+','+y,get=(x,y)=>cells.get(key(x,y));function can(w,x,y,d){let dx=d==='h'?1:0,dy=1-dx,cl=get(x-dx,y-dy);if(cl&&cl.type!=='clue')return false;if(cl&&cl.dirs.includes(d))return false;if(get(x+w.word.length*dx,y+w.word.length*dy))return false;let all=[...cells.keys()].map(k=>k.split(',').map(Number));all.push([x-dx,y-dy],[x+w.word.length*dx-dx,y+w.word.length*dy-dy]);if(Math.max(...all.map(p=>p[0]))-Math.min(...all.map(p=>p[0]))+1>width||Math.max(...all.map(p=>p[1]))-Math.min(...all.map(p=>p[1]))+1>height)return false;let cross=0;for(let i=0;i<w.word.length;i++){let xx=x+i*dx,yy=y+i*dy,c=get(xx,yy);if(c){if(c.type!=='letter'||c.char!==w.word[i]||c.dirs.includes(d))return false;cross++}else if(get(xx+dy,yy+dx)||get(xx-dy,yy-dx))return false}return placed.length===0||cross>0}function put(w,x,y,d){let dx=d==='h'?1:0,dy=1-dx,k=key(x-dx,y-dy),c=cells.get(k);if(!c){c={type:'clue',items:[],dirs:[]};cells.set(k,c)}c.items.push({text:w.clue,dir:d});c.dirs.push(d);for(let i=0;i<w.word.length;i++){let k=key(x+i*dx,y+i*dy),c=cells.get(k);if(c)c.dirs.push(d);else cells.set(k,{type:'letter',char:w.word[i],dirs:[d]})}placed.push(w)}let first=pending.shift();put(first,first.word.length+1<=width?1:0,first.word.length+1<=width?0:1,first.word.length+1<=width?'h':'v');let changed=true;while(changed&&pending.length){changed=false;for(let n=0;n<pending.length;n++){let w=pending[n],opts=[];for(let [k,c] of cells){if(c.type!=='letter')continue;let [cx,cy]=k.split(',').map(Number);for(let i=0;i<w.word.length;i++)if(w.word[i]===c.char)for(let d of ['h','v']){let x=cx-(d==='h'?i:0),y=cy-(d==='v'?i:0);if(can(w,x,y,d)){let pts=[...cells.keys()].map(k=>k.split(',').map(Number));pts.push([x,y],[x+(d==='h'?w.word.length-1:0),y+(d==='v'?w.word.length-1:0)],[x-(d==='h'?1:0),y-(d==='v'?1:0)]);let xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);let area=(Math.max(...xs)-Math.min(...xs)+1)*(Math.max(...ys)-Math.min(...ys)+1);opts.push({x,y,d,area})}}}if(opts.length){opts.sort((a,b)=>a.area-b.area);let o=opts[Math.floor(Math.random()*Math.min(3,opts.length))];put(w,o.x,o.y,o.d);pending.splice(n--,1);changed=true}}}let pts=[...cells.keys()].map(k=>k.split(',').map(Number)),xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);return{cells,placed,pending,minX:Math.min(...xs),maxX:Math.max(...xs),minY:Math.min(...ys),maxY:Math.max(...ys)}}
-$('#generate').onclick=()=>{let words=entries();if(!words.length){status.textContent='Ajoute au moins un mot et sa définition.';return}let width=Number($('#cols').value),height=Number($('#rows').value);if(!Number.isInteger(width)||!Number.isInteger(height)||width<3||height<3||width>30||height>30){status.textContent='Choisis des dimensions entre 3 et 30 cases.';return}let candidates=words.filter(w=>w.word.length+1<=Math.max(width,height));if(!candidates.length){status.textContent='Aucun mot ne tient dans ces dimensions avec sa case de définition.';return}if(words.length>100){status.textContent='Limite actuelle : 100 mots par grille.';return}status.textContent='Recherche de la grille…';setTimeout(()=>{let best;for(let i=0;i<40;i++){let order=[...candidates].sort(()=>Math.random()-.5);if(i===0)order.sort((a,b)=>b.word.length-a.word.length);let g=attempt(order,width,height);g.pending.push(...words.filter(w=>!candidates.includes(w)));g.width=width;g.height=height;let area=(g.maxX-g.minX+1)*(g.maxY-g.minY+1);if(!best||g.placed.length>best.placed.length||(g.placed.length===best.placed.length&&area<best.area)){g.area=area;best=g}}render(best)},20)};
-function render(g){lastGrid=g;grid.innerHTML='';grid.className='grid';let cols=g.width;grid.style.setProperty('--cols',cols);grid.style.setProperty('--cell',Math.max(28,Math.min(70,Math.floor(850/cols)))+'px');for(let y=g.minY;y<g.minY+g.height;y++)for(let x=g.minX;x<g.minX+g.width;x++){let c=g.cells.get(x+','+y),el=document.createElement('div');el.className='cell '+(!c?'empty':c.type);if(c?.type==='letter'){let a=document.createElement('span');a.className='answer';a.textContent=c.char;el.append(a)}if(c?.type==='clue'){for(let item of c.items){let t=document.createElement('span');t.textContent=item.text+' '+(item.dir==='h'?'→':'↓');el.append(t)}}grid.append(el)}show=false;$('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;status.textContent=`${g.placed.length} mot(s) placé(s) sur ${g.placed.length+g.pending.length} · ${cols} × ${g.height} cases`;$('#unplaced').textContent=g.pending.length?'Mots de réserve non utilisés : '+g.pending.map(x=>x.word).join(', '):''}
+$('#file').onchange=async e=>{let f=e.target.files[0];if(!f)return;data.value=await f.text();status.textContent=`${entries().length} mots valides importés.`;savePreferences()};
+let generating=false, lastSignature=null;
+function savePreferences(){try{localStorage.setItem('motsfleches.studio.v2',JSON.stringify({data:data.value,cols:$('#cols').value,rows:$('#rows').value,fillers:$('#fillers').checked,time:$('#search-time').value}))}catch{}}
+try{const saved=JSON.parse(localStorage.getItem('motsfleches.studio.v2')||'null');if(saved){data.value=saved.data||'';$('#cols').value=saved.cols||10;$('#rows').value=saved.rows||10;$('#fillers').checked=saved.fillers!==false;$('#search-time').value=saved.time||5000;if(entries().length)status.textContent=entries().length+' mots restaurés.'}}catch{}
+for(const sel of ['#data','#cols','#rows','#fillers','#search-time'])$(sel).addEventListener('change',savePreferences);
+
+function runGenerator(words,width,height,options){
+  return new Promise((resolve,reject)=>{
+    const source=$('#generator-source').textContent+'\nself.onmessage=e=>{try{self.postMessage({ok:true,grid:generate(...e.data)})}catch(err){self.postMessage({ok:false,error:String(err.message||err)})}};';
+    const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
+    let worker;try{worker=new Worker(url)}catch(err){URL.revokeObjectURL(url);reject(err);return}
+    const cleanup=()=>{clearTimeout(timer);worker.terminate();URL.revokeObjectURL(url)};
+    const timer=setTimeout(()=>{cleanup();reject(Error('Temps de recherche dépassé.'))},options.budgetMs+5000);
+    worker.onmessage=e=>{cleanup();e.data.ok?resolve(e.data.grid):reject(Error(e.data.error))};
+    worker.onerror=e=>{cleanup();reject(Error(e.message||'Erreur du générateur'))};
+    worker.postMessage([words,width,height,options]);
+  });
+}
+async function generateGrid({allowFiller=$('#fillers').checked,budgetMs=Number($('#search-time').value)}={}){
+  if(generating)throw Error('Une génération est déjà en cours.');
+  let words=entries(),width=Number($('#cols').value),height=Number($('#rows').value);
+  if(!words.length)throw Error('Ajoute au moins un mot et sa définition.');
+  if(!Number.isInteger(width)||!Number.isInteger(height)||width<3||height<3||width>30||height>30)throw Error('Choisis des dimensions entre 3 et 30 cases.');
+  if(words.length>100)throw Error('Limite actuelle : 100 mots importés.');
+  if(!allowFiller&&!words.some(w=>w.word.length>=2&&w.word.length<=Math.max(width,height)))throw Error('Aucun mot ne tient dans ces dimensions.');
+  if(typeof allowFiller!=='boolean'||!Number.isInteger(budgetMs)||budgetMs<1000||budgetMs>8000)throw Error('Options de génération invalides.');
+  savePreferences();generating=true;$('#generate').disabled=true;$('#generate').textContent='Recherche…';status.textContent='Recherche de la meilleure grille…';
+  let signature=JSON.stringify({words,width,height,allowFiller});
+  try{const g=await runGenerator(words,width,height,{allowFiller,budgetMs});
+    if(lastGrid&&lastSignature===signature&&lastGrid.score>g.score){render(lastGrid);status.textContent+=' · Meilleur essai précédent conservé';}
+    else {lastSignature=signature;render(g)}
+    return lastGrid;
+  }finally{generating=false;$('#generate').disabled=false;$('#generate').textContent='Générer'}
+}
+$('#generate').onclick=()=>generateGrid().catch(err=>status.textContent=err.message);
+function render(g){
+  lastGrid=g;grid.innerHTML='';grid.className='grid';const cols=g.width;
+  grid.style.setProperty('--cols',cols);grid.style.setProperty('--cell',Math.max(32,Math.min(76,Math.floor(850/cols)))+'px');
+  const opposite={right:'left',left:'right',down:'top',up:'bottom'};
+  for(let y=0;y<g.height;y++)for(let x=0;x<g.width;x++){
+    let c=g.cells.get(x+','+y),el=document.createElement('div');el.className='cell '+(!c?'empty':c.type);
+    if(c?.type==='letter'){
+      let a=document.createElement('span');a.className='answer';a.textContent=c.char;el.append(a);
+      const right=g.cells.get((x+1)+','+y),below=g.cells.get(x+','+(y+1));
+      if(right?.type==='letter'&&(!c.words.h||c.words.h!==right.words.h))el.classList.add('bar-right');
+      if(below?.type==='letter'&&(!c.words.v||c.words.v!==below.words.v))el.classList.add('bar-bottom');
+      for(const start of c.starts){const t=document.createElement('span');t.className='entry-arrow from-'+opposite[start.exit];t.textContent=start.arrow;t.title='Départ du mot '+(start.dir==='h'?'horizontal':'vertical');el.append(t)}
+    }
+    if(c?.type==='clue'){
+      for(let item of c.items){
+        const part=document.createElement('div');part.className='clue-part'+(item.text.length>34?' long':'')+(item.filler?' filler':'');part.title=item.text;
+        if(c.items.length===2&&item.text.length>25)part.classList.add('long');
+        const t=document.createElement('span');t.textContent=item.text;const arrow=document.createElement('span');arrow.className='direction';arrow.textContent=item.arrow;part.append(t,arrow);el.append(part)
+      }
+    }
+    grid.append(el);
+  }
+  show=false;$('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;
+  const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s)';
+  const metrics=$('#metrics');metrics.replaceChildren();for(const t of [g.placed.length+' mots',st.theme+' du thème',st.fillers+' de complément',st.crossings+' croisements',st.bentArrows+' flèches coudées',st.doubleClues+' cases doubles',st.restarts+' recherches']){const el=document.createElement('span');el.textContent=t;metrics.append(el)}
+  $('#unplaced').textContent=(g.pending.length?'Mots importés non utilisés : '+g.pending.map(x=>x.word).join(', '):'Tous les mots importés ont été utilisés.')+(st.fillers?' · Compléments : '+g.placed.filter(w=>w.filler).map(w=>w.word).join(', '):'');
+}
 $('#solution').onclick=()=>{show=!show;grid.classList.toggle('solution',show);$('#solution').textContent=show?'Masquer le corrigé':'Afficher le corrigé'};$('#print').onclick=()=>window.print();
 const mcpOrigin='https://mots-fleches-mcp.boris-hanicotte.workers.dev';let socket=null;
-$('#mcp-connect').onclick=async()=>{const key=$('#mcp-key').value;if(!key){$('#mcp-status').textContent='Saisis la clé propriétaire.';return}try{const r=await fetch(mcpOrigin+'/pair',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key})});const result=await r.json();if(!r.ok)throw Error(result.error||'Connexion refusée');$('#mcp-key').value='';if(socket)socket.close();socket=new WebSocket(mcpOrigin.replace('https:','wss:')+'/bridge',['motsfleches.v1',result.token]);socket.onopen=()=>$('#mcp-status').textContent='Connecté';socket.onclose=()=>$('#mcp-status').textContent='Déconnecté';socket.onerror=()=>$('#mcp-status').textContent='Erreur de connexion';socket.onmessage=async e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.type!=='command')return;try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),grille:lastGrid?{cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>100||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;grid.innerHTML='';$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='generate_grid'){const {colonnes,lignes}=m.args;if(!Number.isInteger(colonnes)||!Number.isInteger(lignes)||colonnes<3||colonnes>30||lignes<3||lignes>30)throw Error('Dimensions invalides');if(!entries().length)throw Error('Aucun mot valide');$('#cols').value=colonnes;$('#rows').value=lignes;lastGrid=null;$('#generate').click();await new Promise(r=>setTimeout(r,200));if(!lastGrid)throw Error(status.textContent||'Échec de génération');value={colonnes,lignes,mots_places:lastGrid.placed.map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}}else throw Error('Commande inconnue');socket.send(JSON.stringify({type:'result',id:m.id,ok:true,value}))}catch(err){socket.send(JSON.stringify({type:'result',id:m.id,ok:false,error:String(err.message||err)}))}}}catch(err){$('#mcp-status').textContent='Erreur : '+err.message}};
+$('#mcp-connect').onclick=async()=>{const key=$('#mcp-key').value;if(!key){$('#mcp-status').textContent='Saisis la clé propriétaire.';return}try{const r=await fetch(mcpOrigin+'/pair',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key})});const result=await r.json();if(!r.ok)throw Error(result.error||'Connexion refusée');$('#mcp-key').value='';if(socket)socket.close();socket=new WebSocket(mcpOrigin.replace('https:','wss:')+'/bridge',['motsfleches.v1',result.token]);socket.onopen=()=>$('#mcp-status').textContent='Connecté';socket.onclose=()=>$('#mcp-status').textContent='Déconnecté';socket.onerror=()=>$('#mcp-status').textContent='Erreur de connexion';socket.onmessage=async e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.type!=='command')return;try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),moteur:'2.0',options:{mots_complementaires:$('#fillers').checked,duree_ms:Number($('#search-time').value)},grille:lastGrid?{statistiques:lastGrid.stats,cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_complementaires:lastGrid.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){if(generating)throw Error('Génération en cours');const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>100||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;lastSignature=null;grid.innerHTML='';$('#metrics').replaceChildren();$('#unplaced').textContent='';savePreferences();$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='generate_grid'){const {colonnes,lignes}=m.args;if(!Number.isInteger(colonnes)||!Number.isInteger(lignes)||colonnes<3||colonnes>30||lignes<3||lignes>30)throw Error('Dimensions invalides');if(!entries().length)throw Error('Aucun mot valide');$('#cols').value=colonnes;$('#rows').value=lignes;if(m.args.mots_complementaires!==undefined)$('#fillers').checked=m.args.mots_complementaires;if(m.args.duree_ms!==undefined&&[2500,5000,8000].includes(m.args.duree_ms))$('#search-time').value=m.args.duree_ms;const g=await generateGrid({allowFiller:m.args.mots_complementaires??$('#fillers').checked,budgetMs:m.args.duree_ms??Number($('#search-time').value)});value={colonnes,lignes,moteur:'2.0',statistiques:g.stats,mots_places:g.placed.map(x=>x.word),mots_complementaires:g.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:g.pending.map(x=>x.word)}}else throw Error('Commande inconnue');socket.send(JSON.stringify({type:'result',id:m.id,ok:true,value}))}catch(err){socket.send(JSON.stringify({type:'result',id:m.id,ok:false,error:String(err.message||err)}))}}}catch(err){$('#mcp-status').textContent='Erreur : '+err.message}};
 $('#mcp-disconnect').onclick=()=>{if(socket)socket.close();socket=null;$('#mcp-status').textContent='Déconnecté'};
 </script></html>
