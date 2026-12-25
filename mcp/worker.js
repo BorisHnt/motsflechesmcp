@@ -3,6 +3,7 @@ import { ready,verify,issue,equal,hash,oauth,unauthorized,json,scope,body } from
 import { protocol, serviceVersion } from './protocol.js'
 
 const originOk=origin=>typeof origin==='string'&&(origin==='https://borishnt.github.io'||/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin))
+const browserSessionTtl=24*60*60
 const cors=origin=>({'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin'})
 export class StudioBridge extends DurableObject {
   constructor(ctx,env) {
@@ -25,12 +26,16 @@ export class StudioBridge extends DurableObject {
     if(!originOk(origin))return json({error:'Invalid origin'},403)
     const protocols=(request.headers.get('Sec-WebSocket-Protocol')||'').split(',').map(p=>p.trim())
     const token=await verify(this.env,protocols[1],'browser')
-    if(protocols[0]!=='motsfleches.v1'||!token||token.origin!==origin)return json({error:'Unauthorized'},401)
-    if(this.ctx.getWebSockets().length>=12)return json({error:'Too many open studio sockets'},429)
+    if(protocols[0]!=='motsfleches.v1'||!token||!Number.isFinite(token.exp)||token.origin!==origin)return json({error:'Unauthorized'},401)
+    // The signed session ID belongs to this browser tab, not to an individual transport.
+    const id=token.jti,keyId=await hash(this.env.MCP_SERVER)
+    const sockets=this.ctx.getWebSockets().filter(ws=>ws.readyState===1)
+    const previous=sockets.filter(ws=>ws.deserializeAttachment()?.id===id)
+    if(sockets.length-previous.length>=12)return json({error:'Too many open studio sockets'},429)
+    for(const ws of previous){this.drop(ws);ws.close(4001,'Studio session resumed elsewhere')}
     const pair=new WebSocketPair(),client=pair[0],server=pair[1]
     this.ctx.acceptWebSocket(server)
-    const id=crypto.randomUUID()
-    server.serializeAttachment({id,authenticated:true,keyId:await hash(this.env.MCP_SERVER),origin})
+    server.serializeAttachment({id,authenticated:true,keyId,origin,expires:token.exp})
     server.send(JSON.stringify({type:'ready',studio_id:id}))
     return new Response(null,{status:101,webSocket:client,headers:{'Sec-WebSocket-Protocol':'motsfleches.v1'}})
   }
@@ -55,8 +60,8 @@ export class StudioBridge extends DurableObject {
     const keyId=await hash(this.env.MCP_SERVER),list=[]
     for(const ws of this.ctx.getWebSockets()){
       const a=ws.deserializeAttachment()
-      if(a?.authenticated&&a.keyId===keyId&&ws.readyState===1)list.push({ws,id:a.id})
-      else if(a?.authenticated&&a.keyId!==keyId)ws.close(1008,'Key changed')
+      if(a?.authenticated&&a.keyId===keyId&&(!a.expires||a.expires>Date.now()/1000)&&ws.readyState===1)list.push({ws,id:a.id})
+      else if(a?.authenticated&&(a.keyId!==keyId||(a.expires&&a.expires<=Date.now()/1000))&&ws.readyState===1){this.drop(ws);ws.close(1008,'Session expired or key changed')}
     }
     return list
   }
@@ -92,7 +97,7 @@ export default {
       try {
         const {key}=JSON.parse(await body(request,1024))
         if(!await equal(key,env.MCP_SERVER))return json({error:'Invalid owner key'},401,headers)
-        return json({token:await issue(env,'browser',{origin})},200,headers)
+        return json({token:await issue(env,'browser',{origin},browserSessionTtl),expires_in:browserSessionTtl},200,headers)
       }catch{return json({error:'Invalid request'},400,headers)}
     }
     if(u.pathname==='/bridge')return bridge.fetch(request)
