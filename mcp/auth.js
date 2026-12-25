@@ -1,12 +1,12 @@
 // Single-owner OAuth 2.1 / PKCE. No passwords, tokens or project data are logged.
-// OWNER_KEY must be an independently generated, high-entropy secret (>=32 chars).
+// MCP_SERVER must be an independently generated, high-entropy secret (>=32 chars).
 const enc=new TextEncoder(), dec=new TextDecoder()
 export const scope='grille:control'
-export const ready=env=>typeof env.OWNER_KEY==='string'&&env.OWNER_KEY.length>=32
+export const ready=env=>typeof env.MCP_SERVER==='string'&&env.MCP_SERVER.length>=32
 export const b64=bytes=>btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')
 const un64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))
 export const hash=async s=>b64(await crypto.subtle.digest('SHA-256',enc.encode(s)))
-const key=env=>crypto.subtle.importKey('raw',enc.encode(env.OWNER_KEY),{name:'HMAC',hash:'SHA-256'},false,['sign','verify'])
+const key=env=>crypto.subtle.importKey('raw',enc.encode(env.MCP_SERVER),{name:'HMAC',hash:'SHA-256'},false,['sign','verify'])
 export async function equal(a,b) {
   if(typeof a!=='string'||typeof b!=='string')return false
   const x=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(a))),y=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(b)))
@@ -58,7 +58,7 @@ export async function oauth(request,env,bridge) {
   if(path==='/.well-known/oauth-protected-resource'||path==='/.well-known/oauth-protected-resource/mcp')return json({resource:resource(env),authorization_servers:[env.PUBLIC_ORIGIN],scopes_supported:[scope],bearer_methods_supported:['header']})
   if(path==='/.well-known/oauth-authorization-server')return json(authorizationMetadata(env))
   if(!path.startsWith('/oauth/'))return null
-  if(!ready(env))return json({error:'setup_required',message:'Configure OWNER_KEY in the Worker secrets first.'},503)
+  if(!ready(env))return json({error:'setup_required',message:'Configure MCP_SERVER in the Worker secrets first.'},503)
   try {
     if(path==='/oauth/register'&&request.method==='POST') {
       const d=JSON.parse(await body(request,12000)),uris=d.redirect_uris,method=d.token_endpoint_auth_method||'none'
@@ -76,7 +76,7 @@ export async function oauth(request,env,bridge) {
     if(path==='/oauth/authorize'&&request.method==='POST') {
       const p=new URLSearchParams(await body(request,20000)),ticket=p.get('ticket'),t=await verify(env,ticket,'ticket')
       if(!t||!redirectOk(t.uri))return oauthError('invalid_request','Authorization request expired; reconnect from ChatGPT.')
-      if(!await equal(p.get('owner_key'),env.OWNER_KEY))return loginPage(ticket,'Clé incorrecte.')
+      if(!await equal(p.get('owner_key'),env.MCP_SERVER))return loginPage(ticket,'Clé incorrecte.')
       const code=await issue(env,'code',{client:t.client,uri:t.uri,challenge:t.challenge,aud:t.aud,scope},120)
       const redirect=new URL(t.uri);redirect.searchParams.set('code',code);redirect.searchParams.set('state',t.state);redirect.searchParams.set('iss',env.PUBLIC_ORIGIN)
       return new Response(null,{status:303,headers:{Location:redirect.href,'Cache-Control':'no-store','Referrer-Policy':'no-referrer'}})
@@ -95,7 +95,7 @@ export async function oauth(request,env,bridge) {
       } else return oauthError('unsupported_grant_type','Use authorization_code or refresh_token')
       const claims={client:client.id,aud:resource(env),scope}
       const access=await issue(env,'access',claims,3600)
-      // No automatic expiration for the owner refresh token. Rotating OWNER_KEY invalidates it.
+      // No automatic expiration for the owner refresh token. Rotating MCP_SERVER invalidates it.
       const refresh=p.get('grant_type')==='refresh_token'?p.get('refresh_token'):await issue(env,'refresh',claims)
       return json({access_token:access,token_type:'Bearer',expires_in:3600,refresh_token:refresh,scope})
     }
