@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mots fléchés</title><style>
-*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:14px system-ui}header{border-bottom:1px solid #ddd;padding:20px 5%;display:flex;align-items:center;justify-content:space-between}h1{font-size:17px;margin:0}main{max-width:1100px;margin:auto;padding:36px 20px;text-align:center}.bar{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}button,.upload{font:inherit;background:white;border:1px solid #222;padding:10px 15px;cursor:pointer}button.primary{background:#111;color:#fff}button:disabled{opacity:.35;cursor:not-allowed}input[type=file]{display:none}p{color:#666;line-height:1.6}.hint{font-size:12px}#status{min-height:24px}.wrap{overflow:auto;margin:35px auto}.grid{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));width:max-content;margin:auto;border-top:1px solid;border-left:1px solid}.cell{width:var(--cell);height:var(--cell);border-right:1px solid;border-bottom:1px solid;display:flex;justify-content:center;align-items:center;font-size:20px}.empty{background:#222}.clue{background:#eee;position:relative;font-size:9px;line-height:1.1;padding:3px;overflow:hidden;overflow-wrap:anywhere}.arrow{font-size:15px;font-weight:bold;position:absolute;bottom:0;right:2px}.letter{font-weight:600}.solution .answer{visibility:visible}.answer{visibility:hidden}.legend{max-width:700px;margin:20px auto;text-align:left}details{text-align:left;max-width:700px;margin:30px auto}textarea{width:100%;height:100px;border:1px solid #ccc;padding:10px}@media print{header,.bar,details,.hint,#status,.legend{display:none!important}main{padding:0}.wrap{overflow:visible;margin:0}.grid{--cell:min(8mm,calc(180mm / var(--cols)))!important}.cell{font-size:10pt}.clue{font-size:5pt}.arrow{font-size:9pt}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}@page{margin:12mm}}
+*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:14px system-ui}header{border-bottom:1px solid #ddd;padding:20px 5%;display:flex;align-items:center;justify-content:space-between}h1{font-size:17px;margin:0}main{max-width:1100px;margin:auto;padding:36px 20px;text-align:center}.bar{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}button,.upload{font:inherit;background:white;border:1px solid #222;padding:10px 15px;cursor:pointer}button.primary{background:#111;color:#fff}button:disabled{opacity:.35;cursor:not-allowed}input[type=file]{display:none}p{color:#666;line-height:1.6}.hint{font-size:12px}#status{min-height:24px}.wrap{overflow:auto;margin:35px auto}.grid{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));width:max-content;margin:auto;border-top:1px solid;border-left:1px solid}.cell{width:var(--cell);height:var(--cell);border-right:1px solid;border-bottom:1px solid;display:flex;justify-content:center;align-items:center;font-size:20px}.empty{background:#222}.clue{background:#eee;position:relative;font-size:9px;line-height:1.1;padding:3px;overflow:hidden;overflow-wrap:anywhere}.arrow{font-size:15px;font-weight:bold;position:absolute;bottom:0;right:2px}.letter{font-weight:600}.solution .answer{visibility:visible}.answer{visibility:hidden}.legend{max-width:700px;margin:20px auto;text-align:left}details{text-align:left;max-width:700px;margin:30px auto}textarea{width:100%;height:100px;border:1px solid #ccc;padding:10px}
 
 /* Newspaper-style clues: each definition has exactly one boundary arrow. */
 .cell{position:relative}
@@ -22,10 +22,29 @@
 .metrics span{border:1px solid #ddd;padding:5px 8px;font-size:12px}
 .grid .empty{background:#222}
 .letter .answer{font-size:clamp(10px,calc(var(--cell)*.33),22px)}
-@media print{.options,.metrics{display:none!important}.grid{--cell:min(18mm,calc(180mm / var(--cols,10)))!important}.letter .answer{font-size:clamp(8pt,calc(var(--cell)*.32),16pt)}.clue-part.active-clue{background:#f0f0f0}.letter.active-word{background:white}.entry-arrow.active-arrow{color:#111}}
+/* Print uses two independent copies, with square cells fitted to both page axes.
+   Keep the copies off-screen until printing so their clue text can be measured. */
+.print-document{position:fixed;left:-10000px;top:0;width:186mm;visibility:hidden;pointer-events:none}
+.print-sheet{width:100%;height:272mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7mm;text-align:center;break-inside:avoid;page-break-inside:avoid}
+.print-grid{--cell:min(calc(184mm / var(--cols)),calc(267mm / var(--rows)))!important;margin:0;flex:none}
+.print-correction .print-grid{--cell:min(calc(122mm / var(--cols)),calc(172mm / var(--rows)))!important}
+.print-correction h2{margin:0;font:600 13pt system-ui;line-height:1.3}
+.print-grid .letter .answer{font-size:clamp(7pt,calc(var(--cell)*.33),20pt)}
+.print-grid:not(.solution) .answer{visibility:hidden!important}
+.print-grid.solution .answer{visibility:visible!important}
+@page{size:A4 portrait;margin:12mm}
+@media print{
+  html,body{margin:0;padding:0;background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  header,main{display:none!important}
+  .print-document{position:static;width:100%;visibility:visible}
+  .print-sheet+.print-sheet{break-before:page;page-break-before:always}
+  .print-grid .clue-part.active-clue{background:#f0f0f0}
+  .print-grid .letter.active-word{background:#fff}
+  .print-grid .entry-arrow.active-arrow{color:#111}
+}
 .crossing-good{color:#176739;border-color:#a6caae!important;background:#f4faf5}
 .crossing-warn{color:#8e5016;border-color:#d6b895!important;background:#fff9ef}
-</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création · v3.6</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille. La connexion reprend automatiquement après un rechargement, pendant 24 h maximum dans cet onglet.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><script id="generator-source" type="text/plain">
+</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création · v3.7</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille. La connexion reprend automatiquement après un rechargement, pendant 24 h maximum dans cet onglet.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><div id="print-document" class="print-document" aria-hidden="true"></div><script id="generator-source" type="text/plain">
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
   {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
@@ -1763,9 +1782,9 @@ function makeArrow(item,anchor){
   const head=document.createElementNS(ns,'polygon');head.setAttribute('points',[tip,[base[0]-dy*4.5,base[1]+dx*4.5],[base[0]+dy*4.5,base[1]-dx*4.5]].map(p=>p.join(',')).join(' '));head.setAttribute('fill','currentColor');
   svg.append(line,head);return svg;
 }
-function fitClues(){
-  // Use proportional text sizes so the print layout scales along with the cells.
-  for(const part of grid.querySelectorAll('.clue-part')){
+function fitClues(root=grid){
+  // Fit each copy at its own cell size.
+  for(const part of root.querySelectorAll('.clue-part')){
     const t=part.firstElementChild;if(!part.clientWidth||!part.clientHeight)continue;
     const style=getComputedStyle(part),maxHeight=part.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
     let scale=.15;
@@ -1782,6 +1801,21 @@ function fitClues(){
         if(t.scrollHeight<=maxHeight+1)break;
       }
     }
+  }
+}
+function preparePrint(){
+  const target=$('#print-document');target.replaceChildren();if(!lastGrid)return;
+  for(const correction of [false,true]){
+    const sheet=document.createElement('section');sheet.className='print-sheet'+(correction?' print-correction':'');
+    if(correction){const title=document.createElement('h2');title.textContent='Correction';sheet.append(title)}
+    const copy=grid.cloneNode(true);copy.removeAttribute('id');
+    copy.className='grid print-grid'+(correction?' solution':'');
+    copy.style.setProperty('--rows',lastGrid.height);
+    copy.style.removeProperty('--cell');
+    for(const node of copy.querySelectorAll('[tabindex],.active-clue,.active-word,.active-arrow')){
+      node.removeAttribute('tabindex');node.classList.remove('active-clue','active-word','active-arrow');
+    }
+    sheet.append(copy);target.append(sheet);fitClues(copy);
   }
 }
 function render(g){
@@ -1819,16 +1853,16 @@ function render(g){
     part.addEventListener('focus',()=>{focused=true;highlight()});
     part.addEventListener('blur',()=>{focused=false;highlight()});
   }
-  fitClues();
+  fitClues();preparePrint();
   show=false;$('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;
   const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s) · '+st.crossingCoverage+' % de lettres croisées'+(st.strict?' · grille intégralement croisée':' · grille partiellement croisée');
   const metrics=$('#metrics');metrics.replaceChildren();for(const [t,className] of [[g.placed.length+' mots',''],[st.theme+' du thème',''],[st.fillers+' de complément',''],[st.crossings+'/'+st.letters+' lettres croisées',st.uncrossed===0?'crossing-good':'crossing-warn'],[st.components+' ensemble(s)',st.components===1?'crossing-good':'crossing-warn'],[st.separationBars+' séparateur(s)',st.separationBars===0?'crossing-good':'crossing-warn'],[st.bentArrows+' flèches coudées',''],[st.doubleClues+' cases doubles',''],[st.restarts+' recherches','']]){const el=document.createElement('span');el.textContent=t;if(className)el.className=className;metrics.append(el)}
   $('#unplaced').textContent=(g.pending.length?'Mots importés non utilisés : '+g.pending.map(x=>x.word).join(', '):'Tous les mots importés ont été utilisés.')+(st.fillers?' · Compléments : '+g.placed.filter(w=>w.filler).map(w=>w.word).join(', '):'');
   saveGridSession();
 }
-window.addEventListener('resize',fitClues);window.addEventListener('beforeprint',fitClues);window.addEventListener('afterprint',fitClues);
+window.addEventListener('resize',()=>fitClues());window.addEventListener('beforeprint',preparePrint);window.addEventListener('afterprint',()=>fitClues());
 function setSolution(value){show=!!value;grid.classList.toggle('solution',show);$('#solution').textContent=show?'Masquer le corrigé':'Afficher le corrigé';saveGridSession()}
-$('#solution').onclick=()=>setSolution(!show);$('#print').onclick=()=>window.print();
+$('#solution').onclick=()=>setSolution(!show);$('#print').onclick=()=>{preparePrint();window.print()};
 try{
   const saved=readTab(gridSessionKey),g=saved?.grid;
   if(g&&Number.isInteger(g.width)&&Number.isInteger(g.height)&&g.width>=3&&g.width<=30&&g.height>=3&&g.height<=30&&Array.isArray(g.cells)&&g.stats&&Array.isArray(g.placed)&&Array.isArray(g.pending)){
@@ -1899,7 +1933,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 if(mcpSession){if(validSession())connectSession();else forgetSession('Session expirée. Saisis la clé propriétaire.')}
 async function handleCommand(ws,m){
   const respond=payload=>{if(socket===ws&&ws.readyState===1)try{ws.send(JSON.stringify({type:'result',id:m.id,...payload}))}catch{}};
-  try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),moteur:'3.6',options:{mots_complementaires:$('#fillers').checked,duree_ms:Number($('#search-time').value)},reserve_complementaire:entries($('#custom-fillers')).map(x=>({mot:x.word,definition:x.clue})),grille:lastGrid?{statistiques:lastGrid.stats,cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_complementaires:lastGrid.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){if(generating)throw Error('Génération en cours');const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>300||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;lastSignature=null;saveGridSession();grid.innerHTML='';$('#metrics').replaceChildren();$('#unplaced').textContent='';savePreferences();$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='add_words'){
+  try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),moteur:'3.7',options:{mots_complementaires:$('#fillers').checked,duree_ms:Number($('#search-time').value)},reserve_complementaire:entries($('#custom-fillers')).map(x=>({mot:x.word,definition:x.clue})),grille:lastGrid?{statistiques:lastGrid.stats,cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_complementaires:lastGrid.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){if(generating)throw Error('Génération en cours');const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>300||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;lastSignature=null;saveGridSession();grid.innerHTML='';$('#metrics').replaceChildren();$('#unplaced').textContent='';savePreferences();$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='add_words'){
  if(generating)throw Error('Génération en cours');
  const {mots,complementaires=true}=m.args;if(typeof complementaires!=='boolean'||!Array.isArray(mots)||!mots.length||mots.length>100||mots.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');
  const target=complementaires?$('#custom-fillers'):data,existing=entries(target),all=new Map(existing.map(w=>[w.word,w.clue]));
@@ -1908,7 +1942,7 @@ async function handleCommand(ws,m){
  if(all.size>(complementaires?1000:300))throw Error('Réserve pleine');
  target.value=[...all].map(([mot,def])=>csv(mot)+';'+csv(def)).join('\n');savePreferences();lastSignature=null;saveGridSession();status.textContent=added+' nouveau(x) mot(s) ajouté(s). Relance la génération.';
  value={ajoutes:added,total:all.size,complementaires};
-}else if(m.name==='generate_grid'){const {colonnes,lignes}=m.args;if(!Number.isInteger(colonnes)||!Number.isInteger(lignes)||colonnes<3||colonnes>30||lignes<3||lignes>30)throw Error('Dimensions invalides');if(!entries().length)throw Error('Aucun mot valide');$('#cols').value=colonnes;$('#rows').value=lignes;if(m.args.mots_complementaires!==undefined)$('#fillers').checked=m.args.mots_complementaires;if(m.args.duree_ms!==undefined&&[2500,5000,8000].includes(m.args.duree_ms))$('#search-time').value=m.args.duree_ms;const g=await generateGrid({allowFiller:m.args.mots_complementaires??$('#fillers').checked,budgetMs:m.args.duree_ms??Number($('#search-time').value)});value={colonnes,lignes,moteur:'3.6',statistiques:g.stats,mots_places:g.placed.map(x=>x.word),mots_complementaires:g.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:g.pending.map(x=>x.word)}}else throw Error('Commande inconnue');respond({ok:true,value})
+}else if(m.name==='generate_grid'){const {colonnes,lignes}=m.args;if(!Number.isInteger(colonnes)||!Number.isInteger(lignes)||colonnes<3||colonnes>30||lignes<3||lignes>30)throw Error('Dimensions invalides');if(!entries().length)throw Error('Aucun mot valide');$('#cols').value=colonnes;$('#rows').value=lignes;if(m.args.mots_complementaires!==undefined)$('#fillers').checked=m.args.mots_complementaires;if(m.args.duree_ms!==undefined&&[2500,5000,8000].includes(m.args.duree_ms))$('#search-time').value=m.args.duree_ms;const g=await generateGrid({allowFiller:m.args.mots_complementaires??$('#fillers').checked,budgetMs:m.args.duree_ms??Number($('#search-time').value)});value={colonnes,lignes,moteur:'3.7',statistiques:g.stats,mots_places:g.placed.map(x=>x.word),mots_complementaires:g.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:g.pending.map(x=>x.word)}}else throw Error('Commande inconnue');respond({ok:true,value})
   }catch(err){respond({ok:false,error:String(err.message||err)})}
 }
 </script></html>
