@@ -3,7 +3,15 @@
 
 /* The bold rules separate adjacent letters that belong to distinct answers. */
 .cell{position:relative}.clue{padding:0;display:flex;flex-direction:column;align-items:stretch;justify-content:stretch;overflow:visible;background:#e7e7e7}.clue-part{position:relative;display:flex;flex:1;align-items:center;justify-content:center;text-align:center;padding:2px 3px 11px;min-height:0;min-width:0;overflow:hidden;font-size:clamp(7px,calc(var(--cell)*.155),12px);line-height:1.04;overflow-wrap:anywhere}.clue-part+.clue-part{border-top:1px solid #444}.clue-part.long{font-size:clamp(6px,calc(var(--cell)*.115),9px)}.clue-part .direction{position:absolute;bottom:0;right:3px;font-size:clamp(10px,calc(var(--cell)*.23),16px);font-weight:800;line-height:1;color:#171717}.clue-part.filler{background:#eeeeee}.entry-arrow{position:absolute;font-size:clamp(9px,calc(var(--cell)*.24),16px);line-height:1;font-weight:800;color:#111;z-index:2;pointer-events:none;background:#fff}.from-left{left:1px;top:50%;transform:translateY(-50%)}.from-right{right:1px;top:50%;transform:translateY(-50%)}.from-top{top:0;left:50%;transform:translateX(-50%)}.from-bottom{bottom:0;left:50%;transform:translateX(-50%)}.bar-right{border-right:3px solid #222}.bar-bottom{border-bottom:3px solid #222}.options{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}.options label{display:flex;align-items:center;gap:5px}.metrics{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;color:#444;margin-top:12px}.metrics span{border:1px solid #ddd;padding:5px 8px;font-size:12px}.grid .empty{background:#222}.letter .answer{font-size:clamp(13px,calc(var(--cell)*.35),25px)}@media print{.options,.metrics{display:none!important}.grid{--cell:min(18mm,calc(180mm / var(--cols,10)))!important}.clue-part{font-size:clamp(4pt,calc(var(--cell)*.15),8pt);padding:1px 2px 8px}.clue-part.long{font-size:clamp(3pt,calc(var(--cell)*.115),6pt)}.clue-part .direction,.entry-arrow{font-size:clamp(6pt,calc(var(--cell)*.22),12pt)}.letter .answer{font-size:clamp(8pt,calc(var(--cell)*.32),16pt)}} 
-</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details></main><script id="generator-source" type="text/plain">
+
+/* Deux départs issus du même côté restent lisibles. */
+.entry-arrow.pair-first.from-left,.entry-arrow.pair-first.from-right{top:29%}
+.entry-arrow.pair-second.from-left,.entry-arrow.pair-second.from-right{top:70%}
+.entry-arrow.pair-first.from-top,.entry-arrow.pair-first.from-bottom{left:29%}
+.entry-arrow.pair-second.from-top,.entry-arrow.pair-second.from-bottom{left:70%}
+.crossing-good{color:#176739;border-color:#a6caae!important;background:#f4faf5}
+.crossing-warn{color:#8e5016;border-color:#d6b895!important;background:#fff9ef}
+</style><header><h1>MOTS FLÉCHÉS</h1><span>Atelier de création</span></header><main><details><summary>Connexion MCP</summary><p>Connecte cette page pour permettre au MCP de lire et modifier la grille.</p><input id="mcp-key" type="password" autocomplete="off" placeholder="Clé propriétaire"><button id="mcp-connect">Connecter</button><button id="mcp-disconnect">Déconnecter</button><p id="mcp-status">Déconnecté</p></details><div class="bar"><label class="upload">Importer un CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Colonnes <input id="cols" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><label>Lignes <input id="rows" type="number" min="3" max="30" value="10" style="width:55px;padding:8px"></label><button id="generate" class="primary">Générer</button><button id="solution" disabled>Afficher le corrigé</button><button id="print" disabled>Exporter en PDF</button></div><div class="options"><label><input id="fillers" type="checkbox" checked> Autoriser les mots de complément</label><label>Temps de recherche <select id="search-time"><option value="2500">Rapide (2,5 s)</option><option value="5000" selected>Normal (5 s)</option><option value="8000">Approfondi (8 s)</option></select></label></div><p class="hint">CSV : une colonne « mot » et une colonne « definition », séparées par ; ou ,</p><p id="status">Importe ton fichier CSV pour commencer.</p><div class="metrics" id="metrics"></div><div class="wrap"><div id="grid"></div></div><div id="unplaced" class="legend"></div><details><summary>Voir ou modifier les mots importés</summary><p>Une ligne par mot : MOT;Définition</p><textarea id="data" placeholder="CHAT;Félin domestique&#10;PIANO;Instrument à touches"></textarea></details><details><summary>Mots de complément personnalisés</summary><p>Ajoute des mots généraux et leurs définitions (un par ligne, MOT;Définition). Le MCP peut enrichir cette réserve sans modifier le thème.</p><textarea id="custom-fillers" placeholder="RIVE;Bord d’un fleuve&#10;LAC;Étendue d’eau"></textarea><p class="hint" id="custom-count"></p></details></main><script id="generator-source" type="text/plain">
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
   {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
@@ -312,11 +320,1232 @@ YAK;Bovidé du Tibet
 YEN;Monnaie japonaise
 ZEN;Serein`;
 const FILLERS=FILLER_TEXT.split('\n').map(s=>{const [word,clue]=s.split(';');return {word,clue,filler:true}}).filter(w=>!['RELA','RAC','SILE','SOM','SOR','URE','VAU','LEU','LAP','LAD','EL','NO','LI','MEL','BIC','TAC'].includes(w.word));
-function generate(words,width,height,{allowFiller=true, budgetMs=2500, random=Math.random}={}){
+
+const EXTRA_FILLER_TEXT = `AB;Groupe sanguin
+AD;Dans ad hoc
+AH;Cri de surprise
+AM;Avant midi (anglais)
+AN;Douze mois
+BI;Préfixe de deux
+BU;Avalé
+CA;Cela, familièrement
+DA;Oui, en russe
+DO;Note musicale
+EH;Interjection
+EM;Cadratin anglais
+FA;Note musicale
+FR;France en abrégé
+HA;Exclamation
+HE;Appel bref
+HI;Salut anglais
+HO;Interjection
+IF;Conifère
+IN;À la mode
+IS;Est en anglais
+KO;Hors combat
+LU;Parcouru
+OK;D'accord
+OS;Partie du squelette
+PC;Ordinateur personnel
+PO;Fleuve italien
+PS;Ajout à une lettre
+RB;Rubidium
+RN;Route nationale
+SA;Possessif
+SI;Oui en espagnol
+SU;Appris
+TV;Télévision
+UE;Union européenne
+UI;Unité internationale
+UN;Article indéfini
+UV;Ultraviolets
+WC;Toilettes
+AA;Lave volcanique rugueuse
+ADO;Jeune personne
+AGI;Passé à l'action
+AIE;Cri de douleur
+AIR;Ce qu'on respire
+AIS;Planche ancienne
+ALL;Tout en anglais
+ARA;Perroquet coloré
+ARE;Unité de surface
+AUX;À les
+AVE;Salut latin
+AXE;Ligne centrale
+BAI;Cheval brun
+BAN;Proclamation
+BAT;Selle de bête de somme
+BEE;Abeille anglaise
+BEL;Beau devant une voyelle
+BEN;Eh bien, familièrement
+BET;Deuxième lettre hébraïque
+BEY;Ancien titre turc
+BID;Enchère anglaise
+BIN;Petit conteneur anglais
+BIO;Issu de l'agriculture biologique
+BIS;Encore une fois
+BIT;Unité informatique
+BOB;Chapeau souple
+BOF;Marque l'indifférence
+BOP;Style de jazz
+BOT;Robot logiciel
+BOX;Compartiment
+BRR;Frisson sonore
+BUG;Erreur informatique
+BUN;Petit pain anglais
+BUT;Objectif
+CAB;Taxi anglais
+CAF;Caisse d'allocations
+CAP;Direction
+CAT;Chat en anglais
+CDI;Contrat permanent
+CES;Ceux-là
+CET;Démonstratif masculin
+CHU;Hôpital universitaire
+CID;Seigneur castillan
+CIS;Opposé de trans
+COI;Complément indirect
+COS;Cosinus
+COX;Pomme Cox
+CPU;Processeur
+CRS;Police républicaine
+DAM;Préjudice
+DAN;Grade de judo
+DEL;Touche de suppression
+DES;Article pluriel
+DIA;Cri au cheval vers la gauche
+DIE;Ville de la Drôme
+DIN;Institut allemand de normes
+DIT;Prononcé
+DOC;Docteur (familier)
+DOL;Manœuvre frauduleuse
+DOM;Titre monastique
+DON;Cadeau
+DOT;Apport au mariage
+DRU;Dense, serré
+DUC;Noble
+DUE;À régler
+DUR;Non mou
+DUS;À payer
+DUT;Ancien diplôme universitaire
+EAN;Code-barres européen
+EAU;Liquide à boire
+ECU;Ancienne monnaie
+EDF;Électricité de France
+EGO;Moi profond
+ELF;Elfe en anglais
+ELLE;Pronom féminin
+ENT;Environnement numérique de travail
+EON;Période géologique
+ERA;Ère en anglais
+ERG;Unité d'énergie
+ESA;Agence spatiale européenne
+EST;Le levant
+ETA;Lettre grecque
+ETC;Et le reste
+EUS;Possédés
+EUT;Posséda
+EXE;Fichier exécutable
+FAC;Université, familièrement
+FAD;Mode passagère en anglais
+FAI;Fournisseur d'accès Internet
+FAN;Admirateur
+FAQ;Questions fréquentes
+FAT;Prétentieux
+FBI;Police fédérale américaine
+FES;Ville marocaine
+FIE;Accorde sa confiance
+FIS;Effectuai
+FIT;Effectua
+FIX;Correctif informatique
+FLU;Grippe en anglais
+FOB;Franco à bord
+FOR;Tribunal intérieur
+FUI;Pris la fuite
+FUN;Amusement anglais
+FUT;Verbe être au passé
+GAG;Plaisanterie visuelle
+GAL;Unité d'accélération
+GAP;Préfecture des Hautes-Alpes
+GAY;Homosexuel
+GET;Obtenir en anglais
+GIG;Concert en anglais
+GIN;Alcool de genièvre
+GIS;Repose
+GIT;Repose (verbe gésir)
+GNU;Antilope africaine
+GOA;État indien
+GOD;Dieu anglais
+GON;Grade, unité d'angle
+GOT;Obtenu en anglais
+GUE;Passage peu profond
+GUI;Plante parasite
+GUS;Individu (familier)
+HAD;Avait en anglais
+HAI;Détesté
+HAM;Jambon anglais
+HAN;Soupir d'effort
+HAS;A en anglais
+HAT;Chapeau anglais
+HEM;Interjection de gêne
+HER;Son, à elle (anglais)
+HIC;Difficulté
+HIE;Outil de paveur
+HIM;Lui en anglais
+HIP;À la mode en anglais
+HIT;Succès musical
+HOT;Chaud en anglais
+HUB;Plateforme de connexion
+HUM;Marque l'hésitation
+HUT;Cabane anglaise
+ICE;Glace anglaise
+ICI;À cet endroit
+IDE;Infirmier diplômé d'État
+IFS;Conifères
+ILS;Pronom masculin pluriel
+IME;Institut médico-éducatif
+IMP;Diablotin anglais
+INA;Institut national de l'audiovisuel
+INK;Encre anglaise
+INN;Auberge anglaise
+ION;Atome chargé
+IOS;Système mobile Apple
+IRA;Se rendra
+IRE;Colère
+IRL;Dans la vraie vie (sigle)
+ISO;Organisation de normalisation
+IST;Infection sexuellement transmissible
+ITS;Son en anglais (neutre)
+JAB;Direct de boxe
+JAM;Confiture en anglais
+JAR;Jarre anglaise
+JET;Projection
+JOB;Emploi (familier)
+JOG;Course lente
+JOY;Joie en anglais
+JUS;Liquide extrait
+KEY;Clé anglaise
+KIF;Plaisir (familier)
+KIN;Famille anglaise
+KIT;Ensemble prêt à monter
+KOI;Carpe japonaise
+LAI;Poème médiéval
+LAN;Réseau local (sigle)
+LAS;Fatigué
+LAT;Letton (ancienne monnaie)
+LED;Diode lumineuse
+LEE;Abri du vent en anglais
+LEG;Jambe anglaise
+LEI;Monnaie roumaine au pluriel
+LES;Article pluriel
+LET;Balle à rejouer au tennis
+LEV;Monnaie bulgare
+LIA;Attacha
+LIE;Dépôt du vin
+LIN;Plante textile
+LIP;Lèvre anglaise
+LIS;Fleur blanche
+LIT;Meuble de repos
+LIV;Cinquante-quatre en romain
+LOA;Location avec option d'achat
+LOB;Balle haute au tennis
+LOG;Journal informatique
+LOS;Groupe de lots (allemand)
+LUA;Langage de script
+LUE;Parcourue des yeux
+LUI;Pronom tonique
+LUS;Parcourus des yeux
+LUT;Soudure de verre
+MAC;Ordinateur Apple
+MAI;Cinquième mois
+MAL;Opposé de bien
+MAS;Ferme provençale
+MAT;Non brillant
+MEC;Garçon (familier)
+MER;Étendue salée
+MES;À moi, au pluriel
+MET;Plat préparé
+MIA;Prénom féminin
+MID;Milieu en anglais
+MIE;Intérieur du pain
+MIS;Placés
+MIT;Plaça
+MIX;Mélange
+MOB;Vélomoteur (familier)
+MOD;Modification de jeu
+MOE;Maîtrise d'œuvre
+MOI;Pronom tonique
+MOL;Mole (unité, symbole mol)
+MON;À moi
+MOT;Unité de vocabulaire
+MOU;Sans fermeté
+MUE;Changement de peau
+MUG;Grande tasse
+MUR;Paroi
+NAN;Non (familier)
+NAS;Stockage réseau
+NEE;Venue au monde
+NEF;Partie d'église
+NEO;Préfixe signifiant nouveau
+NES;Venus au monde
+NET;Propre
+NEZ;Organe olfactif
+NIA;Contesta
+NID;Abri d'oiseau
+NIE;Refuse d'admettre
+NIL;Fleuve africain
+NOE;Constructeur de l'arche
+NOM;Désignation
+NON;Refus
+NOS;À nous
+NUA;Déshabilla
+NUE;Déshabillée
+NUI;Fait du tort
+NUL;Sans valeur
+NUS;Déshabillés
+OBI;Ceinture japonaise
+OCA;Tubercule andin
+ODE;Poème lyrique
+OFF;Hors service
+OHE;Appel
+OIE;Palmipède
+OLE;Cri d'encouragement
+OMS;Organisation mondiale de la santé
+ONG;Organisation non gouvernementale
+ONU;Organisation des Nations unies
+ONT;Possèdent
+OPA;Offre publique d'achat
+ORS;Parures en métal précieux
+OSE;Prend le risque
+OST;Armée médiévale
+OTC;Médicament sans ordonnance (anglais)
+OTA;Mise à jour à distance (anglais)
+OUF;Cri de soulagement
+OUI;Affirmation
+OUT;Dehors en anglais
+OWL;Chouette anglaise
+PAF;Bruit d'un choc
+PAL;Pieu
+PAN;Partie de mur
+PAR;Préposition
+PAS;Enjambée
+PAT;Égalité aux échecs
+PEL;Plan épargne logement
+PEN;Stylo anglais
+PEP;Énergie familière
+PET;Gaz intestinal
+PEU;Pas beaucoup
+PIC;Sommet
+PIE;Oiseau bavard
+PIF;Nez (familier)
+PIN;Conifère
+PIS;Mamelle
+PIU;Plus en italien
+PLI;Marque de pliure
+PLU;Tombé du ciel (pleuvoir)
+POD;Capsule anglaise
+POP;Style musical
+POT;Récipient
+POU;Parasite du cuir chevelu
+PRE;Prairie
+PRO;Professionnel
+PSI;Lettre grecque
+PUB;Annonce commerciale
+PUR;Sans mélange
+PUS;Liquide infectieux
+QCM;Questionnaire à choix multiples
+QUA;En tant que (latin)
+QUE;Pronom relatif
+QUI;Pronom interrogatif
+RAB;Supplément (familier)
+RAD;Radian (symbole)
+RAI;Rayon de lumière
+RAM;Mémoire vive
+RAP;Genre musical
+RAS;Au niveau (à ras)
+RAT;Rongeur
+RAY;Rayon anglais
+RAZ;Courant marin
+REA;Roue de poulie
+REG;Désert de pierres
+REM;Cycle de sommeil paradoxal (sigle)
+REX;Roi en latin
+RIA;Vallée fluviale envahie par la mer
+RIE;Rigole
+RIO;Rivière en espagnol
+RIP;Repose en paix (sigle)
+RIS;Rit
+RIT;Rigola
+RIZ;Céréale
+ROC;Rocher
+ROI;Monarque
+ROM;Mémoire morte (sigle)
+ROT;Éructation
+RUE;Voie urbaine
+RUN;Course en anglais
+RUT;Période des amours animales
+SAC;Contenant
+SAI;Petit singe
+SAL;Sel en latin
+SAM;Prénom mixte
+SAR;Poisson méditerranéen
+SAS;Passage étanche
+SCI;Société civile immobilière
+SEC;Sans eau
+SEL;Condiment
+SEN;Monnaie divisionnaire japonaise
+SEP;Sclérose en plaques (sigle)
+SES;À lui, au pluriel
+SET;Manche au tennis
+SIC;Ainsi (latin)
+SIG;Système d'information géographique
+SIM;Carte de téléphone
+SIR;Titre anglais
+SIX;Après cinq
+SKA;Genre musical jamaïcain
+SKI;Glisse sur neige
+SNA;Sous-marin nucléaire d'attaque
+SNC;Société en nom collectif
+SOB;Sanglot anglais
+SOC;Pièce de charrue
+SOI;Pronom réfléchi
+SOL;Surface terrestre
+SON;Vibration audible
+SOS;Signal de détresse
+SOT;Peu intelligent
+SOU;Ancienne monnaie
+SPA;Station thermale
+SPI;Voile de portant
+SPY;Espion anglais
+STP;S'il te plaît (sigle)
+SUC;Liquide végétal
+SUD;Point cardinal
+SUE;Transpire
+SUR;Certain
+SUS;Connus
+SUV;Véhicule utilitaire sport
+TAC;Bruit bref
+TAF;Travail (familier)
+TAS;Amas
+TAU;Lettre grecque
+TEE;Support de balle de golf
+TEL;De cette sorte
+TES;À toi, au pluriel
+TIC;Geste involontaire
+TIF;Cheveu (familier)
+TIG;Soudage sous gaz inerte
+TIN;Étain anglais
+TIR;Action de lancer
+TOC;Bruit sec
+TOI;Pronom tonique
+TON;Nuance
+TOP;Sommet
+TOR;Éminence rocheuse
+TOT;De bonne heure
+TRI;Classement
+TSA;Trouble du spectre autistique
+TUA;Donna la mort
+TUE;Donne la mort
+TUF;Roche poreuse
+TUT;Se tut
+UFO;OVNI en anglais
+UNE;Article féminin
+UNI;Sans motif
+UNS;Les uns
+UPS;Alimentation de secours (anglais)
+URI;Identifiant de ressource (sigle)
+URL;Adresse web
+USA;États-Unis
+USE;A servi
+VAL;Vallée
+VAN;Fourgon
+VAR;Département provençal
+VAS;Te rends
+VER;Animal rampant
+VIA;En passant par
+VIE;Existence
+VIF;Plein de vie
+VIL;Méprisable
+VIN;Boisson de raisin
+VIP;Personnalité importante
+VIS;Fixation filetée
+VIT;Verbe vivre
+VOL;Déplacement aérien
+VUE;Perception visuelle
+VUS;Aperçus
+WAN;Réseau étendu (sigle)
+WEB;Toile numérique
+WIFI;Réseau sans fil
+YAK;Bovidé tibétain
+YEN;Monnaie japonaise
+YES;Oui en anglais
+YIN;Opposé du yang
+ZAC;Zone d'aménagement concerté
+ZAP;Changement de chaîne
+ZAZ;Chanteuse française
+ZEN;Serein
+ZIP;Fichier compressé
+ZOE;Prénom féminin
+ZOO;Parc animalier
+ABAT;Fait tomber
+ABBE;Prêtre
+ABOI;Cri de chien
+ABUS;Excès
+ACRE;Piquant
+ACTE;Action officielle
+ADIEU;Au revoir définitif
+AERE;Ventilé
+AIDE;Assistance
+AIGU;Perçant
+AILE;Membre d'oiseau
+AINE;Le plus âgé
+AINSI;De cette manière
+AIRE;Surface
+AISE;Confort
+AJONC;Arbuste épineux
+ALLER;Se déplacer
+ALLO;Appel téléphonique
+ALPE;Pâturage de montagne
+AMAS;Groupe
+AMEN;Ainsi soit-il
+AMER;De saveur âpre
+AMIE;Proche au féminin
+AMIS;Camarades
+AMOK;Frénésie violente
+AMOUR;Sentiment tendre
+ANAL;Relatif à l'anus
+ANCRE;Retient le navire
+ANGE;Messager céleste
+ANIS;Plante aromatique
+ANSE;Petite baie
+APRE;Rude
+AQUA;Eau en latin
+ARABE;Langue sémitique
+ARBRE;Plante ligneuse
+ARCS;Courbes
+ARENE;Piste antique
+ARES;Dieu grec de la guerre
+ARIA;Air d'opéra
+ARME;Instrument de combat
+AROME;Parfum
+ARTS;Disciplines créatives
+ASIE;Continent
+ASILE;Refuge
+ASPE;Poisson d'eau douce
+ASSEZ;Suffisamment
+ASTRE;Corps céleste
+ATLAS;Recueil de cartes
+ATOME;Unité de matière
+ATOUT;Avantage
+AUBE;Lever du jour
+AUGE;Bac pour animaux
+AULNE;Arbre des zones humides
+AUNER;Mesurer à l'aune
+AUTO;Voiture
+AVAL;Vers le bas du fleuve
+AVANT;Opposé d'après
+AVEC;En compagnie de
+AVEN;Gouffre calcaire
+AVEU;Admission
+AVIS;Opinion
+AXES;Lignes de rotation
+AZUR;Bleu du ciel
+BAIE;Anse marine
+BAIL;Contrat de location
+BAIN;Immersion
+BAIS;Chevaux bruns
+BALE;Ville suisse
+BALLE;Projectile rond
+BANAL;Ordinaire
+BANC;Siège allongé
+BANDE;Groupe
+BANS;Proclamations
+BARBE;Poils du menton
+BARDE;Poète celte
+BARIL;Tonnelet
+BARS;Débits de boissons
+BASE;Fondement
+BASSE;Voix grave
+BAVE;Salive
+BEAU;Agréable à voir
+BECS;Bouches d'oiseaux
+BELLE;Jolie
+BENI;Consacré
+BERGE;Rive
+BETA;Lettre grecque
+BETE;Animal
+BEVUE;Gaffe
+BIEN;Contraire de mal
+BIERE;Boisson maltée
+BIJOU;Petit ornement
+BILE;Liquide digestif
+BILL;Prénom anglais
+BILAN;Évaluation
+BIOME;Zone écologique
+BISE;Petit vent froid
+BISON;Grand bovidé
+BISOU;Baiser
+BLANC;Couleur de neige
+BLEU;Couleur du ciel
+BLOC;Masse compacte
+BLOG;Journal en ligne
+BOAS;Grands serpents
+BOEUF;Bovin castré
+BOIRE;Avaler un liquide
+BOIS;Matière de l'arbre
+BOITE;Récipient
+BOLAS;Arme de jet (pluriel)
+BOLS;Récipients
+BONDE;Bouchon d'évier
+BOND;Saut
+BONS;De qualité
+BONTE;Gentillesse
+BORD;Limite
+BOSSE;Protubérance
+BOTTE;Chaussure haute
+BOUE;Terre mouillée
+BOUC;Mâle de la chèvre
+BOUM;Bruit d'explosion
+BOURG;Petite ville
+BOUT;Extrémité
+BOYAU;Intestin
+BRAIE;Pantalon gaulois
+BRAS;Membre supérieur
+BRAVE;Courageux
+BREF;Court
+BRIE;Fromage francilien
+BRIN;Petit filament
+BRISE;Vent léger
+BROIE;Écrase
+BRUIT;Son
+BRUME;Brouillard léger
+BRUN;Châtain
+BRUTE;Personne violente
+BUCHE;Morceau de bois
+BUEE;Condensation
+BUSE;Rapace
+BUSTE;Haut du corps
+BUTIN;Prise
+CABLE;Fil de transmission
+CADET;Moins âgé
+CAFE;Boisson torréfiée
+CAGE;Enclos
+CAHOT;Secousse
+CAIRN;Amas de pierres
+CALE;Coin de blocage
+CALIN;Geste tendre
+CALME;Tranquille
+CAMP;Cantonement
+CANAL;Voie d'eau
+CANNE;Bâton
+CAPE;Manteau sans manches
+CAPS;Directions
+CARAT;Unité de joaillerie
+CARGO;Navire marchand
+CARIE;Trou dentaire
+CARPE;Poisson d'eau douce
+CARRE;Quadrilatère régulier
+CARTE;Plan géographique
+CASE;Compartiment
+CASSE;Brise
+CASTE;Groupe social fermé
+CATCH;Lutte spectacle
+CAUSE;Raison
+CAVE;Sous-sol
+CEDRE;Conifère
+CEINT;Entouré
+CELA;Cette chose
+CENE;Dernier repas du Christ
+CENTS;Centimes
+CEPES;Champignons
+CERF;Grand cervidé
+CERNE;Marque sous l'œil
+CHAI;Lieu de vinification
+CHAIR;Tissu du corps
+CHAMP;Terrain cultivé
+CHANT;Suite de notes
+CHAR;Véhicule blindé
+CHAT;Félin
+CHAUD;À température élevée
+CHEF;Responsable
+CHEZ;Au domicile de
+CHIEN;Canidé domestique
+CHIP;Puce en anglais
+CHOIX;Option
+CHOC;Heurt
+CHOPE;Grand verre
+CHOU;Légume en boule
+CHUTE;Tombe
+CIBLE;Objectif visé
+CIDRE;Boisson de pomme
+CIEL;Voûte céleste
+CIME;Sommet
+CINQ;Nombre de doigts
+CIRCE;Magicienne mythologique
+CIRE;Matière des bougies
+CITE;Ville
+CLAC;Bruit sec
+CLAIR;Lumineux
+CLAN;Groupe familial
+CLAP;Ardoise de cinéma
+CLEAN;Propre en anglais
+CLEFS;Ouvrent les portes
+CLERC;Employé de notaire
+CLES;Ouvrent les serrures
+CLIC;Bruit de souris
+CLIM;Rafraîchit l'air
+CLONE;Copie génétique
+CLOU;Pointe de métal
+CLUB;Association
+COBRA;Serpent venimeux
+COCO;Noix tropicale
+CODE;Système de signes
+COEUR;Organe ou centre
+COING;Fruit du cognassier
+COINS;Angles
+COIN;Angle
+COLAS;Colas (boissons)
+COLLE;Adhésif
+COLON;Habitant d'une colonie
+COLS;Passages montagneux
+COMA;Inconscience profonde
+COMTE;Titre de noblesse
+CONGE;Repos autorisé
+CONTE;Récit
+COPIE;Reproduction
+COQUE;Enveloppe rigide
+CORDE;Lien torsadé
+CORNE;Appendice osseux
+CORPS;Enveloppe physique
+CORSE;Île de Beauté
+COTON;Fibre textile
+COTE;Côté ou note
+COTES;Os thoraciques
+COUDE;Articulation du bras
+COULE;S'écoule
+COUP;Choc
+COUR;Espace clos
+COURS;Leçon
+COURT;Peu long
+COUSE;Assemble avec du fil
+COUT;Prix
+CRABE;Crustacé
+CRAC;Bruit de cassure
+CRANE;Boîte osseuse
+CRASE;Fusion de voyelles
+CRAVE;Corvidé à bec rouge
+CREME;Partie grasse du lait
+CREPE;Galette mince
+CRETE;Sommet dentelé
+CREUX;Cavité
+CRICS;Soulèvent des véhicules
+CRIE;Appelle fort
+CRIN;Poil de cheval
+CRISE;Moment difficile
+CROIE;Pense que (subjonctif)
+CROIX;Deux traits qui se coupent
+CROCS;Dents pointues
+CRUEL;Sans pitié
+CUIR;Peau tannée
+CUITE;Non crue
+CULTE;Pratique religieuse
+CURE;Traitement
+CUVE;Grand récipient
+CYCLE;Période répétée
+CYGNE;Grand oiseau blanc
+DAGUE;Poignard
+DALLE;Plaque de pierre
+DAME;Femme
+DANSE;Mouvements rythmés
+DARD;Aiguillon
+DATE;Jour précis
+DATTE;Fruit du palmier
+DEBAT;Discussion
+DEBIT;Volume par unité de temps
+DECOR;Ornement
+DEFIS;Challenges
+DEGAT;Dommage
+DEGRE;Unité d'angle
+DELTA;Lettre grecque
+DEMIS;Moitiés
+DENSE;Compact
+DENTS;Servent à mâcher
+DEPOT;Stockage
+DERME;Couche de la peau
+DESIR;Envie
+DETTE;Somme due
+DEUIL;Période de tristesse
+DIANE;Déesse romaine
+DIETE;Régime alimentaire
+DIGNE;Respectable
+DIGUE;Barrage
+DILUE;Rendu moins concentré
+DINER;Repas du soir
+DIODE;Composant électronique
+DIRE;Exprimer oralement
+DIVIN;Céleste
+DOIGT;Extrémité de la main
+DOLBY;Système audio
+DOLCE;Doux en italien
+DOME;Toit voûté
+DONNE;Offre
+DORER;Rendre doré
+DORME;Soit endormi
+DOSES;Quantités mesurées
+DOTE;Pourvoit
+DOUTE;Incertitude
+DOUVE;Fossé de fortification
+DOUZE;Après onze
+DOUX;Tendre
+DRAME;Événement grave
+DRAP;Linge de lit
+DRAIN;Conduit d'évacuation
+DROIT;Rectiligne
+DRONE;Aéronef sans pilote
+DROLE;Amusant
+DRUES;Denses
+DUCHE;Territoire d'un duc
+DUNES;Monticules de sable
+DUPES;Trompés
+DURCI;Rendu rigide
+DURES;Pas molles
+EAUX;Liquides à boire
+ECART;Différence
+ECHEC;Insuccès
+ECHO;Son répété
+ECLAT;Brillance
+ECOLE;Lieu d'apprentissage
+ECOT;Part à régler
+ECRAN;Surface d'affichage
+ECRIT;Mis sur papier
+ECROU;Fixation filetée
+ECUME;Mousse
+ECUS;Anciennes monnaies
+EDEN;Paradis
+EDIT;Ordonnance royale
+EGAL;Identique
+EGARD;Considération
+EGIDE;Protection
+EGOUT;Canal souterrain
+ELAN;Grand cervidé
+ELEVE;Écolier
+ELITE;Groupe distingué
+ELOGE;Louange
+ELUE;Choisie au scrutin
+ELUS;Choisis par vote
+EMAIL;Revêtement vitrifié
+EMANE;Provient
+EMERI;Abrasif
+EMET;Diffuse
+EMOI;Trouble affectif
+EMUE;Touchée
+EMUS;Touchés
+ENCRE;Liquide d'écriture
+ENVIE;Désir
+ENVOI;Expédition
+EPAIS;Pas mince
+EPEES;Armes blanches
+EPIE;Observe en cachette
+EPIS;Tiges garnies de grains
+EPOUX;Mari
+EQUIN;Relatif au cheval
+ERASE;Effacer en anglais
+ERGOT;Pointe
+ERODE;Use progressivement
+ERRE;Vitesse d'un navire
+ESSAI;Tentative
+ETAGE;Niveau d'immeuble
+ETAIN;Métal blanc
+ETAL;Table de marché
+ETANG;Petite étendue d'eau
+ETAPE;Phase
+ETAT;Situation
+ETEND;Déploie
+ETES;Saisons chaudes
+ETIRE;Allonge
+ETOLE;Châle
+ETRE;Exister
+ETUIS;Petits coffrets
+EUROS;Monnaies européennes
+EXCES;Abus
+EXCLU;Mis à l'écart
+EXIL;Éloignement forcé
+EXODE;Départ massif
+EXTRA;Supplémentaire
+FABLE;Récit moral
+FACE;Côté
+FACON;Manière
+FACTO;De fait (latin)
+FADE;Insipide
+FAIM;Besoin de manger
+FAIRE;Effectuer
+FAIT;Réalisé
+FAIX;Charge
+FANAL;Lanterne marine
+FANEE;Flétrie
+FANGE;Boue
+FARDS;Maquillages
+FARCE;Plaisanterie
+FARDE;Chemise de classement
+FASTE;Luxe
+FATAL;Inévitable
+FATUM;Destin latin
+FAUNE;Animaux d'un milieu
+FAUTE;Erreur
+FEINT;Simulé
+FELIN;Famille du chat
+FEMME;Personne adulte de sexe féminin
+FENTE;Ouverture étroite
+FERIE;Non travaillé
+FERME;Exploitation agricole
+FERS;Pièces de métal
+FETE;Célébration
+FEU;Flamme
+FEUX;Signaux lumineux
+FICHE;Carte de renseignement
+FIEFS;Domaines féodaux
+FIEL;Amertume
+FIER;Orgueilleux
+FIGUE;Fruit du figuier
+FILE;Suite ordonnée
+FILLE;Enfant féminin
+FILM;Œuvre cinématographique
+FILS;Enfant masculin
+FINAL;Dernier
+FINE;Mince
+FINES;Minces
+FINS;Buts
+FIRME;Entreprise
+FIXE;Immobile
+FLAIR;Odorat
+FLANC;Côté
+FLASH;Éclair
+FLEAU;Catastrophe
+FLEUR;Organe végétal
+FLORE;Végétation
+FLOT;Masse liquide
+FLOU;Imprécis
+FLUX;Écoulement
+FOCAL;Relatif au foyer
+FOCUS;Point d'attention
+FOIE;Organe digestif
+FOINS;Herbes séchées
+FOIRE;Marché
+FOIS;Occasions
+FOLIE;Déraison
+FOLLE;Déraisonnable
+FONCE;Va vite
+FOND;Partie basse
+FONDS;Capital disponible
+FONTE;Fer coulé
+FORCE;Puissance
+FORET;Étendue boisée
+FORGE;Atelier du forgeron
+FORME;Aspect
+FORT;Puissant
+FOSSE;Cavité creusée
+FOUET;Lanière souple
+FOULE;Grand rassemblement
+FOUR;Appareil de cuisson
+FOURS;Appareils de cuisson
+FRAIS;Coûts
+FRANC;Sincère
+FREIN;Ralentisseur
+FRERE;Garçon de même parenté
+FRISE;Bande décorative
+FRITE;Pomme de terre frite
+FROID;Opposé du chaud
+FRONT;Haut du visage
+FRUIT;Produit végétal
+FUGUE;Évasion
+FUIR;S'en aller précipitamment
+FUITE;Écoulement imprévu
+FUMEE;Gaz de combustion
+FUMER;Dégager de la fumée
+FURET;Petit mustélidé
+FUSEE;Engin propulsé
+FUTEE;Maligne
+GAGE;Garantie
+GAINE;Enveloppe
+GAINS;Bénéfices
+GALA;Soirée de prestige
+GALE;Maladie de peau
+GALET;Pierre roulée
+GALON;Insigne de grade
+GAMIN;Enfant
+GAMME;Suite de notes
+GANTS;Protègent les mains
+GARDE;Surveillance
+GARES;Stations ferroviaires
+GAROU;Loup fantastique
+GATER;Abîmer
+GAUDE;Plante tinctoriale
+GAUSS;Unité de champ magnétique
+GAVER;Nourrir à l'excès
+GAZON;Herbe courte
+GEANT;Très grand
+GELER;Solidifier par le froid
+GELEE;Prise par le froid
+GEMME;Pierre précieuse
+GENE;Embarras
+GENES;Unités héréditaires
+GENIE;Talent exceptionnel
+GENOU;Articulation de jambe
+GENRE;Catégorie
+GERBE;Bouquet
+GERME;Début de développement
+GESIR;Reposer
+GESTE;Mouvement
+GIBET;Potence
+GICLE;Jaillit
+GIFLE;Soufflet
+GILET;Vêtement sans manches
+GIRON;Partie intérieure
+GITE;Logis
+GIVRE;Cristaux de glace
+GLACE;Eau solide
+GLAND;Fruit du chêne
+GLENE;Cavité articulaire
+GLOBE;Objet sphérique
+GLOSE;Commentaire
+GLUON;Particule de liaison
+GNOSE;Connaissance spirituelle
+GOMME;Efface le crayon
+GONG;Disque sonore
+GORGE;Partie du cou
+GOSSE;Enfant (familier)
+GOUTE;Essaie une saveur
+GOUTS;Préférences
+GRAIN;Petite graine
+GRAND;Pas petit
+GRAS;Riche en lipides
+GRAVE;Sérieux
+GRELE;Précipitation de glace
+GREVE;Arrêt de travail
+GRIEF;Reproche
+GRILL;Gril (anglais)
+GRIME;Déguisé
+GRISE;De couleur cendrée
+GRIVE;Oiseau chanteur
+GROIN;Mufle du porc
+GROS;Volumineux
+GRUE;Engin de levage
+GUANO;Engrais d'oiseaux marins
+GUEPE;Insecte piqueur
+GUERE;Pas beaucoup
+GUET;Surveillance
+GUIDE;Personne qui montre la voie
+GYPSE;Minéral blanc
+HACHE;Outil tranchant
+HAIE;Clôture végétale
+HAINE;Aversion
+HALTE;Arrêt
+HAMPE;Tige d'un drapeau
+HATER;Accélérer
+HAUTE;Élevée
+HAVRE;Refuge
+HECTO;Cent fois
+HELER;Appeler de loin
+HENNE;Colorant végétal
+HERBE;Végétal bas
+HERON;Échassier
+HEROS;Personnage courageux
+HERSE;Outil agricole
+HETRE;Arbre à écorce lisse
+HEURE;Soixante minutes
+HEVEA;Arbre à caoutchouc
+HIBOU;Rapace nocturne
+HIER;Jour précédent
+HIVER;Saison froide
+HOMME;Personne adulte de sexe masculin
+HONTE;Sentiment de gêne
+HORDE;Groupe sauvage
+HORS;En dehors
+HOTEL;Lieu d'hébergement
+HOTTE;Aspiration de cuisine
+HOULE;Mouvement marin
+HUILE;Lubrifiant
+HUIT;Après sept
+HUMER;Sentir
+HUMUS;Matière organique du sol
+HUPPE;Touffe de plumes
+HUTTE;Abri rudimentaire
+ICONE;Image symbolique
+IDEAL;Modèle parfait
+IDEE;Pensée
+IDEES;Concepts
+IDOLE;Personne admirée
+IGLOO;Habitation de neige
+IGNEE;D'origine magmatique
+ILES;Terres entourées d'eau
+IMAGE;Représentation
+IMITE;Reproduit
+INDEX;Doigt ou registre
+INDES;Régions anciennes d'Asie
+INDIE;Indépendant (anglais)
+INEPT;Sans bon sens
+INOUI;Extraordinaire
+INTER;Entre (latin)
+INTRA;À l'intérieur
+INUIT;Peuple arctique
+IRISE;Aux reflets d'arc-en-ciel
+ISOLE;Séparé
+ISSUE;Sortie
+JABOT;Gorge d'oiseau
+JADE;Pierre verte
+JALON;Repère
+JANTE;Support de pneu
+JAPON;Pays insulaire asiatique
+JARRE;Grand vase
+JASER;Bavarder
+JAUGE;Instrument de mesure
+JAUNE;Couleur du citron
+JAZZ;Genre musical
+JEANS;Pantalons en denim
+JETEE;Digue
+JETON;Pièce de jeu
+JEUDI;Après mercredi
+JEUNE;Peu âgé
+JOIE;Bonheur
+JOIES;Plaisirs
+JOINT;Assure l'étanchéité
+JOKER;Carte spéciale
+JOLIE;Belle
+JONC;Plante de marais
+JOUER;Se divertir
+JOUES;Parties du visage
+JOURS;Périodes de vingt-quatre heures
+JOUTE;Combat ludique
+JUGE;Magistrat
+JUGER;Rendre une décision
+JUIF;Personne de religion juive
+JULES;Prénom masculin
+JUPES;Vêtements
+JURER;Faire serment
+JUSTE;Équitable
+KAKI;Fruit ou couleur
+KAYAK;Canoë fermé
+KEBAB;Plat de viande grillée
+KEFIR;Boisson fermentée
+KENDO;Art martial japonais
+KEPI;Coiffe militaire
+KETCH;Voilier à deux mâts
+KILOS;Milliers de grammes
+KOALA;Marsupial australien
+KRACH;Chute boursière
+KURDE;Peuple du Moyen-Orient
+KYRIE;Prière liturgique
+THE;Infusion
+CAN;Boîte métallique en anglais
+TAN;Écorce pour le cuir
+TER;Pour la troisième fois
+TIP;Pourboire en anglais
+RUS;Petits ruisseaux
+VET;Habille
+VOX;Voix en latin
+FOI;Croyance`;
+const EXTRA_FILLERS=EXTRA_FILLER_TEXT.split('\n').map(s=>{const [word,clue]=s.split(';');return {word,clue,filler:true}});
+const CROSS_LAYOUTS_10 = [[["h",2,"right",3,2],["h",6,"right",7,2],["h",0,"down",10,2],["h",12,"right",13,3],["h",16,"right",17,2],["h",30,"up",20,4],["h",24,"right",25,5],["h",30,"right",31,2],["h",34,"right",35,2],["h",37,"right",38,2],["h",41,"right",42,2],["h",45,"right",46,2],["h",40,"down",50,5],["h",55,"right",56,4],["h",70,"up",60,2],["h",62,"right",63,3],["h",77,"up",67,3],["h",70,"right",71,2],["h",74,"right",75,2],["h",80,"right",81,3],["h",84,"right",85,5],["h",90,"right",91,3],["h",94,"right",95,5],["v",0,"down",10,2],["v",40,"down",50,2],["v",1,"down",11,3],["v",41,"down",51,5],["v",12,"down",22,4],["v",62,"down",72,3],["v",2,"right",3,3],["v",33,"down",43,3],["v",73,"down",83,2],["v",5,"left",4,2],["v",44,"down",54,2],["v",5,"down",15,3],["v",55,"down",65,4],["v",16,"down",26,4],["v",66,"down",76,3],["v",6,"right",7,3],["v",37,"down",47,3],["v",77,"down",87,2],["v",9,"left",8,4],["v",48,"down",58,2],["v",78,"down",88,2],["v",19,"down",29,2],["v",49,"down",59,2],["v",79,"down",89,2]],[["h",0,"right",1,2],["h",4,"right",5,2],["h",10,"right",11,2],["h",14,"right",15,2],["h",8,"down",18,2],["h",21,"right",22,3],["h",25,"right",26,4],["h",20,"down",30,2],["h",43,"up",33,3],["h",36,"right",37,3],["h",50,"up",40,3],["h",54,"up",44,3],["h",47,"right",48,2],["h",51,"right",52,2],["h",55,"right",56,4],["h",62,"right",63,2],["h",65,"right",66,2],["h",60,"down",70,2],["h",72,"right",73,3],["h",76,"right",77,3],["h",90,"up",80,4],["h",84,"right",85,5],["h",91,"right",92,2],["h",94,"right",95,5],["v",20,"down",30,2],["v",60,"down",70,2],["v",0,"right",1,2],["v",21,"down",31,2],["v",61,"down",71,2],["v",3,"left",2,3],["v",32,"down",42,2],["v",72,"down",82,2],["v",13,"down",23,2],["v",43,"down",53,5],["v",14,"down",24,3],["v",54,"down",64,2],["v",4,"right",5,2],["v",25,"down",35,2],["v",65,"down",75,3],["v",7,"left",6,3],["v",36,"down",46,3],["v",76,"down",86,2],["v",17,"down",27,2],["v",47,"down",57,5],["v",8,"down",18,5],["v",68,"down",78,3],["v",9,"down",19,5],["v",69,"down",79,3]],[["h",0,"right",1,2],["h",6,"right",7,2],["h",10,"right",11,5],["h",16,"right",17,3],["h",21,"right",22,4],["h",26,"right",27,3],["h",20,"down",30,4],["h",34,"right",35,3],["h",50,"up",40,2],["h",42,"right",43,2],["h",56,"up",46,4],["h",42,"down",52,3],["h",57,"right",58,2],["h",60,"right",61,2],["h",63,"right",64,2],["h",67,"right",68,2],["h",70,"right",71,2],["h",73,"right",74,4],["h",80,"right",81,3],["h",84,"right",85,5],["h",90,"right",91,3],["h",94,"right",95,5],["v",20,"down",30,2],["v",0,"right",1,2],["v",21,"down",31,2],["v",51,"down",61,4],["v",3,"left",2,4],["v",51,"right",52,5],["v",3,"down",13,5],["v",73,"down",83,2],["v",4,"down",14,2],["v",45,"left",44,4],["v",5,"down",15,3],["v",55,"down",65,4],["v",26,"down",36,2],["v",66,"down",76,3],["v",6,"right",7,5],["v",67,"down",77,3],["v",9,"left",8,3],["v",38,"down",48,3],["v",78,"down",88,2],["v",9,"down",19,2],["v",39,"down",49,3],["v",79,"down",89,2]],[["h",2,"right",3,2],["h",6,"right",7,2],["h",0,"down",10,2],["h",12,"right",13,2],["h",16,"right",17,3],["h",30,"up",20,3],["h",23,"right",24,3],["h",27,"right",28,2],["h",31,"right",32,2],["h",34,"right",35,5],["h",40,"right",41,4],["h",45,"right",46,2],["h",50,"right",51,2],["h",53,"right",54,2],["h",56,"right",57,3],["h",53,"down",63,3],["h",67,"right",68,2],["h",60,"down",70,4],["h",74,"right",75,5],["h",90,"up",80,4],["h",84,"right",85,5],["h",91,"right",92,2],["h",94,"right",95,2],["h",97,"right",98,2],["v",0,"down",10,2],["v",60,"down",70,2],["v",1,"down",11,2],["v",31,"down",41,2],["v",61,"down",71,2],["v",12,"down",22,4],["v",62,"down",72,3],["v",2,"right",3,2],["v",23,"down",33,2],["v",62,"right",63,4],["v",5,"left",4,3],["v",34,"down",44,3],["v",15,"down",25,2],["v",45,"down",55,5],["v",16,"down",26,3],["v",66,"down",76,3],["v",6,"right",7,2],["v",27,"down",37,3],["v",67,"down",77,2],["v",9,"left",8,4],["v",48,"down",58,5],["v",9,"down",19,3],["v",49,"down",59,5]],[["h",2,"right",3,2],["h",6,"right",7,2],["h",0,"down",10,2],["h",12,"right",13,2],["h",16,"right",17,2],["h",30,"up",20,2],["h",23,"right",24,2],["h",26,"right",27,3],["h",30,"right",31,5],["h",37,"right",38,2],["h",41,"right",42,2],["h",36,"down",46,4],["h",40,"down",50,2],["h",52,"right",53,5],["h",70,"up",60,3],["h",63,"right",64,3],["h",58,"down",68,2],["h",70,"right",71,4],["h",75,"right",76,4],["h",80,"right",81,5],["h",86,"right",87,3],["h",90,"right",91,2],["h",93,"right",94,2],["h",96,"right",97,3],["v",0,"down",10,2],["v",40,"down",50,2],["v",1,"down",11,3],["v",41,"down",51,5],["v",22,"down",32,2],["v",52,"down",62,4],["v",2,"right",3,2],["v",23,"down",33,3],["v",63,"down",73,2],["v",5,"left",4,4],["v",44,"down",54,5],["v",15,"down",25,2],["v",45,"down",55,2],["v",75,"down",85,2],["v",36,"down",46,4],["v",6,"right",7,3],["v",37,"down",47,2],["v",67,"down",77,3],["v",9,"left",8,5],["v",58,"down",68,4],["v",19,"down",29,3],["v",59,"down",69,4]],[["h",2,"right",3,2],["h",6,"right",7,2],["h",0,"down",10,2],["h",12,"right",13,2],["h",15,"right",16,4],["h",30,"up",20,4],["h",24,"right",25,5],["h",31,"right",32,2],["h",34,"right",35,2],["h",37,"right",38,2],["h",41,"right",42,3],["h",45,"right",46,2],["h",40,"down",50,2],["h",53,"right",54,2],["h",56,"right",57,3],["h",70,"up",60,3],["h",63,"right",64,3],["h",67,"right",68,2],["h",71,"right",72,5],["h",77,"right",78,2],["h",80,"right",81,3],["h",84,"right",85,5],["h",90,"right",91,3],["h",94,"right",95,5],["v",0,"down",10,2],["v",40,"down",50,2],["v",1,"down",11,2],["v",41,"down",51,2],["v",71,"down",81,2],["v",12,"down",22,3],["v",52,"down",62,4],["v",2,"right",3,5],["v",63,"down",73,3],["v",5,"left",4,2],["v",34,"down",44,4],["v",24,"right",25,2],["v",45,"down",55,5],["v",15,"right",16,4],["v",56,"down",66,4],["v",6,"right",7,3],["v",37,"down",47,2],["v",77,"down",87,2],["v",9,"left",8,4],["v",48,"down",58,5],["v",9,"down",19,3],["v",49,"down",59,5]],[["h",0,"right",1,2],["h",4,"right",5,2],["h",10,"right",11,2],["h",14,"right",15,2],["h",8,"down",18,2],["h",20,"right",21,4],["h",25,"right",26,4],["h",30,"right",31,4],["h",35,"right",36,4],["h",42,"right",43,5],["h",40,"down",50,2],["h",53,"right",54,2],["h",56,"right",57,3],["h",70,"up",60,5],["h",67,"right",68,2],["h",70,"right",71,3],["h",65,"down",75,5],["h",80,"right",81,3],["h",84,"right",85,5],["h",90,"right",91,3],["h",94,"right",95,5],["v",40,"down",50,2],["v",0,"right",1,4],["v",41,"down",51,5],["v",3,"left",2,4],["v",52,"down",62,4],["v",13,"down",23,3],["v",53,"down",63,4],["v",14,"down",24,5],["v",4,"right",5,2],["v",35,"down",45,2],["v",74,"right",75,3],["v",7,"left",6,5],["v",66,"down",76,3],["v",17,"down",27,4],["v",67,"down",77,3],["v",8,"down",18,3],["v",48,"down",58,5],["v",9,"down",19,3],["v",49,"down",59,5]]];
+function topologyStats(cells,placed,width,height){
+ const parent=new Map(placed.map(w=>[w.word,w.word])),degree=new Map(placed.map(w=>[w.word,0]));
+ const find=w=>{let p=parent.get(w);while(p!==parent.get(p))p=parent.get(p);return p};
+ const union=(a,b)=>{if(parent.has(a)&&parent.has(b)){parent.set(find(a),find(b));degree.set(a,degree.get(a)+1);degree.set(b,degree.get(b)+1)}};
+ let letters=0,crossings=0,bars=0;
+ for(const [pos,c] of cells)if(c.type==='letter'){
+  letters++;if(c.words?.h&&c.words?.v){crossings++;union(c.words.h,c.words.v)}
+  const [x,y]=pos.split(',').map(Number),r=cells.get((x+1)+','+y),d=cells.get(x+','+(y+1));
+  if(r?.type==='letter'&&(!c.words.h||c.words.h!==r.words.h))bars++;
+  if(d?.type==='letter'&&(!c.words.v||c.words.v!==d.words.v))bars++;
+ }
+ return {letters,crossings,uncrossed:letters-crossings,crossingCoverage:letters?Math.round(1000*crossings/letters)/10:0,components:new Set([...parent.keys()].map(find)).size,isolatedWords:[...degree.values()].filter(v=>!v).length,separationBars:bars};
+}
+function generateCrossed(words,width,height,{allowFiller=true, customFillers=[], deadline, random=Math.random}={}){
+ if(width!==10||height!==10)return null;
+ const n=width*height,key=p=>p%width+','+Math.floor(p/width);
+ const unique=new Map();
+ if(allowFiller)for(const w of [...EXTRA_FILLERS,...FILLERS])if(w.word.length>=2&&w.word.length<=5&&!unique.has(w.word))unique.set(w.word,{...w,filler:true});
+ if(allowFiller)for(const w of customFillers)if(w.word.length>=2&&w.word.length<=5)unique.set(w.word,{...w,filler:true,custom:true});
+ for(const w of words)if(w.word.length>=2&&w.word.length<=5)unique.set(w.word,{...w,filler:false});
+ const pool=[...unique.values()], byLength=new Map();
+ pool.forEach((w,id)=>{w.id=id;w.quality=w.filler?(w.custom?5:/anglais|abrégé|sigle|latin|ancien|espagnol|allemand|italien/i.test(w.clue)?0:2):7;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(id)});
+ const letters=pool.map(w=>[...w.word].map(ch=>1<<(ch.charCodeAt(0)-65)));
+ let best=null,attempts=0,nodesTotal=0;
+ function build(layout,chosen){
+  const cells=new Map(),placed=chosen.map(id=>pool[id]),used=new Set(placed.map(w=>w.word));let bends=0,doubles=0;
+  layout.forEach((s,i)=>{
+   const w=placed[i],a=ARROWS.find(a=>a.dir===s.dir&&a.exit===s.exit), clue=key(s.clue), c=cells.get(clue)??{type:'clue',items:[],dirs:[]};
+   if(c.type!=='clue')throw Error('Structure incohérente');
+   if(c.items.length===1)doubles++;if(!['→','↓'].includes(a.symbol))bends++;
+   c.items.push({text:w.clue,dir:s.dir,exit:s.exit,arrow:a.symbol,start:key(s.path[0]),word:w.word,length:w.word.length,filler:!!w.filler});c.dirs.push(s.dir);cells.set(clue,c);
+   s.path.forEach((p,o)=>{const k=key(p),c=cells.get(k)??{type:'letter',char:w.word[o],dirs:[],words:{},starts:[]};
+    if(c.type!=='letter'||c.char!==w.word[o]||c.words[s.dir])throw Error('Intersection incohérente');
+    c.dirs.push(s.dir);c.words[s.dir]=w.word;
+    if(o===0)c.starts.push({dir:s.dir,exit:s.exit,arrow:a.symbol,clue});cells.set(k,c)
+   })
+  });
+  const stat=topologyStats(cells,placed,width,height),theme=placed.filter(w=>!w.filler).length;
+  if(cells.size!==n||stat.uncrossed!==0||stat.components!==1||stat.separationBars!==0)throw Error('La grille croisée n’est pas complète');
+  const score=1e9+theme*10000+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
+  return {cells,placed,pending:words.filter(w=>!used.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied:n,empty:0,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:100,...stat,layoutMode:'crossed',strict:true}}
+ }
+ function solve(layout,stop){
+  const size=layout.length,links=Array.from({length:size},()=>[]),cells=new Map();
+  layout.forEach((s,i)=>s.path.forEach((p,o)=>{if(cells.has(p)){let [j,k]=cells.get(p);links[i].push([j,o,k]);links[j].push([i,k,o])}else cells.set(p,[i,o])}));
+  const domains=layout.map(s=>byLength.get(s.path.length)??[]),used=new Set(),assigned=new Uint8Array(size);
+  let nodes=0,result=null;
+  function propagate(ds,queue){
+   for(let qi=0;qi<queue.length;qi++){
+    const i=queue[qi],d=ds[i];if(!d.length)return false;
+    for(const [j,o,k] of links[i]){
+     let m=0;for(const id of d)m|=letters[id][o];
+     const prev=ds[j],next=prev.filter(id=>letters[id][k]&m);
+     if(next.length===prev.length)continue;if(!next.length)return false;ds[j]=next;queue.push(j);
+    }
+   }return true
+  }
+  function dfs(ds,th){
+   if(Date.now()>=stop||nodes++>=20000)return false;
+   let i=-1,small=1e9,remainingTheme=0;
+   for(let j=0;j<size;j++)if(!assigned[j]){
+     const count=ds[j].length;if(!count)return false;
+     const topical=ds[j].some(id=>!pool[id].filler);if(topical)remainingTheme++;
+     // Most constrained slot first; use thematic slots to break similar choices.
+     const rank=count+(topical?0:0.25)+random()*0.1;if(rank<small){small=rank;i=j}
+   }
+   if(i<0){result=ds.map(d=>d[0]);return true}
+   // Do not discard full grids from alternate layouts, even with fewer theme words.
+   const choice=ds[i].map(id=>({id,rank:(pool[id].filler?0:100)+pool[id].quality+random()*4})).sort((a,b)=>b.rank-a.rank);
+   for(const {id} of choice){
+    if(Date.now()>=stop)break;if(used.has(id))continue;
+    const next=ds.slice();next[i]=[id];const queue=[i];let ok=true;
+    for(let j=0;j<size;j++)if(j!==i&&next[j].includes(id)){
+      const a=next[j].filter(v=>v!==id);if(!a.length){ok=false;break}next[j]=a;queue.push(j)
+    }
+    if(!ok||!propagate(next,queue))continue;
+    assigned[i]=1;used.add(id);const solved=dfs(next,th+(pool[id].filler?0:1));used.delete(id);assigned[i]=0;if(solved)return true;
+   }
+   return false
+  }
+  if(propagate(domains,Array.from({length:size},(_,i)=>i)))dfs(domains,0);
+  nodesTotal+=nodes;return result
+ }
+ const order=CROSS_LAYOUTS_10.map((_,i)=>i).sort(()=>random()-.5);
+ while(Date.now()<deadline){
+  const raw=CROSS_LAYOUTS_10[order[attempts%order.length]],transpose=Math.floor(attempts/order.length)%2===1;
+  const trans=p=>(p%width)*width+Math.floor(p/width),exitMap={right:'down',down:'right',up:'left',left:'up'};
+  const layout=raw.map(([dir,clue,exit,start,len])=>{const path=Array.from({length:len},(_,i)=>start+i*(dir==='h'?1:width));return transpose?{dir:dir==='h'?'v':'h',clue:trans(clue),exit:exitMap[exit],path:path.map(trans)}:{dir,clue,exit,path}});
+  const stop=Math.min(deadline,Date.now()+400),chosen=solve(layout,stop);attempts++;
+  if(chosen){let g=build(layout,chosen);if(!best||g.score>best.score)best=g;}
+  if(!allowFiller&&attempts>=CROSS_LAYOUTS_10.length*2)break;
+ }
+ if(best){best.stats.restarts=attempts;best.stats.nodes=nodesTotal}
+ return best;
+}
+function generateDense(words,width,height,{allowFiller=true,customFillers=[], budgetMs=2500, random=Math.random}={}){
   const n=width*height, started=Date.now(), deadline=started+budgetMs, key=(x,y)=>x+','+y;
   const xy=p=>[p%width,Math.floor(p/width)], index=(x,y)=>x>=0&&x<width&&y>=0&&y<height?y*width+x:-1;
   const unique=new Map(); for(const w of words)if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,{...w,filler:false});
-  if(allowFiller)for(const w of FILLERS)if(w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,w);
+  if(allowFiller)for(const w of [...customFillers,...FILLERS])if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,{...w,filler:true});
   const pool=[...unique.values()], byLength=new Map();
   pool.forEach((w,id)=>{w.id=id;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(w)});
   const lengths=[...byLength.keys()].sort((a,b)=>b-a), board=Array(n).fill(null), used=new Set(), placements=[], skipped=new Set();
@@ -347,7 +1576,7 @@ function generate(words,width,height,{allowFiller=true, budgetMs=2500, random=Ma
         const bend=g.arrow.symbol!=='→'&&g.arrow.symbol!=='↓';
         const near=(p)=>{const [x,y]=xy(p);return [[x-1,y],[x+1,y],[x,y-1],[x,y+1]].reduce((s,[u,v])=>s+(index(u,v)>=0&&board[index(u,v)]?1:0),0)};
         // More coverage, crossings and shared definitions; mildly favor thematic words.
-        const score=fresh*2.35+cross*4.8+(c?3.5:0)+(w.filler?0:6)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2;
+        const score=fresh*2.35+cross*12+(c?3.5:0)+(w.filler?0:3)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2-(placements.length&&!cross?9:0);
         out.push({...g,w,score,fresh,cross,bend});if(++count>=7&&cross===0)break;
       }
     }
@@ -369,11 +1598,11 @@ function generate(words,width,height,{allowFiller=true, budgetMs=2500, random=Ma
     return ()=>{board[clue]=prev[0];path.forEach((p,i)=>board[p]=prev[i+1]);used.delete(w.id);placements.pop();occupied-=g.fresh;crosses-=g.cross;theme-=!w.filler;bends-=g.bend;doubles-=!!c};
   }
   function snapshot(){
-    const score=occupied*100000+crosses*10+theme*7+doubles*4+bends*0.4+placements.length;
-    if(best&&score<=best.score)return;
     const cells=new Map();board.forEach((v,p)=>{if(v)cells.set(key(...xy(p)),v)});
-    const placed=placements.map(g=>g.w), placedWords=new Set(placed.map(w=>w.word));
-    best={cells,placed,pending:words.filter(w=>!placedWords.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied,empty:n-occupied,crossings:crosses,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:Math.round(1000*occupied/n)/10}};
+    const placed=placements.map(g=>g.w), placedWords=new Set(placed.map(w=>w.word)), topology=topologyStats(cells,placed,width,height);
+    const score=occupied*10000+crosses*180+theme*20+doubles*4+bends*0.4+placements.length-topology.components*350-topology.isolatedWords*120-topology.separationBars*15;
+    if(best&&score<=best.score)return;
+    best={cells,placed,pending:words.filter(w=>!placedWords.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied,empty:n-occupied,crossings:crosses,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:Math.round(1000*occupied/n)/10,...topology,layoutMode:'dense',strict:false}};
   }
   function choose(){
     let count=-Infinity,pick=-1;
@@ -413,16 +1642,27 @@ function generate(words,width,height,{allowFiller=true, budgetMs=2500, random=Ma
   best.stats.restarts=restarts;best.stats.nodes=nodes;best.stats.elapsedMs=Date.now()-started;return best;
 }
 
+function generate(words,width,height,{allowFiller=true,customFillers=[],budgetMs=5000,random=Math.random}={}){
+ const started=Date.now();
+ if(width===10&&height===10){
+  const crossed=generateCrossed(words,width,height,{allowFiller,customFillers,deadline:started+Math.max(100,budgetMs-(allowFiller?700:Math.floor(budgetMs*.7))),random});
+  if(crossed){crossed.stats.elapsedMs=Date.now()-started;return crossed;}
+ }
+ const result=generateDense(words,width,height,{allowFiller,customFillers,budgetMs:Math.max(100,budgetMs-(Date.now()-started)),random});
+ result.stats.elapsedMs=Date.now()-started;return result;
+}
+
+
 
 </script><script>
 const $=s=>document.querySelector(s),data=$('#data'),grid=$('#grid'),status=$('#status');let show=false,lastGrid=null;
 function parse(text){let sep=text.split('\n')[0].includes(';')?';':',';let rows=[],row=[],field='',q=false;for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(q&&text[i+1]==='"'){field+='"';i++}else q=!q}else if(c===sep&&!q){row.push(field);field=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(field);if(row.some(x=>x.trim()))rows.push(row);row=[];field=''}else field+=c}row.push(field);if(row.some(x=>x.trim()))rows.push(row);return rows}
-function entries(){let rows=parse(data.value);if(rows[0]&&/^(mot|word)$/i.test(rows[0][0].trim()))rows.shift();return rows.map((r,i)=>({word:(r[0]||'').trim().toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\-']/g,''),clue:(r[1]||'').trim(),line:i+1})).filter(x=>x.word&&x.clue&&/^[A-Z]+$/.test(x.word))}
+function entries(source=data){let rows=parse(source.value);if(rows[0]&&/^(mot|word)$/i.test(rows[0][0].trim()))rows.shift();return rows.map((r,i)=>({word:(r[0]||'').trim().toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\-']/g,''),clue:(r[1]||'').trim(),line:i+1})).filter(x=>x.word&&x.clue&&/^[A-Z]+$/.test(x.word))}
 $('#file').onchange=async e=>{let f=e.target.files[0];if(!f)return;data.value=await f.text();status.textContent=`${entries().length} mots valides importés.`;savePreferences()};
 let generating=false, lastSignature=null;
-function savePreferences(){try{localStorage.setItem('motsfleches.studio.v2',JSON.stringify({data:data.value,cols:$('#cols').value,rows:$('#rows').value,fillers:$('#fillers').checked,time:$('#search-time').value}))}catch{}}
-try{const saved=JSON.parse(localStorage.getItem('motsfleches.studio.v2')||'null');if(saved){data.value=saved.data||'';$('#cols').value=saved.cols||10;$('#rows').value=saved.rows||10;$('#fillers').checked=saved.fillers!==false;$('#search-time').value=saved.time||5000;if(entries().length)status.textContent=entries().length+' mots restaurés.'}}catch{}
-for(const sel of ['#data','#cols','#rows','#fillers','#search-time'])$(sel).addEventListener('change',savePreferences);
+function savePreferences(){const count=$('#custom-count');if(count)count.textContent=entries($('#custom-fillers')).length+' mot(s) de complément personnalisé(s).';try{localStorage.setItem('motsfleches.studio.v2',JSON.stringify({data:data.value,customFillers:$('#custom-fillers').value,cols:$('#cols').value,rows:$('#rows').value,fillers:$('#fillers').checked,time:$('#search-time').value}))}catch{}}
+try{const saved=JSON.parse(localStorage.getItem('motsfleches.studio.v2')||'null');if(saved){data.value=saved.data||'';$('#custom-fillers').value=saved.customFillers||'';$('#cols').value=saved.cols||10;$('#rows').value=saved.rows||10;$('#fillers').checked=saved.fillers!==false;$('#search-time').value=saved.time||5000;if(entries().length)status.textContent=entries().length+' mots restaurés.'}}catch{}
+for(const sel of ['#data','#custom-fillers','#cols','#rows','#fillers','#search-time'])$(sel).addEventListener('change',savePreferences);
 
 function runGenerator(words,width,height,options){
   return new Promise((resolve,reject)=>{
@@ -441,12 +1681,12 @@ async function generateGrid({allowFiller=$('#fillers').checked,budgetMs=Number($
   let words=entries(),width=Number($('#cols').value),height=Number($('#rows').value);
   if(!words.length)throw Error('Ajoute au moins un mot et sa définition.');
   if(!Number.isInteger(width)||!Number.isInteger(height)||width<3||height<3||width>30||height>30)throw Error('Choisis des dimensions entre 3 et 30 cases.');
-  if(words.length>100)throw Error('Limite actuelle : 100 mots importés.');
+  if(words.length>300)throw Error('Limite actuelle : 300 mots du thème.');const customFillers=entries($('#custom-fillers'));if(customFillers.length>1000)throw Error('Limite actuelle : 1 000 compléments personnalisés.');
   if(!allowFiller&&!words.some(w=>w.word.length>=2&&w.word.length<=Math.max(width,height)))throw Error('Aucun mot ne tient dans ces dimensions.');
   if(typeof allowFiller!=='boolean'||!Number.isInteger(budgetMs)||budgetMs<1000||budgetMs>8000)throw Error('Options de génération invalides.');
   savePreferences();generating=true;$('#generate').disabled=true;$('#generate').textContent='Recherche…';status.textContent='Recherche de la meilleure grille…';
-  let signature=JSON.stringify({words,width,height,allowFiller});
-  try{const g=await runGenerator(words,width,height,{allowFiller,budgetMs});
+  let signature=JSON.stringify({words,width,height,allowFiller,customFillers});
+  try{const g=await runGenerator(words,width,height,{allowFiller,customFillers,budgetMs});
     if(lastGrid&&lastSignature===signature&&lastGrid.score>g.score){render(lastGrid);status.textContent+=' · Meilleur essai précédent conservé';}
     else {lastSignature=signature;render(g)}
     return lastGrid;
@@ -464,7 +1704,7 @@ function render(g){
       const right=g.cells.get((x+1)+','+y),below=g.cells.get(x+','+(y+1));
       if(right?.type==='letter'&&(!c.words.h||c.words.h!==right.words.h))el.classList.add('bar-right');
       if(below?.type==='letter'&&(!c.words.v||c.words.v!==below.words.v))el.classList.add('bar-bottom');
-      for(const start of c.starts){const t=document.createElement('span');t.className='entry-arrow from-'+opposite[start.exit];t.textContent=start.arrow;t.title='Départ du mot '+(start.dir==='h'?'horizontal':'vertical');el.append(t)}
+      for(const start of c.starts){const t=document.createElement('span');const same=c.starts.filter(a=>a.exit===start.exit);t.className='entry-arrow from-'+opposite[start.exit]+(same.length>1?(same.indexOf(start)===0?' pair-first':' pair-second'):'');t.textContent=start.arrow;t.title='Départ du mot '+(start.dir==='h'?'horizontal':'vertical');el.append(t)}
     }
     if(c?.type==='clue'){
       for(let item of c.items){
@@ -476,12 +1716,21 @@ function render(g){
     grid.append(el);
   }
   show=false;$('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;
-  const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s)';
-  const metrics=$('#metrics');metrics.replaceChildren();for(const t of [g.placed.length+' mots',st.theme+' du thème',st.fillers+' de complément',st.crossings+' croisements',st.bentArrows+' flèches coudées',st.doubleClues+' cases doubles',st.restarts+' recherches']){const el=document.createElement('span');el.textContent=t;metrics.append(el)}
+  const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s) · '+st.crossingCoverage+' % de lettres croisées'+(st.strict?' · grille intégralement croisée':' · grille partiellement croisée');
+  const metrics=$('#metrics');metrics.replaceChildren();for(const [t,className] of [[g.placed.length+' mots',''],[st.theme+' du thème',''],[st.fillers+' de complément',''],[st.crossings+'/'+st.letters+' lettres croisées',st.uncrossed===0?'crossing-good':'crossing-warn'],[st.components+' ensemble(s)',st.components===1?'crossing-good':'crossing-warn'],[st.separationBars+' séparateur(s)',st.separationBars===0?'crossing-good':'crossing-warn'],[st.bentArrows+' flèches coudées',''],[st.doubleClues+' cases doubles',''],[st.restarts+' recherches','']]){const el=document.createElement('span');el.textContent=t;if(className)el.className=className;metrics.append(el)}
   $('#unplaced').textContent=(g.pending.length?'Mots importés non utilisés : '+g.pending.map(x=>x.word).join(', '):'Tous les mots importés ont été utilisés.')+(st.fillers?' · Compléments : '+g.placed.filter(w=>w.filler).map(w=>w.word).join(', '):'');
 }
 $('#solution').onclick=()=>{show=!show;grid.classList.toggle('solution',show);$('#solution').textContent=show?'Masquer le corrigé':'Afficher le corrigé'};$('#print').onclick=()=>window.print();
 const mcpOrigin='https://mots-fleches-mcp.boris-hanicotte.workers.dev';let socket=null;
-$('#mcp-connect').onclick=async()=>{const key=$('#mcp-key').value;if(!key){$('#mcp-status').textContent='Saisis la clé propriétaire.';return}try{const r=await fetch(mcpOrigin+'/pair',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key})});const result=await r.json();if(!r.ok)throw Error(result.error||'Connexion refusée');$('#mcp-key').value='';if(socket)socket.close();socket=new WebSocket(mcpOrigin.replace('https:','wss:')+'/bridge',['motsfleches.v1',result.token]);socket.onopen=()=>$('#mcp-status').textContent='Connecté';socket.onclose=()=>$('#mcp-status').textContent='Déconnecté';socket.onerror=()=>$('#mcp-status').textContent='Erreur de connexion';socket.onmessage=async e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.type!=='command')return;try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),moteur:'2.0',options:{mots_complementaires:$('#fillers').checked,duree_ms:Number($('#search-time').value)},grille:lastGrid?{statistiques:lastGrid.stats,cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_complementaires:lastGrid.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){if(generating)throw Error('Génération en cours');const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>100||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;lastSignature=null;grid.innerHTML='';$('#metrics').replaceChildren();$('#unplaced').textContent='';savePreferences();$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='generate_grid'){const {colonnes,lignes}=m.args;if(!Number.isInteger(colonnes)||!Number.isInteger(lignes)||colonnes<3||colonnes>30||lignes<3||lignes>30)throw Error('Dimensions invalides');if(!entries().length)throw Error('Aucun mot valide');$('#cols').value=colonnes;$('#rows').value=lignes;if(m.args.mots_complementaires!==undefined)$('#fillers').checked=m.args.mots_complementaires;if(m.args.duree_ms!==undefined&&[2500,5000,8000].includes(m.args.duree_ms))$('#search-time').value=m.args.duree_ms;const g=await generateGrid({allowFiller:m.args.mots_complementaires??$('#fillers').checked,budgetMs:m.args.duree_ms??Number($('#search-time').value)});value={colonnes,lignes,moteur:'2.0',statistiques:g.stats,mots_places:g.placed.map(x=>x.word),mots_complementaires:g.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:g.pending.map(x=>x.word)}}else throw Error('Commande inconnue');socket.send(JSON.stringify({type:'result',id:m.id,ok:true,value}))}catch(err){socket.send(JSON.stringify({type:'result',id:m.id,ok:false,error:String(err.message||err)}))}}}catch(err){$('#mcp-status').textContent='Erreur : '+err.message}};
+$('#mcp-connect').onclick=async()=>{const key=$('#mcp-key').value;if(!key){$('#mcp-status').textContent='Saisis la clé propriétaire.';return}try{const r=await fetch(mcpOrigin+'/pair',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key})});const result=await r.json();if(!r.ok)throw Error(result.error||'Connexion refusée');$('#mcp-key').value='';if(socket)socket.close();socket=new WebSocket(mcpOrigin.replace('https:','wss:')+'/bridge',['motsfleches.v1',result.token]);socket.onopen=()=>$('#mcp-status').textContent='Connecté';socket.onclose=()=>$('#mcp-status').textContent='Déconnecté';socket.onerror=()=>$('#mcp-status').textContent='Erreur de connexion';socket.onmessage=async e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.type!=='command')return;try{let value;if(Date.now()>m.deadline)throw Error('Commande expirée');if(m.name==='get_grid'){value={colonnes:Number($('#cols').value),lignes:Number($('#rows').value),mots:entries().map(x=>({mot:x.word,definition:x.clue})),moteur:'3.0',options:{mots_complementaires:$('#fillers').checked,duree_ms:Number($('#search-time').value)},reserve_complementaire:entries($('#custom-fillers')).map(x=>({mot:x.word,definition:x.clue})),grille:lastGrid?{statistiques:lastGrid.stats,cases:[...lastGrid.cells].map(([position,c])=>({position,...c})),mots_places:lastGrid.placed.map(x=>x.word),mots_complementaires:lastGrid.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:lastGrid.pending.map(x=>x.word)}:null}}else if(m.name==='set_words'){if(generating)throw Error('Génération en cours');const words=m.args.mots;if(!Array.isArray(words)||!words.length||words.length>300||words.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');const csv=v=>'"'+v.replace(/"/g,'""')+'"';data.value=words.map(w=>csv(w.mot)+';'+csv(w.definition)).join('\n');lastGrid=null;lastSignature=null;grid.innerHTML='';$('#metrics').replaceChildren();$('#unplaced').textContent='';savePreferences();$('#solution').disabled=true;$('#print').disabled=true;status.textContent=words.length+' mots prêts à être placés.';value={mots:words.length}}else if(m.name==='add_words'){
+ if(generating)throw Error('Génération en cours');
+ const {mots,complementaires=true}=m.args;if(typeof complementaires!=='boolean'||!Array.isArray(mots)||!mots.length||mots.length>100||mots.some(w=>typeof w.mot!=='string'||typeof w.definition!=='string'||!w.mot.trim()||!w.definition.trim()||w.mot.length>40||w.definition.length>150))throw Error('Liste invalide');
+ const target=complementaires?$('#custom-fillers'):data,existing=entries(target),all=new Map(existing.map(w=>[w.word,w.clue]));
+ const themed=new Set(entries().map(w=>w.word));const csv=v=>'"'+v.replace(/"/g,'""')+'"';let added=0;
+ for(const w of mots){const mot=w.mot.trim().toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\-']/g,'');if(!/^[A-Z]{2,40}$/.test(mot))continue;if(!all.has(mot)&&(!complementaires||!themed.has(mot))){all.set(mot,w.definition.trim());added++}}
+ if(all.size>(complementaires?1000:300))throw Error('Réserve pleine');
+ target.value=[...all].map(([mot,def])=>csv(mot)+';'+csv(def)).join('\n');savePreferences();lastSignature=null;status.textContent=added+' nouveau(x) mot(s) ajouté(s). Relance la génération.';
+ value={ajoutes:added,total:all.size,complementaires};
+}else if(m.name==='generate_grid'){const {colonnes,lignes}=m.args;if(!Number.isInteger(colonnes)||!Number.isInteger(lignes)||colonnes<3||colonnes>30||lignes<3||lignes>30)throw Error('Dimensions invalides');if(!entries().length)throw Error('Aucun mot valide');$('#cols').value=colonnes;$('#rows').value=lignes;if(m.args.mots_complementaires!==undefined)$('#fillers').checked=m.args.mots_complementaires;if(m.args.duree_ms!==undefined&&[2500,5000,8000].includes(m.args.duree_ms))$('#search-time').value=m.args.duree_ms;const g=await generateGrid({allowFiller:m.args.mots_complementaires??$('#fillers').checked,budgetMs:m.args.duree_ms??Number($('#search-time').value)});value={colonnes,lignes,moteur:'3.0',statistiques:g.stats,mots_places:g.placed.map(x=>x.word),mots_complementaires:g.placed.filter(x=>x.filler).map(x=>x.word),mots_non_places:g.pending.map(x=>x.word)}}else throw Error('Commande inconnue');socket.send(JSON.stringify({type:'result',id:m.id,ok:true,value}))}catch(err){socket.send(JSON.stringify({type:'result',id:m.id,ok:false,error:String(err.message||err)}))}}}catch(err){$('#mcp-status').textContent='Erreur : '+err.message}};
 $('#mcp-disconnect').onclick=()=>{if(socket)socket.close();socket=null;$('#mcp-status').textContent='Déconnecté'};
 </script></html>
