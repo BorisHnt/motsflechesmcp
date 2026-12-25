@@ -1,0 +1,283 @@
+{
+  "group": "Culture geek",
+  "id": "reseaux",
+  "label": "Réseaux et cybersécurité",
+  "rows": [
+    [
+      "CYBERSECURITE",
+      "Protection des systèmes numériques"
+    ],
+    [
+      "AUTHENTIFICATION",
+      "Vérification d'une identité"
+    ],
+    [
+      "CHIFFREMENT",
+      "Transformation en données illisibles sans clé"
+    ],
+    [
+      "CERTIFICAT",
+      "Document électronique attestant une identité"
+    ],
+    [
+      "PROTOCOLE",
+      "Règles d'échange de données"
+    ],
+    [
+      "VIRTUALISATION",
+      "Abstraction de ressources matérielles"
+    ],
+    [
+      "PAREFEU",
+      "Filtre de trafic réseau"
+    ],
+    [
+      "ROUTAGE",
+      "Acheminement des paquets"
+    ],
+    [
+      "PASSERELLE",
+      "Relie deux réseaux"
+    ],
+    [
+      "COMMUTATEUR",
+      "Oriente les trames Ethernet"
+    ],
+    [
+      "SERVEUR",
+      "Fournit des services réseau"
+    ],
+    [
+      "CLIENT",
+      "Utilise un service distant"
+    ],
+    [
+      "PAQUET",
+      "Unité de données transmise"
+    ],
+    [
+      "TRAME",
+      "Unité de liaison de données"
+    ],
+    [
+      "LATENCE",
+      "Délai de transmission"
+    ],
+    [
+      "BANDEPASSANTE",
+      "Capacité de transmission"
+    ],
+    [
+      "ADRESSE",
+      "Identifiant d'une interface"
+    ],
+    [
+      "DOMAINE",
+      "Nom d'un espace Internet"
+    ],
+    [
+      "INTERNET",
+      "Réseau mondial interconnecté"
+    ],
+    [
+      "ETHERNET",
+      "Technologie de réseau local"
+    ],
+    [
+      "WIFI",
+      "Technologie de réseau sans fil"
+    ],
+    [
+      "ROUTEUR",
+      "Aiguille les paquets IP"
+    ],
+    [
+      "PROXY",
+      "Intermédiaire réseau"
+    ],
+    [
+      "PIRATAGE",
+      "Accès informatique non autorisé"
+    ],
+    [
+      "PHISHING",
+      "Hameçonnage"
+    ],
+    [
+      "MALWARE",
+      "Logiciel malveillant"
+    ],
+    [
+      "HASH",
+      "Empreinte calculée"
+    ],
+    [
+      "SEL",
+      "Valeur ajoutée avant hachage"
+    ],
+    [
+      "CLE",
+      "Secret ou valeur cryptographique"
+    ],
+    [
+      "TOKEN",
+      "Jeton d'accès"
+    ],
+    [
+      "VPN",
+      "Réseau privé virtuel"
+    ],
+    [
+      "DNS",
+      "Système de noms de domaine"
+    ],
+    [
+      "TLS",
+      "Protocole de sécurité des échanges"
+    ],
+    [
+      "HTTP",
+      "Protocole du Web"
+    ],
+    [
+      "HTTPS",
+      "HTTP sécurisé par TLS"
+    ],
+    [
+      "TCP",
+      "Protocole de transport fiable"
+    ],
+    [
+      "UDP",
+      "Transport sans connexion"
+    ],
+    [
+      "IP",
+      "Protocole d'adressage"
+    ],
+    [
+      "MAC",
+      "Adresse de liaison courante"
+    ],
+    [
+      "LAN",
+      "Réseau local"
+    ],
+    [
+      "WAN",
+      "Réseau étendu"
+    ],
+    [
+      "NAT",
+      "Traduction d'adresses"
+    ],
+    [
+      "URL",
+      "Adresse d'une ressource Web"
+    ],
+    [
+      "PORT",
+      "Point logique de communication"
+    ],
+    [
+      "INTEROPERABILITE",
+      "Capacité de systèmes à échanger"
+    ],
+    [
+      "AUTHORIZATION",
+      "Autorisation d'accès en anglais"
+    ],
+    [
+      "INTEGRITE",
+      "Propriété d'une donnée non altérée"
+    ],
+    [
+      "DISPONIBILITE",
+      "Propriété d'un service accessible"
+    ],
+    [
+      "CONFIDENTIALITE",
+      "Protection contre la divulgation"
+    ],
+    [
+      "HAMECONNAGE",
+      "Tentative trompeuse de collecte de données"
+    ],
+    [
+      "VULNERABILITE",
+      "Faiblesse exploitable d'un système"
+    ],
+    [
+      "CORRECTIF",
+      "Mise à jour réparant un défaut"
+    ],
+    [
+      "SAUVEGARDE",
+      "Copie de récupération"
+    ],
+    [
+      "JOURNALISATION",
+      "Enregistrement des événements"
+    ],
+    [
+      "SOCKET",
+      "Extrémité de communication réseau"
+    ],
+    [
+      "PING",
+      "Commande testant la joignabilité"
+    ],
+    [
+      "ARP",
+      "Résolution d'adresses locales"
+    ],
+    [
+      "DHCP",
+      "Attribution automatique d'adresses IP"
+    ],
+    [
+      "FTP",
+      "Protocole de transfert de fichiers"
+    ],
+    [
+      "SFTP",
+      "Transfert sécurisé sur SSH"
+    ],
+    [
+      "SMTP",
+      "Protocole d'envoi de courriel"
+    ],
+    [
+      "IMAP",
+      "Protocole d'accès aux courriels"
+    ],
+    [
+      "POP",
+      "Protocole de récupération des courriels"
+    ],
+    [
+      "ICMP",
+      "Messages de contrôle du réseau IP"
+    ],
+    [
+      "VLAN",
+      "Réseau local virtuel"
+    ],
+    [
+      "SSID",
+      "Nom d'un réseau Wi-Fi"
+    ],
+    [
+      "CIDR",
+      "Notation des préfixes réseau"
+    ],
+    [
+      "MFA",
+      "Authentification multifacteur"
+    ],
+    [
+      "OTP",
+      "Mot de passe à usage unique"
+    ]
+  ]
+}

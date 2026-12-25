@@ -1,0 +1,283 @@
+{
+  "group": "Culture geek",
+  "id": "electronique",
+  "label": "Électronique et circuits",
+  "rows": [
+    [
+      "ELECTRONIQUE",
+      "Technique des circuits électriques"
+    ],
+    [
+      "SEMICONDUCTEUR",
+      "Matériau à conductivité contrôlable"
+    ],
+    [
+      "MICROCONTROLEUR",
+      "Processeur intégré avec périphériques"
+    ],
+    [
+      "AMPLIFICATEUR",
+      "Circuit augmentant un signal"
+    ],
+    [
+      "OSCILLATEUR",
+      "Circuit créant un signal périodique"
+    ],
+    [
+      "POTENTIOMETRE",
+      "Résistance ajustable"
+    ],
+    [
+      "CONDENSATEUR",
+      "Composant stockant une charge"
+    ],
+    [
+      "TRANSISTOR",
+      "Composant de commutation ou d'amplification"
+    ],
+    [
+      "TRANSFORMATEUR",
+      "Adapte une tension alternative"
+    ],
+    [
+      "RECTIFICATION",
+      "Conversion vers un courant continu"
+    ],
+    [
+      "INDUCTANCE",
+      "Bobine ou grandeur magnétique"
+    ],
+    [
+      "RESISTANCE",
+      "Composant opposé au courant"
+    ],
+    [
+      "OSCILLOSCOPE",
+      "Visualise un signal en fonction du temps"
+    ],
+    [
+      "MULTIMETRE",
+      "Instrument de mesure électrique"
+    ],
+    [
+      "CIRCUIT",
+      "Boucle conductrice"
+    ],
+    [
+      "SOUDURE",
+      "Assemblage de composants"
+    ],
+    [
+      "BREADBOARD",
+      "Plaque d'essai sans soudure"
+    ],
+    [
+      "ARDUINO",
+      "Plateforme de prototypage"
+    ],
+    [
+      "RASPBERRYPI",
+      "Ordinateur monocarte"
+    ],
+    [
+      "DIODE",
+      "Composant à conduction privilégiée"
+    ],
+    [
+      "LED",
+      "Diode électroluminescente"
+    ],
+    [
+      "RELAIS",
+      "Interrupteur commandé"
+    ],
+    [
+      "FUSIBLE",
+      "Protection contre la surintensité"
+    ],
+    [
+      "CAPTEUR",
+      "Transforme une grandeur en signal"
+    ],
+    [
+      "BOBINE",
+      "Enroulement conducteur"
+    ],
+    [
+      "ANODE",
+      "Électrode d'une diode"
+    ],
+    [
+      "CATHODE",
+      "Autre électrode d'une diode"
+    ],
+    [
+      "TENSION",
+      "Différence de potentiel"
+    ],
+    [
+      "COURANT",
+      "Déplacement de charges"
+    ],
+    [
+      "VOLT",
+      "Unité de tension"
+    ],
+    [
+      "AMPERE",
+      "Unité de courant"
+    ],
+    [
+      "OHM",
+      "Unité de résistance"
+    ],
+    [
+      "WATT",
+      "Unité de puissance"
+    ],
+    [
+      "HERTZ",
+      "Unité de fréquence"
+    ],
+    [
+      "FARAD",
+      "Unité de capacité"
+    ],
+    [
+      "HENRY",
+      "Unité d'inductance"
+    ],
+    [
+      "MASSE",
+      "Référence de potentiel"
+    ],
+    [
+      "PCB",
+      "Circuit imprimé"
+    ],
+    [
+      "PWM",
+      "Modulation de largeur d'impulsion"
+    ],
+    [
+      "ADC",
+      "Convertisseur analogique-numérique"
+    ],
+    [
+      "DAC",
+      "Convertisseur numérique-analogique"
+    ],
+    [
+      "IC",
+      "Circuit intégré en anglais"
+    ],
+    [
+      "RC",
+      "Réseau résistance-condensateur"
+    ],
+    [
+      "CC",
+      "Courant continu"
+    ],
+    [
+      "CA",
+      "Courant alternatif"
+    ],
+    [
+      "OPTOCOUPLEUR",
+      "Transmission isolée par la lumière"
+    ],
+    [
+      "COMPARATEUR",
+      "Compare deux tensions"
+    ],
+    [
+      "REGULATEUR",
+      "Maintient une grandeur stable"
+    ],
+    [
+      "MULTIVIBRATEUR",
+      "Circuit générant des états alternés"
+    ],
+    [
+      "BASCULE",
+      "Circuit mémorisant un bit"
+    ],
+    [
+      "LOGIQUE",
+      "Traitement des états binaires"
+    ],
+    [
+      "AND",
+      "Porte logique ET"
+    ],
+    [
+      "OR",
+      "Porte logique OU"
+    ],
+    [
+      "NOT",
+      "Porte NON en anglais"
+    ],
+    [
+      "NAND",
+      "Porte NON-ET"
+    ],
+    [
+      "NOR",
+      "Porte NON-OU"
+    ],
+    [
+      "XOR",
+      "Porte OU exclusif"
+    ],
+    [
+      "TTL",
+      "Logique transistor-transistor"
+    ],
+    [
+      "CMOS",
+      "Technologie de transistors complémentaires"
+    ],
+    [
+      "MOSFET",
+      "Transistor à effet de champ"
+    ],
+    [
+      "BJT",
+      "Transistor bipolaire en anglais"
+    ],
+    [
+      "AOP",
+      "Amplificateur opérationnel"
+    ],
+    [
+      "PUCE",
+      "Circuit intégré"
+    ],
+    [
+      "RACK",
+      "Support modulaire"
+    ],
+    [
+      "PRISE",
+      "Point de connexion"
+    ],
+    [
+      "PIN",
+      "Broche électronique, en anglais"
+    ],
+    [
+      "VCC",
+      "Tension d'alimentation"
+    ],
+    [
+      "GND",
+      "Référence de masse en anglais"
+    ],
+    [
+      "BUS",
+      "Ensemble de lignes de communication"
+    ]
+  ]
+}

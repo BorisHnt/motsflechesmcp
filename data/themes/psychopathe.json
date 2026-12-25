@@ -1,0 +1,900 @@
+{
+  "id": "psychopathe",
+  "label": "Psychopathe / criminologie",
+  "group": "Thèmes +18",
+  "adult": true,
+  "rows": [
+    [
+      "PSYCHOPATHE",
+      "Personne présentant des traits psychopathiques"
+    ],
+    [
+      "PSYCHOPATHIE",
+      "Ensemble de traits de personnalité étudiés en psychologie"
+    ],
+    [
+      "CRIMINOLOGIE",
+      "Étude des phénomènes criminels"
+    ],
+    [
+      "CRIME",
+      "Infraction d'une grande gravité"
+    ],
+    [
+      "MEURTRE",
+      "Homicide volontaire"
+    ],
+    [
+      "ASSASSINAT",
+      "Meurtre prémédité"
+    ],
+    [
+      "HOMICIDE",
+      "Fait de donner la mort à autrui"
+    ],
+    [
+      "DEMEMBREMENT",
+      "Séparation des membres du corps"
+    ],
+    [
+      "TORTURE",
+      "Souffrances graves infligées délibérément"
+    ],
+    [
+      "SEQUESTRATION",
+      "Privation illégitime de liberté"
+    ],
+    [
+      "ENLEVEMENT",
+      "Rapt d'une personne"
+    ],
+    [
+      "RAPT",
+      "Enlèvement forcé"
+    ],
+    [
+      "AGRESSION",
+      "Atteinte violente envers autrui"
+    ],
+    [
+      "VIOLENCE",
+      "Usage de la force contre autrui"
+    ],
+    [
+      "BRUTALITE",
+      "Comportement violent"
+    ],
+    [
+      "MUTILATION",
+      "Atteinte entraînant la perte d'une partie du corps"
+    ],
+    [
+      "MALTRAITANCE",
+      "Mauvais traitements répétés"
+    ],
+    [
+      "MENACE",
+      "Annonce d'un mal à venir"
+    ],
+    [
+      "INTIMIDATION",
+      "Pression exercée pour effrayer"
+    ],
+    [
+      "HARCELEMENT",
+      "Agressions répétées envers une personne"
+    ],
+    [
+      "CHANTAGE",
+      "Pression par menace de révélation ou de préjudice"
+    ],
+    [
+      "EXTORSION",
+      "Obtention de quelque chose par contrainte"
+    ],
+    [
+      "ESCROQUERIE",
+      "Tromperie pour obtenir un avantage"
+    ],
+    [
+      "FRAUDE",
+      "Manœuvre visant à tromper"
+    ],
+    [
+      "VOL",
+      "Appropriation du bien d'autrui"
+    ],
+    [
+      "LARCIN",
+      "Petit vol"
+    ],
+    [
+      "BRAQUAGE",
+      "Vol avec menace ou violence"
+    ],
+    [
+      "RACKET",
+      "Extorsion répétée"
+    ],
+    [
+      "INCENDIE",
+      "Feu destructeur"
+    ],
+    [
+      "SABOTAGE",
+      "Dégradation volontaire d'un fonctionnement"
+    ],
+    [
+      "VANDALISME",
+      "Destruction gratuite de biens"
+    ],
+    [
+      "COMPLOT",
+      "Projet secret concerté"
+    ],
+    [
+      "COMPLICE",
+      "Personne aidant un auteur d'infraction"
+    ],
+    [
+      "MOBILE",
+      "Raison supposée d'un crime"
+    ],
+    [
+      "INTENTION",
+      "Volonté de réaliser un acte"
+    ],
+    [
+      "PREMEDITATION",
+      "Projet conçu avant un acte"
+    ],
+    [
+      "SUSPECT",
+      "Personne soupçonnée"
+    ],
+    [
+      "COUPABLE",
+      "Personne reconnue responsable"
+    ],
+    [
+      "VICTIME",
+      "Personne ayant subi un dommage"
+    ],
+    [
+      "TEMOIN",
+      "Personne ayant observé un fait"
+    ],
+    [
+      "ALIBI",
+      "Élément indiquant une présence ailleurs"
+    ],
+    [
+      "INDICE",
+      "Détail pouvant éclairer une enquête"
+    ],
+    [
+      "PREUVE",
+      "Élément établissant un fait"
+    ],
+    [
+      "TRACE",
+      "Marque laissée après un passage"
+    ],
+    [
+      "EMPREINTE",
+      "Marque distinctive laissée par un contact"
+    ],
+    [
+      "ADN",
+      "Molécule portant l'information génétique"
+    ],
+    [
+      "AVEU",
+      "Reconnaissance de sa participation"
+    ],
+    [
+      "ENQUETE",
+      "Recherche méthodique de faits"
+    ],
+    [
+      "ENQUETEUR",
+      "Personne chargée d'investigations"
+    ],
+    [
+      "DETECTIVE",
+      "Professionnel de l'enquête"
+    ],
+    [
+      "INSPECTEUR",
+      "Agent chargé de vérifications"
+    ],
+    [
+      "POLICE",
+      "Service de sécurité publique"
+    ],
+    [
+      "FORENSIQUE",
+      "Relatif à l'application des sciences aux enquêtes"
+    ],
+    [
+      "LEGISTE",
+      "Médecin spécialiste des expertises judiciaires"
+    ],
+    [
+      "AUTOPSIE",
+      "Examen médical d'un corps après la mort"
+    ],
+    [
+      "EXPERTISE",
+      "Évaluation conduite par un spécialiste"
+    ],
+    [
+      "SCELLE",
+      "Objet placé sous protection judiciaire"
+    ],
+    [
+      "DOSSIER",
+      "Ensemble de pièces d'une affaire"
+    ],
+    [
+      "RAPPORT",
+      "Compte rendu écrit"
+    ],
+    [
+      "DEPOSITION",
+      "Déclaration d'un témoin"
+    ],
+    [
+      "AUDITION",
+      "Recueil officiel de déclarations"
+    ],
+    [
+      "INTERROGATOIRE",
+      "Questions posées dans une enquête judiciaire"
+    ],
+    [
+      "IDENTIFICATION",
+      "Détermination de l'identité"
+    ],
+    [
+      "PERQUISITION",
+      "Recherche judiciaire dans un lieu"
+    ],
+    [
+      "ARRESTATION",
+      "Appréhension d'une personne"
+    ],
+    [
+      "GARDEAVUE",
+      "Mesure temporaire de privation de liberté"
+    ],
+    [
+      "FUGUE",
+      "Départ sans prévenir"
+    ],
+    [
+      "FUGITIF",
+      "Personne en fuite"
+    ],
+    [
+      "EVASION",
+      "Fuite hors d'un lieu de détention"
+    ],
+    [
+      "JUSTICE",
+      "Institution chargée de juger"
+    ],
+    [
+      "JUGE",
+      "Magistrat qui tranche"
+    ],
+    [
+      "PROCES",
+      "Examen d'une affaire au tribunal"
+    ],
+    [
+      "JURE",
+      "Membre d'un jury d'assises"
+    ],
+    [
+      "VERDICT",
+      "Décision prononcée à l'issue d'un procès"
+    ],
+    [
+      "PEINE",
+      "Sanction judiciaire"
+    ],
+    [
+      "PRISON",
+      "Établissement de détention"
+    ],
+    [
+      "CELLULE",
+      "Pièce individuelle de détention"
+    ],
+    [
+      "DETENTION",
+      "Privation de liberté"
+    ],
+    [
+      "RECLUSION",
+      "Peine privative de liberté criminelle"
+    ],
+    [
+      "ACQUITTEMENT",
+      "Décision écartant la culpabilité en matière criminelle"
+    ],
+    [
+      "CONDAMNATION",
+      "Décision prononçant une peine"
+    ],
+    [
+      "APPEL",
+      "Recours devant une juridiction supérieure"
+    ],
+    [
+      "DROIT",
+      "Ensemble des règles juridiques"
+    ],
+    [
+      "LOI",
+      "Règle adoptée par le législateur"
+    ],
+    [
+      "CODE",
+      "Recueil organisé de règles"
+    ],
+    [
+      "AVOCAT",
+      "Professionnel défendant les intérêts d'un client"
+    ],
+    [
+      "DEFENSE",
+      "Arguments opposés à l'accusation"
+    ],
+    [
+      "ACCUSATION",
+      "Mise en cause d'une personne"
+    ],
+    [
+      "PARQUET",
+      "Ensemble des magistrats du ministère public"
+    ],
+    [
+      "ASSISES",
+      "Cour jugeant notamment des crimes"
+    ],
+    [
+      "RECIDIVE",
+      "Nouvelle infraction après une condamnation"
+    ],
+    [
+      "REINSERTION",
+      "Retour à la vie sociale"
+    ],
+    [
+      "REPARATION",
+      "Compensation d'un préjudice"
+    ],
+    [
+      "TRAUMA",
+      "Retentissement d'un événement éprouvant"
+    ],
+    [
+      "PEUR",
+      "Émotion liée au danger"
+    ],
+    [
+      "ANGOISSE",
+      "Sentiment intense d'inquiétude"
+    ],
+    [
+      "CULPABILITE",
+      "Sentiment ou état lié à une faute"
+    ],
+    [
+      "REMORDS",
+      "Regret douloureux d'une faute commise"
+    ],
+    [
+      "EMPATHIE",
+      "Capacité à comprendre le vécu d'autrui"
+    ],
+    [
+      "MANIPULATION",
+      "Influence exercée de manière trompeuse"
+    ],
+    [
+      "MENSONGE",
+      "Affirmation sciemment contraire à la vérité"
+    ],
+    [
+      "IMPULSIVITE",
+      "Tendance à agir sans réflexion suffisante"
+    ],
+    [
+      "SADISME",
+      "Plaisir éprouvé devant la souffrance d'autrui"
+    ],
+    [
+      "THRILLER",
+      "Fiction à suspense"
+    ],
+    [
+      "POLAR",
+      "Roman ou film policier"
+    ],
+    [
+      "ENIGME",
+      "Mystère à résoudre"
+    ],
+    [
+      "MYSTERE",
+      "Fait difficile à expliquer"
+    ],
+    [
+      "SUSPENSE",
+      "Attente anxieuse d'un dénouement"
+    ],
+    [
+      "HORREUR",
+      "Genre de fiction destiné à effrayer"
+    ],
+    [
+      "NOIR",
+      "Genre de récit policier sombre"
+    ],
+    [
+      "MACABRE",
+      "Qui évoque la mort"
+    ],
+    [
+      "SINISTRE",
+      "Qui inspire une impression sombre"
+    ],
+    [
+      "MORBIDE",
+      "Qui évoque maladivement la maladie ou la mort"
+    ],
+    [
+      "GLAUQUE",
+      "Sombre et inquiétant, au figuré"
+    ],
+    [
+      "ROMAN",
+      "Récit littéraire en prose"
+    ],
+    [
+      "FICTION",
+      "Histoire inventée"
+    ],
+    [
+      "ANTIHEROS",
+      "Personnage principal sans qualités héroïques habituelles"
+    ],
+    [
+      "DECAPITATION",
+      "Section de la tête"
+    ],
+    [
+      "EVISCERATION",
+      "Retrait ou extériorisation des viscères"
+    ],
+    [
+      "EVENTRATION",
+      "Ouverture traumatique de la paroi abdominale"
+    ],
+    [
+      "AMPUTATION",
+      "Ablation d'un membre ou d'une partie du corps"
+    ],
+    [
+      "EGORGEMENT",
+      "Atteinte grave à la gorge"
+    ],
+    [
+      "STRANGULATION",
+      "Compression du cou"
+    ],
+    [
+      "ETRANGLEMENT",
+      "Compression empêchant la respiration"
+    ],
+    [
+      "SUFFOCATION",
+      "Difficulté extrême à respirer"
+    ],
+    [
+      "ASPHYXIE",
+      "Insuffisance d'oxygénation de l'organisme"
+    ],
+    [
+      "NOYADE",
+      "Atteinte respiratoire liée à la submersion"
+    ],
+    [
+      "HEMORRAGIE",
+      "Perte de sang hors des vaisseaux"
+    ],
+    [
+      "HEMATOME",
+      "Accumulation de sang dans les tissus"
+    ],
+    [
+      "ECCHYMOSE",
+      "Marque cutanée due à un saignement sous la peau"
+    ],
+    [
+      "CONTUSION",
+      "Blessure provoquée par un choc sans plaie ouverte"
+    ],
+    [
+      "LACERATION",
+      "Déchirure d'un tissu"
+    ],
+    [
+      "PLAIE",
+      "Lésion ouverte"
+    ],
+    [
+      "BLESSURE",
+      "Atteinte physique d'un tissu"
+    ],
+    [
+      "FRACTURE",
+      "Rupture d'un os"
+    ],
+    [
+      "DISLOCATION",
+      "Déboîtement d'une articulation"
+    ],
+    [
+      "LUXATION",
+      "Déplacement d'une articulation"
+    ],
+    [
+      "ARRACHEMENT",
+      "Séparation traumatique d'un élément"
+    ],
+    [
+      "DECHIQUETAGE",
+      "Déchirure en fragments"
+    ],
+    [
+      "ECORCHE",
+      "Privé de peau en partie ou figuré anatomique"
+    ],
+    [
+      "SCALP",
+      "Cuir chevelu"
+    ],
+    [
+      "SCALPATION",
+      "Séparation traumatique du cuir chevelu"
+    ],
+    [
+      "SANG",
+      "Liquide qui circule dans les vaisseaux"
+    ],
+    [
+      "SANGUINOLENT",
+      "Marqué de sang"
+    ],
+    [
+      "EXSANGUE",
+      "Privé de sang ou très pâle"
+    ],
+    [
+      "ENSANGLANTE",
+      "Couvert de sang"
+    ],
+    [
+      "COAGULATION",
+      "Formation d'un caillot"
+    ],
+    [
+      "CAILLOT",
+      "Masse de sang coagulé"
+    ],
+    [
+      "NECROSE",
+      "Mort d'un tissu biologique"
+    ],
+    [
+      "GANGRENE",
+      "Nécrose étendue de tissus"
+    ],
+    [
+      "DECOMPOSITION",
+      "Altération naturelle de matière organique"
+    ],
+    [
+      "PUTREFACTION",
+      "Décomposition de tissus organiques"
+    ],
+    [
+      "CADAVRE",
+      "Corps d'un être décédé"
+    ],
+    [
+      "DEPOUILLE",
+      "Corps d'une personne décédée"
+    ],
+    [
+      "CHAROGNE",
+      "Cadavre d'un animal, notamment en décomposition"
+    ],
+    [
+      "CARCASSE",
+      "Reste osseux ou corps d'animal"
+    ],
+    [
+      "OSSEMENT",
+      "Os ou fragment d'os"
+    ],
+    [
+      "SQUELETTE",
+      "Ensemble des os du corps"
+    ],
+    [
+      "CRANE",
+      "Structure osseuse protectrice de l'encéphale"
+    ],
+    [
+      "MANDIBULE",
+      "Os de la mâchoire inférieure"
+    ],
+    [
+      "VERTEBRE",
+      "Os constituant la colonne vertébrale"
+    ],
+    [
+      "FEMUR",
+      "Os de la cuisse"
+    ],
+    [
+      "TIBIA",
+      "Os situé à l'avant de la jambe"
+    ],
+    [
+      "COTES",
+      "Os courbes du thorax"
+    ],
+    [
+      "STERNUM",
+      "Os plat au centre du thorax"
+    ],
+    [
+      "VISCERES",
+      "Organes internes"
+    ],
+    [
+      "ENTRAILLES",
+      "Organes situés à l'intérieur du corps"
+    ],
+    [
+      "INTESTINS",
+      "Parties du tube digestif"
+    ],
+    [
+      "ORGANES",
+      "Structures biologiques exerçant une fonction"
+    ],
+    [
+      "TENDONS",
+      "Structures reliant muscles et os"
+    ],
+    [
+      "MUSCLES",
+      "Tissus capables de se contracter"
+    ],
+    [
+      "CHAIR",
+      "Tissus mous du corps"
+    ],
+    [
+      "DERME",
+      "Couche de la peau sous l'épiderme"
+    ],
+    [
+      "EPIDERME",
+      "Couche externe de la peau"
+    ],
+    [
+      "CICATRICE",
+      "Trace laissée par une blessure cicatrisée"
+    ],
+    [
+      "INFECTION",
+      "Multiplication d'agents pathogènes"
+    ],
+    [
+      "SEPSIS",
+      "Réponse grave de l'organisme à une infection"
+    ],
+    [
+      "HEMATOLOGIE",
+      "Discipline médicale étudiant le sang"
+    ],
+    [
+      "TRAUMATISME",
+      "Atteinte résultant d'un événement violent"
+    ],
+    [
+      "LESION",
+      "Altération d'un tissu"
+    ],
+    [
+      "MORGUE",
+      "Lieu de conservation des corps décédés"
+    ],
+    [
+      "CERCUEIL",
+      "Contenant funéraire"
+    ],
+    [
+      "SEPULTURE",
+      "Lieu d'inhumation"
+    ],
+    [
+      "OSSUAIRE",
+      "Lieu où sont conservés des ossements"
+    ],
+    [
+      "SARCOPHAGE",
+      "Cercueil de pierre ancien"
+    ],
+    [
+      "TOMBE",
+      "Lieu d'inhumation"
+    ],
+    [
+      "TOMBEAU",
+      "Monument funéraire"
+    ],
+    [
+      "EXHUMATION",
+      "Sortie d'un corps d'une sépulture"
+    ],
+    [
+      "INHUMATION",
+      "Mise en terre d'un corps"
+    ],
+    [
+      "CREMATION",
+      "Procédé funéraire par combustion"
+    ],
+    [
+      "NECROPOLE",
+      "Ensemble de sépultures"
+    ],
+    [
+      "CIMETIERE",
+      "Lieu consacré aux sépultures"
+    ],
+    [
+      "FUNERAIRE",
+      "Relatif aux funérailles"
+    ],
+    [
+      "NECROLOGIE",
+      "Notice publiée après un décès"
+    ],
+    [
+      "NECROPSIE",
+      "Examen d'un corps après la mort"
+    ],
+    [
+      "THANATOLOGIE",
+      "Étude des phénomènes liés à la mort"
+    ],
+    [
+      "THANATOPRAXIE",
+      "Soins de conservation après le décès"
+    ],
+    [
+      "TAPHONOMIE",
+      "Étude de l'évolution des restes biologiques après la mort"
+    ],
+    [
+      "MORT",
+      "Cessation irréversible des fonctions vitales"
+    ],
+    [
+      "DEFUNT",
+      "Personne décédée"
+    ],
+    [
+      "AGONIE",
+      "Période précédant la mort"
+    ],
+    [
+      "LIVIDITE",
+      "Coloration de la peau après le décès ou un malaise"
+    ],
+    [
+      "RIGIDITE",
+      "Raideur des tissus après la mort, en médecine légale"
+    ],
+    [
+      "EMBAUMEMENT",
+      "Conservation d'un corps après le décès"
+    ],
+    [
+      "MOMIE",
+      "Corps préservé de la décomposition"
+    ],
+    [
+      "MORBIDITE",
+      "Fréquence des maladies dans une population"
+    ],
+    [
+      "MACABREMENT",
+      "D'une manière évoquant la mort"
+    ],
+    [
+      "SINISTREMENT",
+      "D'une façon lugubre"
+    ],
+    [
+      "LUGUBRE",
+      "Qui évoque la tristesse et la mort"
+    ],
+    [
+      "SPECTRE",
+      "Apparition de fantôme"
+    ],
+    [
+      "FANTOME",
+      "Apparition supposée d'un mort"
+    ],
+    [
+      "REVENANT",
+      "Personnage censé revenir après sa mort"
+    ],
+    [
+      "ZOMBIE",
+      "Mort-vivant de fiction"
+    ],
+    [
+      "MORTVIVANT",
+      "Créature fictive revenue à la vie après sa mort"
+    ],
+    [
+      "GORE",
+      "Genre horrifique axé sur les effets sanglants"
+    ],
+    [
+      "SPLATTER",
+      "Sous-genre du cinéma d'horreur aux effets macabres"
+    ],
+    [
+      "SLASHER",
+      "Genre d'horreur mettant un tueur fictif en scène"
+    ],
+    [
+      "BODYHORROR",
+      "Genre d'horreur centré sur les transformations du corps"
+    ],
+    [
+      "PROTHESE",
+      "Dispositif remplaçant une partie du corps"
+    ],
+    [
+      "MAQUILLAGE",
+      "Techniques de transformation de l'apparence au cinéma"
+    ],
+    [
+      "SFX",
+      "Effets spéciaux, en abrégé"
+    ],
+    [
+      "MANNEQUIN",
+      "Figure artificielle du corps humain"
+    ],
+    [
+      "ACCESSOIRE",
+      "Objet de décor ou de mise en scène"
+    ]
+  ]
+}

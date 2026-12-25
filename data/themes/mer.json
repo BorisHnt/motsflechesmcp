@@ -1,0 +1,303 @@
+{
+  "group": "Sciences et nature",
+  "id": "mer",
+  "label": "Mer et océans",
+  "rows": [
+    [
+      "OCEANOGRAPHIE",
+      "Étude scientifique des océans"
+    ],
+    [
+      "PHOTOSYNTHESE",
+      "Production de matière grâce à la lumière"
+    ],
+    [
+      "BIODIVERSITE",
+      "Variété des êtres vivants"
+    ],
+    [
+      "MEDITERRANEE",
+      "Mer entre Europe et Afrique"
+    ],
+    [
+      "ATLANTIQUE",
+      "Océan entre Europe et Amérique"
+    ],
+    [
+      "PACIFIQUE",
+      "Plus vaste océan"
+    ],
+    [
+      "BATHYSCAPHE",
+      "Engin d'exploration profonde"
+    ],
+    [
+      "SOUSMARIN",
+      "Navire capable de plonger"
+    ],
+    [
+      "MAREEHAUTE",
+      "Niveau maximal périodique"
+    ],
+    [
+      "MAREEBASSE",
+      "Niveau minimal périodique"
+    ],
+    [
+      "PLANCTON",
+      "Organismes dérivant dans l'eau"
+    ],
+    [
+      "PHYTOPLANCTON",
+      "Plancton photosynthétique"
+    ],
+    [
+      "CORAIL",
+      "Animal marin constructeur de récifs"
+    ],
+    [
+      "RECIF",
+      "Relief rocheux ou corallien"
+    ],
+    [
+      "ESTUAIRE",
+      "Embouchure ouverte sur la mer"
+    ],
+    [
+      "LITTORAL",
+      "Bord de mer"
+    ],
+    [
+      "MANGROVE",
+      "Forêt tropicale côtière"
+    ],
+    [
+      "ABYSSE",
+      "Grande profondeur marine"
+    ],
+    [
+      "CALANQUE",
+      "Crique rocheuse étroite"
+    ],
+    [
+      "BALEINE",
+      "Grand mammifère marin"
+    ],
+    [
+      "DAUPHIN",
+      "Cétacé sociable"
+    ],
+    [
+      "CACHALOT",
+      "Cétacé à dents"
+    ],
+    [
+      "REQUIN",
+      "Poisson cartilagineux"
+    ],
+    [
+      "RAIE",
+      "Poisson à corps aplati"
+    ],
+    [
+      "MEDUSE",
+      "Animal marin gélatineux"
+    ],
+    [
+      "POULPE",
+      "Céphalopode à huit bras"
+    ],
+    [
+      "SEICHE",
+      "Céphalopode à os interne"
+    ],
+    [
+      "CALMAR",
+      "Céphalopode allongé"
+    ],
+    [
+      "HUITRE",
+      "Mollusque bivalve"
+    ],
+    [
+      "MOULE",
+      "Coquillage comestible"
+    ],
+    [
+      "CRABE",
+      "Crustacé à pinces"
+    ],
+    [
+      "HOMARD",
+      "Grand crustacé marin"
+    ],
+    [
+      "ANCRE",
+      "Maintient un navire en place"
+    ],
+    [
+      "VOILE",
+      "Toile propulsive"
+    ],
+    [
+      "PORT",
+      "Abri des bateaux"
+    ],
+    [
+      "PHARE",
+      "Signal lumineux côtier"
+    ],
+    [
+      "HOULE",
+      "Ondulation de la mer"
+    ],
+    [
+      "VAGUE",
+      "Mouvement de surface"
+    ],
+    [
+      "SEL",
+      "Minéral dissous"
+    ],
+    [
+      "EAU",
+      "Milieu des poissons"
+    ],
+    [
+      "MER",
+      "Vaste étendue saline"
+    ],
+    [
+      "ILE",
+      "Terre entourée d'eau"
+    ],
+    [
+      "CAP",
+      "Pointe de terre"
+    ],
+    [
+      "BAIE",
+      "Échancrure du littoral"
+    ],
+    [
+      "ANSE",
+      "Petite baie"
+    ],
+    [
+      "ECUME",
+      "Mousse formée par les vagues"
+    ],
+    [
+      "FILET",
+      "Engin de pêche à mailles"
+    ],
+    [
+      "PECHE",
+      "Capture de poissons"
+    ],
+    [
+      "RIVE",
+      "Bord d’une étendue d’eau"
+    ],
+    [
+      "VENT",
+      "Air en mouvement"
+    ],
+    [
+      "THALASSOTHERAPIE",
+      "Soins utilisant l'eau de mer"
+    ],
+    [
+      "COURANTMARIN",
+      "Déplacement d'une masse d'eau"
+    ],
+    [
+      "SALINITE",
+      "Teneur en sels dissous"
+    ],
+    [
+      "MAREE",
+      "Variation périodique du niveau de la mer"
+    ],
+    [
+      "RESSAC",
+      "Retour des vagues sur le rivage"
+    ],
+    [
+      "DEFERLANTE",
+      "Vague qui se brise"
+    ],
+    [
+      "LAGON",
+      "Étendue marine peu profonde"
+    ],
+    [
+      "ATOLL",
+      "Récif de forme annulaire"
+    ],
+    [
+      "ARCHIPEL",
+      "Ensemble d'îles"
+    ],
+    [
+      "DETROIT",
+      "Passage maritime étroit"
+    ],
+    [
+      "ISTHME",
+      "Bande de terre entre deux mers"
+    ],
+    [
+      "CHENAL",
+      "Passage navigable"
+    ],
+    [
+      "JETEE",
+      "Ouvrage avançant dans l'eau"
+    ],
+    [
+      "DIGUE",
+      "Ouvrage protégeant de l'eau"
+    ],
+    [
+      "GOLFE",
+      "Vaste avancée marine dans les terres"
+    ],
+    [
+      "DUNE",
+      "Monticule de sable"
+    ],
+    [
+      "SABLE",
+      "Grains minéraux"
+    ],
+    [
+      "ALGUE",
+      "Organisme aquatique photosynthétique"
+    ],
+    [
+      "URSIN",
+      "Animal marin à piquants"
+    ],
+    [
+      "SOLE",
+      "Poisson plat"
+    ],
+    [
+      "THON",
+      "Grand poisson marin"
+    ],
+    [
+      "BAR",
+      "Poisson aussi nommé loup"
+    ],
+    [
+      "MULET",
+      "Poisson des eaux littorales"
+    ],
+    [
+      "NAGE",
+      "Déplacement dans l'eau"
+    ]
+  ]
+}

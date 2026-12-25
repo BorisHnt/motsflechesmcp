@@ -1,0 +1,628 @@
+{
+  "id": "porno",
+  "label": "Pornographie et cinéma adulte",
+  "group": "Thèmes +18",
+  "adult": true,
+  "rows": [
+    [
+      "PORNOGRAPHIE",
+      "Représentation explicite à destination d'adultes"
+    ],
+    [
+      "PORNO",
+      "Abréviation familière de pornographie"
+    ],
+    [
+      "PORNOGRAPHIQUE",
+      "Relatif aux productions pour adultes"
+    ],
+    [
+      "CINEMA",
+      "Art de réaliser des films"
+    ],
+    [
+      "FILM",
+      "Œuvre audiovisuelle"
+    ],
+    [
+      "VIDEO",
+      "Enregistrement d'images animées"
+    ],
+    [
+      "ACTEUR",
+      "Interprète à l'écran"
+    ],
+    [
+      "ACTRICE",
+      "Interprète féminine à l'écran"
+    ],
+    [
+      "CASTING",
+      "Sélection des interprètes"
+    ],
+    [
+      "REALISATION",
+      "Direction artistique d'un tournage"
+    ],
+    [
+      "REALISATEUR",
+      "Responsable de la mise en scène"
+    ],
+    [
+      "PRODUCTION",
+      "Organisation d'une création audiovisuelle"
+    ],
+    [
+      "PRODUCTEUR",
+      "Finance et organise un film"
+    ],
+    [
+      "STUDIO",
+      "Lieu de production audiovisuelle"
+    ],
+    [
+      "TOURNAGE",
+      "Période d'enregistrement d'un film"
+    ],
+    [
+      "PRISE",
+      "Tentative d'enregistrement"
+    ],
+    [
+      "PLAN",
+      "Unité visuelle d'un film"
+    ],
+    [
+      "SCENE",
+      "Séquence d'une œuvre"
+    ],
+    [
+      "SCENARIO",
+      "Texte préparant un tournage"
+    ],
+    [
+      "SCRIPT",
+      "Texte de travail du film"
+    ],
+    [
+      "MONTAGE",
+      "Assemblage des séquences"
+    ],
+    [
+      "CUT",
+      "Coupe de montage en anglais"
+    ],
+    [
+      "CADRAGE",
+      "Choix des limites de l'image"
+    ],
+    [
+      "CADREUR",
+      "Personne qui tient la caméra"
+    ],
+    [
+      "CAMERA",
+      "Appareil de prise de vues"
+    ],
+    [
+      "OBJECTIF",
+      "Optique de prise de vues"
+    ],
+    [
+      "LUMIERE",
+      "Éclairage d'un plateau"
+    ],
+    [
+      "PROJECTEUR",
+      "Appareil qui éclaire ou projette"
+    ],
+    [
+      "SON",
+      "Ce que capte un microphone"
+    ],
+    [
+      "MICRO",
+      "Appareil de captation sonore"
+    ],
+    [
+      "PLATEAU",
+      "Lieu du tournage"
+    ],
+    [
+      "DECOR",
+      "Environnement aménagé pour une scène"
+    ],
+    [
+      "COSTUME",
+      "Tenue choisie pour un personnage"
+    ],
+    [
+      "MAQUILLAGE",
+      "Préparation esthétique des interprètes"
+    ],
+    [
+      "GENRE",
+      "Catégorie d'œuvres"
+    ],
+    [
+      "FICTION",
+      "Récit imaginé"
+    ],
+    [
+      "PARODIE",
+      "Imitation humoristique d'une œuvre"
+    ],
+    [
+      "DOCUMENTAIRE",
+      "Film consacré au réel"
+    ],
+    [
+      "SOFTCORE",
+      "Catégorie pornographique moins explicite"
+    ],
+    [
+      "HARDCORE",
+      "Catégorie pornographique explicite"
+    ],
+    [
+      "EROTIQUE",
+      "Qui évoque la sensualité"
+    ],
+    [
+      "DVD",
+      "Support optique de films"
+    ],
+    [
+      "VHS",
+      "Ancien format de cassette vidéo"
+    ],
+    [
+      "VOD",
+      "Vidéo à la demande"
+    ],
+    [
+      "SVOD",
+      "Vidéo à la demande par abonnement"
+    ],
+    [
+      "STREAMING",
+      "Diffusion en flux continu"
+    ],
+    [
+      "ABONNEMENT",
+      "Accès par paiement périodique"
+    ],
+    [
+      "PLATEFORME",
+      "Service numérique de diffusion"
+    ],
+    [
+      "CATALOGUE",
+      "Répertoire des œuvres"
+    ],
+    [
+      "PREMIUM",
+      "Offre payante supérieure"
+    ],
+    [
+      "PAYWALL",
+      "Accès réservé derrière un paiement"
+    ],
+    [
+      "WEB",
+      "Réseau de pages hypertextes"
+    ],
+    [
+      "SITE",
+      "Ensemble de pages web"
+    ],
+    [
+      "URL",
+      "Adresse d'une ressource en ligne"
+    ],
+    [
+      "TEASER",
+      "Court aperçu promotionnel"
+    ],
+    [
+      "TRAILER",
+      "Bande-annonce en anglais"
+    ],
+    [
+      "EXTRAIT",
+      "Portion d'une œuvre"
+    ],
+    [
+      "CLIP",
+      "Courte vidéo"
+    ],
+    [
+      "EPISODE",
+      "Partie d'une série"
+    ],
+    [
+      "SERIE",
+      "Ensemble d'épisodes"
+    ],
+    [
+      "AUDIENCE",
+      "Public atteint par une diffusion"
+    ],
+    [
+      "DIFFUSION",
+      "Mise à disposition d'une œuvre"
+    ],
+    [
+      "DISTRIBUTION",
+      "Commercialisation des films"
+    ],
+    [
+      "FESTIVAL",
+      "Manifestation consacrée aux œuvres"
+    ],
+    [
+      "CENSURE",
+      "Restriction de diffusion"
+    ],
+    [
+      "CLASSIFICATION",
+      "Attribution d'une catégorie d'âge"
+    ],
+    [
+      "MAJORITE",
+      "Âge légal d'accès aux contenus adultes"
+    ],
+    [
+      "AGE",
+      "Nombre d'années vécues"
+    ],
+    [
+      "ADULTE",
+      "Personne majeure"
+    ],
+    [
+      "CONTRAT",
+      "Accord entre parties"
+    ],
+    [
+      "DROITS",
+      "Prérogatives reconnues"
+    ],
+    [
+      "LICENCE",
+      "Autorisation d'exploitation"
+    ],
+    [
+      "CONSENTEMENT",
+      "Accord volontaire d'un participant"
+    ],
+    [
+      "ANONYMAT",
+      "Absence d'identité publique"
+    ],
+    [
+      "PSEUDONYME",
+      "Nom utilisé à la place du vrai"
+    ],
+    [
+      "PSEUDO",
+      "Nom d'emprunt familier"
+    ],
+    [
+      "AVATAR",
+      "Image représentant un compte"
+    ],
+    [
+      "MODERATION",
+      "Contrôle des contenus publiés"
+    ],
+    [
+      "SIGNALEMENT",
+      "Notification d'un contenu problématique"
+    ],
+    [
+      "PIRATAGE",
+      "Diffusion sans autorisation"
+    ],
+    [
+      "COPYRIGHT",
+      "Droit d'auteur en anglais"
+    ],
+    [
+      "CREATION",
+      "Production d'une œuvre originale"
+    ],
+    [
+      "ARTISTE",
+      "Personne exerçant un art"
+    ],
+    [
+      "REMUNERATION",
+      "Paiement d'un travail"
+    ],
+    [
+      "SALAIRE",
+      "Revenu d'un emploi"
+    ],
+    [
+      "ETHIQUE",
+      "Réflexion sur les pratiques responsables"
+    ],
+    [
+      "AMATEUR",
+      "Production réalisée en dehors des studios professionnels"
+    ],
+    [
+      "PROFESSIONNEL",
+      "Production réalisée dans un cadre professionnel"
+    ],
+    [
+      "INDIE",
+      "Production indépendante"
+    ],
+    [
+      "VINTAGE",
+      "Production d'une époque passée"
+    ],
+    [
+      "RETRO",
+      "Style rappelant une époque ancienne"
+    ],
+    [
+      "SOLO",
+      "Catégorie avec un seul interprète adulte"
+    ],
+    [
+      "DUO",
+      "Catégorie avec deux interprètes adultes"
+    ],
+    [
+      "COUPLE",
+      "Catégorie mettant en scène deux partenaires adultes"
+    ],
+    [
+      "GROUPE",
+      "Catégorie avec plusieurs interprètes adultes"
+    ],
+    [
+      "LESBIEN",
+      "Catégorie mettant en scène des femmes adultes"
+    ],
+    [
+      "GAY",
+      "Catégorie mettant en scène des hommes adultes"
+    ],
+    [
+      "BISEXUEL",
+      "Catégorie liée à une attirance pour plusieurs genres"
+    ],
+    [
+      "QUEER",
+      "Catégorie liée aux identités et cultures queer"
+    ],
+    [
+      "HETERO",
+      "Catégorie hétérosexuelle, en abrégé"
+    ],
+    [
+      "ANIMATION",
+      "Production réalisée en images animées dessinées"
+    ],
+    [
+      "HENTAI",
+      "Catégorie de mangas ou dessins animés érotiques pour adultes"
+    ],
+    [
+      "ECCHI",
+      "Genre japonais suggestif, pas nécessairement explicite"
+    ],
+    [
+      "MANGA",
+      "Bande dessinée japonaise"
+    ],
+    [
+      "ANIME",
+      "Film ou série d'animation japonaise"
+    ],
+    [
+      "DESSIN",
+      "Représentation graphique"
+    ],
+    [
+      "CARTOON",
+      "Dessin animé, en anglais"
+    ],
+    [
+      "COSPLAY",
+      "Catégorie inspirée de costumes de personnages"
+    ],
+    [
+      "ROLEPLAY",
+      "Jeu de rôle, en anglais"
+    ],
+    [
+      "JEUDEROLE",
+      "Catégorie reposant sur des rôles fictifs"
+    ],
+    [
+      "PARODIQUE",
+      "Qui détourne une œuvre sur un mode humoristique"
+    ],
+    [
+      "ROMANTIQUE",
+      "Qui privilégie les sentiments amoureux"
+    ],
+    [
+      "COMEDIE",
+      "Genre humoristique"
+    ],
+    [
+      "HISTORIQUE",
+      "Dont l'action évoque une époque passée"
+    ],
+    [
+      "FANTAISIE",
+      "Genre jouant sur l'imaginaire"
+    ],
+    [
+      "GONZO",
+      "Style de production adulte à caméra immersive"
+    ],
+    [
+      "POV",
+      "Point of view, sigle anglais pour point de vue"
+    ],
+    [
+      "VR",
+      "Réalité virtuelle, sigle anglais"
+    ],
+    [
+      "IMMERSIF",
+      "Qui donne l'impression d'être dans la scène"
+    ],
+    [
+      "INTERACTIF",
+      "Qui permet au public d'agir sur le contenu"
+    ],
+    [
+      "WEBCAM",
+      "Caméra de diffusion sur Internet"
+    ],
+    [
+      "CAM",
+      "Webcam, en abrégé"
+    ],
+    [
+      "LIVE",
+      "Diffusion en direct"
+    ],
+    [
+      "CLIPCOURT",
+      "Vidéo de courte durée"
+    ],
+    [
+      "COMPILATION",
+      "Montage de plusieurs extraits"
+    ],
+    [
+      "ANTHOLOGIE",
+      "Sélection d'œuvres représentatives"
+    ],
+    [
+      "AUDIO",
+      "Catégorie sonore sans image"
+    ],
+    [
+      "ASMR",
+      "Sigle désignant une réponse sensorielle autonome"
+    ],
+    [
+      "EROTICA",
+      "Genre de créations érotiques"
+    ],
+    [
+      "BURLESQUE",
+      "Spectacle mêlant humour et mise en scène"
+    ],
+    [
+      "PINUP",
+      "Personnage de style glamour rétro"
+    ],
+    [
+      "BOUDOIR",
+      "Style photographique inspiré de l'intimité"
+    ],
+    [
+      "GLAMOUR",
+      "Style axé sur une esthétique séduisante"
+    ],
+    [
+      "LINGERIE",
+      "Catégorie centrée sur les sous-vêtements"
+    ],
+    [
+      "NU",
+      "Catégorie de représentation sans vêtements"
+    ],
+    [
+      "NUDISTE",
+      "Relatif à la pratique de la nudité"
+    ],
+    [
+      "TEASING",
+      "Style de suggestion progressive en anglais"
+    ],
+    [
+      "SOFT",
+      "Version moins explicite, en anglais"
+    ],
+    [
+      "HARD",
+      "Version explicite, en anglais"
+    ],
+    [
+      "MATURE",
+      "Catégorie centrée sur des adultes plus âgés"
+    ],
+    [
+      "MILF",
+      "Terme de catégorie pornographique désignant des mères adultes"
+    ],
+    [
+      "DILF",
+      "Terme de catégorie pornographique désignant des pères adultes"
+    ],
+    [
+      "COUGAR",
+      "Figure fictive de femme adulte plus âgée"
+    ],
+    [
+      "BDSM",
+      "Sigle regroupant bondage, discipline, domination et sadomasochisme"
+    ],
+    [
+      "BONDAGE",
+      "Terme de la culture BDSM désignant la contention consentie"
+    ],
+    [
+      "DOMINATION",
+      "Rôle dominant consenti dans le cadre BDSM"
+    ],
+    [
+      "SOUMISSION",
+      "Rôle soumis consenti dans le cadre BDSM"
+    ],
+    [
+      "SM",
+      "Sadomasochisme, en abrégé"
+    ],
+    [
+      "FETICHISME",
+      "Attirance particulière pour un objet ou une matière"
+    ],
+    [
+      "FETICHE",
+      "Objet ou thème associé à une attirance particulière"
+    ],
+    [
+      "LATEX",
+      "Catégorie de costumes en matière élastique"
+    ],
+    [
+      "CUIR",
+      "Catégorie axée sur des costumes en cuir"
+    ],
+    [
+      "ORAL",
+      "Catégorie de pratiques buccales"
+    ],
+    [
+      "ANAL",
+      "Catégorie relative à des pratiques anales"
+    ],
+    [
+      "ALTERNATIF",
+      "En dehors des tendances dominantes"
+    ]
+  ]
+}

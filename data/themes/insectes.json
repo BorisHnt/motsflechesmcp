@@ -1,0 +1,275 @@
+{
+  "group": "Sciences et nature",
+  "id": "insectes",
+  "label": "Insectes et petites bêtes",
+  "rows": [
+    [
+      "ENTOMOLOGIE",
+      "Étude des insectes"
+    ],
+    [
+      "METAMORPHOSE",
+      "Transformation entre stades"
+    ],
+    [
+      "HYMENOPTERE",
+      "Ordre des abeilles et guêpes"
+    ],
+    [
+      "COLEOPTERE",
+      "Insecte muni d'élytres"
+    ],
+    [
+      "LEPIDOPTERE",
+      "Papillon"
+    ],
+    [
+      "ORTHOPTERE",
+      "Criquet ou sauterelle"
+    ],
+    [
+      "DIPTERE",
+      "Insecte à une paire d'ailes"
+    ],
+    [
+      "ODONATE",
+      "Libellule ou demoiselle"
+    ],
+    [
+      "POLLINISATION",
+      "Transport du pollen"
+    ],
+    [
+      "ANTENNE",
+      "Organe sensoriel de la tête"
+    ],
+    [
+      "CHRYSALIDE",
+      "Stade nymphal d'un papillon"
+    ],
+    [
+      "EXOSQUELETTE",
+      "Squelette externe"
+    ],
+    [
+      "MIMETISME",
+      "Ressemblance protectrice"
+    ],
+    [
+      "MANDIBULE",
+      "Pièce buccale"
+    ],
+    [
+      "ABDOMEN",
+      "Partie postérieure du corps"
+    ],
+    [
+      "THORAX",
+      "Partie portant les pattes"
+    ],
+    [
+      "ELYTRE",
+      "Aile antérieure durcie"
+    ],
+    [
+      "ABEILLE",
+      "Insecte producteur de miel"
+    ],
+    [
+      "FOURMI",
+      "Insecte vivant en colonie"
+    ],
+    [
+      "GUEPE",
+      "Insecte à taille fine"
+    ],
+    [
+      "FRELON",
+      "Grande guêpe"
+    ],
+    [
+      "MOUCHE",
+      "Diptère très commun"
+    ],
+    [
+      "MOUSTIQUE",
+      "Diptère parfois piqueur"
+    ],
+    [
+      "LIBELLULE",
+      "Insecte volant près de l'eau"
+    ],
+    [
+      "COCCINELLE",
+      "Coléoptère souvent à points"
+    ],
+    [
+      "SCARABEE",
+      "Coléoptère à corps robuste"
+    ],
+    [
+      "CRIQUET",
+      "Orthoptère sauteur"
+    ],
+    [
+      "GRILLON",
+      "Insecte chanteur"
+    ],
+    [
+      "CIGALE",
+      "Insecte stridulant l'été"
+    ],
+    [
+      "PUCE",
+      "Petit insecte sauteur"
+    ],
+    [
+      "POU",
+      "Parasite des cheveux"
+    ],
+    [
+      "TAON",
+      "Diptère piqueur des herbivores"
+    ],
+    [
+      "MITE",
+      "Petit papillon des textiles"
+    ],
+    [
+      "PIERIDE",
+      "Genre de papillons diurnes"
+    ],
+    [
+      "LARVE",
+      "Stade jeune"
+    ],
+    [
+      "NYMPHE",
+      "Stade précédant l'adulte"
+    ],
+    [
+      "IMAGO",
+      "Insecte adulte"
+    ],
+    [
+      "MUE",
+      "Changement de cuticule"
+    ],
+    [
+      "AILE",
+      "Organe du vol"
+    ],
+    [
+      "OEUF",
+      "Premier stade de développement"
+    ],
+    [
+      "NID",
+      "Abri de colonie"
+    ],
+    [
+      "DARD",
+      "Aiguillon"
+    ],
+    [
+      "MIEL",
+      "Produit sucré des abeilles"
+    ],
+    [
+      "VER",
+      "Nom courant de certaines larves"
+    ],
+    [
+      "SUC",
+      "Liquide végétal nutritif"
+    ],
+    [
+      "SOL",
+      "Milieu de nombreux insectes"
+    ],
+    [
+      "AIR",
+      "Milieu de vol"
+    ],
+    [
+      "CHENILLE",
+      "Larve d'un papillon"
+    ],
+    [
+      "ASTICOT",
+      "Larve vermiforme de mouche"
+    ],
+    [
+      "COCON",
+      "Enveloppe protectrice de soie"
+    ],
+    [
+      "PUPE",
+      "Nymphe de certains diptères"
+    ],
+    [
+      "TARSE",
+      "Extrémité articulée d'une patte"
+    ],
+    [
+      "OCELLE",
+      "Œil simple d'insecte"
+    ],
+    [
+      "COMPOSE",
+      "Relatif à un œil à facettes"
+    ],
+    [
+      "FACETTE",
+      "Élément d'un œil composé"
+    ],
+    [
+      "PHASME",
+      "Insecte imitant une brindille"
+    ],
+    [
+      "MANTE",
+      "Insecte prédateur à pattes ravisseuses"
+    ],
+    [
+      "PERCEOREILLE",
+      "Insecte muni de pinces arrière"
+    ],
+    [
+      "TIPULE",
+      "Grand diptère aux longues pattes"
+    ],
+    [
+      "SYRPHE",
+      "Diptère ressemblant à une guêpe"
+    ],
+    [
+      "BOURDON",
+      "Abeille robuste et velue"
+    ],
+    [
+      "TERMITE",
+      "Insecte social mangeant du bois"
+    ],
+    [
+      "GALLE",
+      "Excroissance de plante provoquée par un organisme"
+    ],
+    [
+      "NECTAR",
+      "Liquide sucré des fleurs"
+    ],
+    [
+      "POLLEN",
+      "Grains reproducteurs des plantes"
+    ],
+    [
+      "LIMBE",
+      "Partie plane d'une feuille"
+    ],
+    [
+      "TIGE",
+      "Axe aérien d'une plante"
+    ]
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "group": "Sciences et nature",
+  "id": "espace",
+  "label": "Espace et astronomie",
+  "rows": [
+    [
+      "SYSTEMESOLAIRE",
+      "Ensemble formé autour du Soleil"
+    ],
+    [
+      "CONSTELLATION",
+      "Groupe apparent d'étoiles"
+    ],
+    [
+      "ASTRONOMIE",
+      "Étude des astres"
+    ],
+    [
+      "ASTROPHYSIQUE",
+      "Physique des astres"
+    ],
+    [
+      "GRAVITATION",
+      "Attraction entre masses"
+    ],
+    [
+      "EXOPLANETE",
+      "Planète d'une autre étoile"
+    ],
+    [
+      "TROUNOIR",
+      "Objet dont la lumière ne s'échappe pas"
+    ],
+    [
+      "SUPERNOVA",
+      "Explosion d'une étoile"
+    ],
+    [
+      "NEBULEUSE",
+      "Nuage interstellaire"
+    ],
+    [
+      "GALAXIE",
+      "Vaste ensemble d'étoiles"
+    ],
+    [
+      "TELESCOPE",
+      "Instrument d'observation céleste"
+    ],
+    [
+      "OBSERVATOIRE",
+      "Lieu d'observation des astres"
+    ],
+    [
+      "SATELLITE",
+      "Corps en orbite"
+    ],
+    [
+      "ASTEROIDE",
+      "Petit corps rocheux"
+    ],
+    [
+      "METEORITE",
+      "Pierre tombée du ciel"
+    ],
+    [
+      "ECLIPSE",
+      "Occultation d'un astre"
+    ],
+    [
+      "QUASAR",
+      "Noyau galactique très lumineux"
+    ],
+    [
+      "PULSAR",
+      "Étoile à neutrons pulsante"
+    ],
+    [
+      "ORBITALE",
+      "Relative à une orbite"
+    ],
+    [
+      "EQUINOXE",
+      "Jour presque égal à la nuit"
+    ],
+    [
+      "SOLSTICE",
+      "Jour de durée extrême"
+    ],
+    [
+      "ANNEELUMIERE",
+      "Unité de distance cosmique"
+    ],
+    [
+      "ZODIAQUE",
+      "Bande des constellations"
+    ],
+    [
+      "SOLEIL",
+      "Notre étoile"
+    ],
+    [
+      "LUNE",
+      "Satellite de la Terre"
+    ],
+    [
+      "MARS",
+      "Planète rouge"
+    ],
+    [
+      "VENUS",
+      "Deuxième planète"
+    ],
+    [
+      "TERRE",
+      "Planète bleue"
+    ],
+    [
+      "ORION",
+      "Constellation du chasseur"
+    ],
+    [
+      "LYRE",
+      "Constellation de Véga"
+    ],
+    [
+      "VEGA",
+      "Étoile de la Lyre"
+    ],
+    [
+      "SIRIUS",
+      "Étoile du Grand Chien"
+    ],
+    [
+      "IO",
+      "Lune de Jupiter"
+    ],
+    [
+      "EUROPE",
+      "Satellite glacé de Jupiter"
+    ],
+    [
+      "TITAN",
+      "Grande lune de Saturne"
+    ],
+    [
+      "NOVA",
+      "Étoile soudain plus brillante"
+    ],
+    [
+      "AXE",
+      "Ligne de rotation"
+    ],
+    [
+      "VIDE",
+      "Milieu presque sans matière"
+    ],
+    [
+      "UV",
+      "Ultraviolet"
+    ],
+    [
+      "IR",
+      "Infrarouge"
+    ],
+    [
+      "UA",
+      "Unité astronomique"
+    ],
+    [
+      "ASTRE",
+      "Corps céleste"
+    ],
+    [
+      "CIEL",
+      "Voûte au-dessus de nous"
+    ],
+    [
+      "HALO",
+      "Anneau lumineux"
+    ],
+    [
+      "NUIT",
+      "Absence de Soleil visible"
+    ],
+    [
+      "HELIOCENTRISME",
+      "Modèle plaçant le Soleil au centre du système planétaire"
+    ],
+    [
+      "PARALLAXE",
+      "Déplacement apparent dû au changement de point de vue"
+    ],
+    [
+      "LENTILLE",
+      "Pièce optique qui dévie la lumière"
+    ],
+    [
+      "SPECTROSCOPIE",
+      "Étude des spectres lumineux"
+    ],
+    [
+      "PENOMBRE",
+      "Zone partiellement éclairée"
+    ],
+    [
+      "SINGULARITE",
+      "Grandeur où un modèle diverge"
+    ],
+    [
+      "APHELIE",
+      "Point d'orbite le plus éloigné du Soleil"
+    ],
+    [
+      "PERIHELIE",
+      "Point d'orbite le plus proche du Soleil"
+    ],
+    [
+      "APOGEE",
+      "Point d'orbite terrestre le plus éloigné"
+    ],
+    [
+      "PERIGEE",
+      "Point d'orbite terrestre le plus proche"
+    ],
+    [
+      "COMETE",
+      "Petit corps à chevelure lumineuse"
+    ],
+    [
+      "ZENITH",
+      "Point du ciel à la verticale"
+    ],
+    [
+      "NADIR",
+      "Point opposé au zénith"
+    ],
+    [
+      "MIRA",
+      "Étoile variable de la Baleine"
+    ],
+    [
+      "ALTAIR",
+      "Étoile principale de l'Aigle"
+    ],
+    [
+      "DENEB",
+      "Étoile brillante du Cygne"
+    ],
+    [
+      "ALCOR",
+      "Compagne apparente de Mizar"
+    ],
+    [
+      "MIZAR",
+      "Étoile de la Grande Ourse"
+    ],
+    [
+      "ESA",
+      "Agence européenne de l'espace"
+    ],
+    [
+      "NASA",
+      "Agence spatiale des États-Unis"
+    ],
+    [
+      "CCD",
+      "Capteur à transfert de charge"
+    ],
+    [
+      "EON",
+      "Très longue période géologique"
+    ],
+    [
+      "ARC",
+      "Unité de forme angulaire"
+    ],
+    [
+      "UNITE",
+      "Grandeur servant de référence"
+    ]
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "id": "insultes",
+  "label": "Insultes et jurons",
+  "group": "Thèmes +18",
+  "adult": true,
+  "rows": [
+    [
+      "INSULTE",
+      "Expression offensante"
+    ],
+    [
+      "INJURE",
+      "Parole outrageante"
+    ],
+    [
+      "JURON",
+      "Exclamation grossière"
+    ],
+    [
+      "GROSMOT",
+      "Mot vulgaire"
+    ],
+    [
+      "VULGARITE",
+      "Manque de distinction dans le langage"
+    ],
+    [
+      "GROSSIERETE",
+      "Caractère d'un propos malpoli"
+    ],
+    [
+      "OUTRAGE",
+      "Offense grave"
+    ],
+    [
+      "MOQUERIE",
+      "Raillerie"
+    ],
+    [
+      "SARCASME",
+      "Ironie blessante"
+    ],
+    [
+      "DERISION",
+      "Façon de rendre ridicule"
+    ],
+    [
+      "INVECTIVE",
+      "Parole violente"
+    ],
+    [
+      "APOSTROPHE",
+      "Interpellation directe"
+    ],
+    [
+      "RAILLERIE",
+      "Moquerie mordante"
+    ],
+    [
+      "PIQUE",
+      "Remarque acerbe"
+    ],
+    [
+      "VANNE",
+      "Plaisanterie moqueuse familière"
+    ],
+    [
+      "TACLE",
+      "Critique vive, au figuré"
+    ],
+    [
+      "CLASH",
+      "Conflit verbal familier"
+    ],
+    [
+      "BROCARD",
+      "Raillerie caustique"
+    ],
+    [
+      "SOTTISE",
+      "Parole ou action stupide"
+    ],
+    [
+      "IMPOLITESSE",
+      "Manquement aux usages de courtoisie"
+    ],
+    [
+      "CON",
+      "Imbécile, très familier"
+    ],
+    [
+      "CONNE",
+      "Imbécile au féminin, vulgaire"
+    ],
+    [
+      "CONNARD",
+      "Insulte grossière visant un homme"
+    ],
+    [
+      "CONNASSE",
+      "Forme féminine de connard"
+    ],
+    [
+      "ABRUTI",
+      "Personne jugée sans discernement"
+    ],
+    [
+      "CRETIN",
+      "Imbécile, au sens familier"
+    ],
+    [
+      "IDIOT",
+      "Personne qui manque de jugement"
+    ],
+    [
+      "IMBECILE",
+      "Personne jugée peu intelligente"
+    ],
+    [
+      "DEBILE",
+      "Insulte familière signifiant stupide"
+    ],
+    [
+      "NIAIS",
+      "Qui manque de finesse"
+    ],
+    [
+      "BENET",
+      "Simplet et naïf"
+    ],
+    [
+      "SOT",
+      "Qui manque de bon sens"
+    ],
+    [
+      "SIMPLET",
+      "D'une naïveté excessive"
+    ],
+    [
+      "NIGAUD",
+      "Niais et maladroit"
+    ],
+    [
+      "NOUILLE",
+      "Personne molle ou maladroite"
+    ],
+    [
+      "CORNICHON",
+      "Imbécile, familièrement"
+    ],
+    [
+      "ANDOUILLE",
+      "Personne sotte, au figuré"
+    ],
+    [
+      "BOUFFON",
+      "Personne tournée en ridicule"
+    ],
+    [
+      "GUIGNOL",
+      "Personne peu sérieuse, au figuré"
+    ],
+    [
+      "CLOWN",
+      "Quelqu'un qu'on juge ridicule"
+    ],
+    [
+      "PANTIN",
+      "Personne manipulée par autrui"
+    ],
+    [
+      "GUGUSSE",
+      "Individu peu estimé, familièrement"
+    ],
+    [
+      "ZOZO",
+      "Individu un peu ridicule"
+    ],
+    [
+      "ZIGOTO",
+      "Personnage bizarre et risible"
+    ],
+    [
+      "CLOWNESQUE",
+      "Digne d'un clown"
+    ],
+    [
+      "GOURDE",
+      "Personne maladroite, familièrement"
+    ],
+    [
+      "QUICHE",
+      "Personne incompétente, familièrement"
+    ],
+    [
+      "TANCHE",
+      "Personne peu douée, argot"
+    ],
+    [
+      "NAVET",
+      "Œuvre jugée très mauvaise"
+    ],
+    [
+      "TOCARD",
+      "Personne sans talent, familièrement"
+    ],
+    [
+      "RINGARD",
+      "Qui manque de modernité"
+    ],
+    [
+      "NAZE",
+      "Sans valeur, en argot"
+    ],
+    [
+      "NUL",
+      "Très mauvais, au figuré"
+    ],
+    [
+      "LOSER",
+      "Perdant, en anglais familier"
+    ],
+    [
+      "BALTRINGUE",
+      "Personne lâche ou incompétente"
+    ],
+    [
+      "CHARLOT",
+      "Personne peu fiable, familièrement"
+    ],
+    [
+      "CAKE",
+      "Fanfaron, en argot"
+    ],
+    [
+      "FANFARON",
+      "Qui se vante bruyamment"
+    ],
+    [
+      "FRIMEUR",
+      "Personne qui cherche à impressionner"
+    ],
+    [
+      "MYTHO",
+      "Menteur, familièrement"
+    ],
+    [
+      "MENTEUR",
+      "Qui déforme la vérité"
+    ],
+    [
+      "FAUXCUL",
+      "Hypocrite, vulgairement"
+    ],
+    [
+      "HYPOCRITE",
+      "Qui dissimule ses intentions"
+    ],
+    [
+      "SALAUD",
+      "Insulte désignant une personne méprisable"
+    ],
+    [
+      "SALOPE",
+      "Injure grossière au féminin"
+    ],
+    [
+      "CREVARD",
+      "Personne mesquine, en argot"
+    ],
+    [
+      "RAPIAT",
+      "Avare, familièrement"
+    ],
+    [
+      "RADIN",
+      "Personne qui déteste dépenser"
+    ],
+    [
+      "RACLURE",
+      "Personne jugée méprisable"
+    ],
+    [
+      "ORDURE",
+      "Injure pour une personne ignoble"
+    ],
+    [
+      "POURRITURE",
+      "Injure désignant une personne vile"
+    ],
+    [
+      "ENFOIRE",
+      "Personne qu'on insulte grossièrement"
+    ],
+    [
+      "ENFLURE",
+      "Personne détestable, familièrement"
+    ],
+    [
+      "EMMERDEUR",
+      "Personne qui importune, vulgairement"
+    ],
+    [
+      "CHIEUR",
+      "Personne particulièrement pénible"
+    ],
+    [
+      "CASSEPIEDS",
+      "Personne importune, sans grande vulgarité"
+    ],
+    [
+      "CASSECOUILLES",
+      "Personne exaspérante, vulgairement"
+    ],
+    [
+      "TROUDUC",
+      "Insulte abrégée et grossière"
+    ],
+    [
+      "PUTAIN",
+      "Juron exprimant la surprise ou la colère"
+    ],
+    [
+      "MERDE",
+      "Juron lié aux excréments"
+    ],
+    [
+      "BORDEL",
+      "Juron évoquant le désordre"
+    ],
+    [
+      "FAITCHIER",
+      "Expression vulgaire d'exaspération"
+    ],
+    [
+      "BITE",
+      "Terme vulgaire pour le pénis"
+    ],
+    [
+      "COUILLE",
+      "Terme grossier pour le testicule"
+    ],
+    [
+      "CUL",
+      "Postérieur, familièrement"
+    ],
+    [
+      "FOUTRE",
+      "Verbe vulgaire signifiant mettre ou faire"
+    ],
+    [
+      "FOUTAISE",
+      "Chose sans valeur ou absurde"
+    ],
+    [
+      "CONNERIE",
+      "Sottise en langage vulgaire"
+    ],
+    [
+      "MERDIQUE",
+      "De très mauvaise qualité, vulgairement"
+    ],
+    [
+      "POISSE",
+      "Malchance familière"
+    ],
+    [
+      "PATATE",
+      "Personne maladroite, au figuré"
+    ],
+    [
+      "TETEDELINOTTE",
+      "Personne très distraite"
+    ],
+    [
+      "PEAUDEVACHE",
+      "Personne dure ou méchante, familièrement"
+    ],
+    [
+      "BOULET",
+      "Personne qui gêne un groupe"
+    ],
+    [
+      "MORVEUX",
+      "Enfant insolent, familièrement"
+    ],
+    [
+      "PIGNOUF",
+      "Personne grossière et sans éducation"
+    ],
+    [
+      "MALOTRU",
+      "Personne manquant de savoir-vivre"
+    ],
+    [
+      "MALPOLI",
+      "Qui ne respecte pas la courtoisie"
+    ],
+    [
+      "GOUJAT",
+      "Personne qui manque de délicatesse"
+    ],
+    [
+      "LACHE",
+      "Qui manque de courage"
+    ],
+    [
+      "PLEUTRE",
+      "Personne sans courage moral"
+    ],
+    [
+      "PALTOQUET",
+      "Homme prétentieux et sans importance"
+    ],
+    [
+      "MAROUFLE",
+      "Individu grossier, en vieux français"
+    ],
+    [
+      "BRIGAND",
+      "Coquin, dans une apostrophe"
+    ],
+    [
+      "CANAILLE",
+      "Personne sans scrupules"
+    ],
+    [
+      "COQUIN",
+      "Personne malicieuse"
+    ],
+    [
+      "GALOPIN",
+      "Garçon espiègle ou insolent"
+    ],
+    [
+      "GARNEMENT",
+      "Enfant mal élevé"
+    ],
+    [
+      "PIRATE",
+      "Vaurien, dans un emploi plaisant"
+    ],
+    [
+      "VAURIEN",
+      "Personne jugée sans mérite"
+    ],
+    [
+      "FIEFFE",
+      "Qualifie un coquin accompli"
+    ],
+    [
+      "BACHIBOUZOUK",
+      "Juron pittoresque du capitaine Haddock"
+    ],
+    [
+      "MILLESABORDS",
+      "Juron maritime du capitaine Haddock"
+    ],
+    [
+      "SAPRISTI",
+      "Juron ancien et modéré"
+    ],
+    [
+      "SAPERLIPOPETTE",
+      "Exclamation vieillie de surprise"
+    ],
+    [
+      "ZUT",
+      "Juron atténué"
+    ],
+    [
+      "FLUTE",
+      "Exclamation d'agacement modérée"
+    ],
+    [
+      "MINCE",
+      "Juron adouci"
+    ],
+    [
+      "GROSSEMERDE",
+      "Insulte très vulgaire désignant une personne méprisée"
+    ],
+    [
+      "SOUSMERDE",
+      "Injure particulièrement dépréciative"
+    ],
+    [
+      "SACAMERDE",
+      "Injure grossière désignant une personne détestable"
+    ],
+    [
+      "TASDEMERDE",
+      "Insulte vulgaire particulièrement méprisante"
+    ],
+    [
+      "POUBELLE",
+      "Personne ou chose jugée méprisable, au figuré"
+    ],
+    [
+      "PAUVRECON",
+      "Insulte grossière mêlant pitié et mépris"
+    ],
+    [
+      "GROSCON",
+      "Insulte appuyée signifiant imbécile"
+    ],
+    [
+      "GROSSECONNE",
+      "Forme féminine de l'injure gros con"
+    ],
+    [
+      "TETEDECON",
+      "Insulte grossière sur la stupidité supposée"
+    ],
+    [
+      "TETEDEMERDE",
+      "Injure vulgaire exprimant le mépris"
+    ],
+    [
+      "TROUDUCUL",
+      "Insulte très grossière"
+    ],
+    [
+      "FILSDEPUTE",
+      "Injure grossière portant sur la filiation"
+    ],
+    [
+      "FDP",
+      "Abréviation d'une injure sur la filiation"
+    ],
+    [
+      "RACLUREDECHIOTTE",
+      "Injure particulièrement méprisante"
+    ],
+    [
+      "SALAUDDEMERDE",
+      "Injure vulgaire cumulant deux termes"
+    ],
+    [
+      "CONNARDDEMERDE",
+      "Insulte renforcée par un juron"
+    ],
+    [
+      "FOUTEURDEMERDE",
+      "Personne qui provoque des problèmes, vulgairement"
+    ],
+    [
+      "FOUTLAMERDE",
+      "Sème le désordre, vulgairement"
+    ],
+    [
+      "VATEFAIREFOUTRE",
+      "Expression très grossière de rejet"
+    ],
+    [
+      "TAGUEULE",
+      "Injonction grossière de se taire"
+    ],
+    [
+      "FERMETAGUEULE",
+      "Injonction particulièrement impolie au silence"
+    ],
+    [
+      "GUEULE",
+      "Bouche ou visage dans un registre grossier"
+    ],
+    [
+      "MERDEUX",
+      "Individu méprisé, injure vulgaire"
+    ],
+    [
+      "MERDEUSE",
+      "Forme féminine de merdeux"
+    ],
+    [
+      "COUILLON",
+      "Imbécile, en langage grossier"
+    ],
+    [
+      "COUILLONNE",
+      "Forme féminine de couillon"
+    ],
+    [
+      "COUILLONNADE",
+      "Sottise ou mauvaise plaisanterie grossière"
+    ],
+    [
+      "COUILLONNER",
+      "Duper quelqu'un, vulgairement"
+    ],
+    [
+      "CONNEMENT",
+      "De manière stupide, vulgairement"
+    ],
+    [
+      "DECONNER",
+      "Dire ou faire des sottises, familièrement"
+    ],
+    [
+      "DECONNADE",
+      "Action peu sérieuse, familièrement"
+    ],
+    [
+      "DEGUEULASSE",
+      "Très répugnant, en langage vulgaire"
+    ],
+    [
+      "DEGUEU",
+      "Abréviation familière de dégueulasse"
+    ],
+    [
+      "DEGUEULER",
+      "Vomir, en langage grossier"
+    ],
+    [
+      "FOUTOIR",
+      "Lieu en désordre, vulgairement"
+    ],
+    [
+      "EMMERDE",
+      "Gros ennui ou tracas, vulgairement"
+    ],
+    [
+      "EMMERDER",
+      "Importuner ou mépriser, vulgairement"
+    ],
+    [
+      "EMMERDANTE",
+      "Qui suscite beaucoup d'agacement, vulgairement"
+    ],
+    [
+      "CHIANTE",
+      "Exaspérante, en langage grossier"
+    ],
+    [
+      "CHIANT",
+      "Très pénible, en langage grossier"
+    ],
+    [
+      "CHIOTTE",
+      "Toilettes, en argot grossier"
+    ],
+    [
+      "CHIURE",
+      "Excrément d'insecte ou petite saleté, vulgairement"
+    ],
+    [
+      "MERDOYER",
+      "Fonctionner très mal, familièrement"
+    ],
+    [
+      "MERDOUILLE",
+      "Petit problème ou chose médiocre, vulgairement"
+    ],
+    [
+      "FOURBE",
+      "Qui trompe sournoisement"
+    ],
+    [
+      "FUMIER",
+      "Injure désignant une personne abjecte"
+    ],
+    [
+      "CHAROGNE",
+      "Injure désignant une personne sans scrupules"
+    ],
+    [
+      "RIPOU",
+      "Pourri, en verlan"
+    ],
+    [
+      "RAPACE",
+      "Personne avide, au figuré"
+    ],
+    [
+      "SANGSUE",
+      "Personne qui profite des autres, au figuré"
+    ],
+    [
+      "PARASITE",
+      "Personne vivant aux dépens d'autrui"
+    ],
+    [
+      "VENDU",
+      "Personne qui trahit par intérêt"
+    ],
+    [
+      "TRAITRE",
+      "Personne qui manque à sa loyauté"
+    ],
+    [
+      "LARBIN",
+      "Domestique, employé comme terme méprisant"
+    ],
+    [
+      "LECHECUL",
+      "Flatteur intéressé, vulgairement"
+    ],
+    [
+      "FAYOT",
+      "Flatteur cherchant à obtenir des faveurs"
+    ],
+    [
+      "SERPILLIERE",
+      "Injure figurée visant une personne servile"
+    ],
+    [
+      "PLOUC",
+      "Personne jugée sans savoir-vivre, familièrement"
+    ],
+    [
+      "CASSEBONBONS",
+      "Personne agaçante, formule atténuée"
+    ],
+    [
+      "CASSECOUILLE",
+      "Qui importune fortement, vulgairement"
+    ],
+    [
+      "TROGNE",
+      "Visage, en registre familier"
+    ],
+    [
+      "FOUTAGEDEGUEULE",
+      "Attitude consistant à se moquer ouvertement de quelqu'un"
+    ],
+    [
+      "BALAIAMERDE",
+      "Injure vulgaire fantaisiste"
+    ],
+    [
+      "FOUTRELECAMP",
+      "Expression vulgaire signifiant partir"
+    ],
+    [
+      "DEGAGE",
+      "Injonction familière à quitter un lieu"
+    ]
+  ]
+}

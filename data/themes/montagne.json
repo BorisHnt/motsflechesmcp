@@ -1,0 +1,283 @@
+{
+  "group": "Sciences et nature",
+  "id": "montagne",
+  "label": "Montagne et alpinisme",
+  "rows": [
+    [
+      "ALPINISME",
+      "Ascension en haute montagne"
+    ],
+    [
+      "MONTAGNE",
+      "Relief élevé"
+    ],
+    [
+      "ALTITUDE",
+      "Hauteur au-dessus de la mer"
+    ],
+    [
+      "AVALANCHE",
+      "Masse de neige dévalant une pente"
+    ],
+    [
+      "PERMAFROST",
+      "Sol gelé durablement"
+    ],
+    [
+      "DENIVELE",
+      "Différence de hauteur"
+    ],
+    [
+      "ESCALADE",
+      "Progression sur une paroi"
+    ],
+    [
+      "RANDONNEE",
+      "Marche de longue durée"
+    ],
+    [
+      "TELEPHERIQUE",
+      "Cabine suspendue à un câble"
+    ],
+    [
+      "TELESIEGE",
+      "Remontée avec sièges"
+    ],
+    [
+      "PIOLET",
+      "Outil d'alpiniste"
+    ],
+    [
+      "CRAMPONS",
+      "Pointes fixées aux chaussures"
+    ],
+    [
+      "MOUSQUETON",
+      "Anneau à ouverture"
+    ],
+    [
+      "BAUDRIER",
+      "Harnais d'escalade"
+    ],
+    [
+      "CORDEE",
+      "Groupe relié par une corde"
+    ],
+    [
+      "CREVASSE",
+      "Fissure d'un glacier"
+    ],
+    [
+      "GLACIER",
+      "Masse de glace en mouvement"
+    ],
+    [
+      "MORAINE",
+      "Dépôt laissé par un glacier"
+    ],
+    [
+      "SOMMET",
+      "Point culminant"
+    ],
+    [
+      "ARETE",
+      "Ligne séparant deux versants"
+    ],
+    [
+      "CRETE",
+      "Ligne de faîte"
+    ],
+    [
+      "VERSANT",
+      "Flanc d'une montagne"
+    ],
+    [
+      "VALLON",
+      "Petite vallée"
+    ],
+    [
+      "VALLEE",
+      "Dépression entre reliefs"
+    ],
+    [
+      "REFUGE",
+      "Abri d'altitude"
+    ],
+    [
+      "CHALET",
+      "Maison montagnarde"
+    ],
+    [
+      "ALPAGE",
+      "Pâturage d'altitude"
+    ],
+    [
+      "MARMOTTE",
+      "Rongeur montagnard"
+    ],
+    [
+      "CHAMOIS",
+      "Ongulé des Alpes"
+    ],
+    [
+      "BOUQUETIN",
+      "Caprin aux grandes cornes"
+    ],
+    [
+      "EDELWEISS",
+      "Fleur alpine blanche"
+    ],
+    [
+      "ALPES",
+      "Massif franco-italien"
+    ],
+    [
+      "PYRENEES",
+      "Chaîne franco-espagnole"
+    ],
+    [
+      "JURA",
+      "Massif près de la Suisse"
+    ],
+    [
+      "VOSGES",
+      "Massif de l'Est"
+    ],
+    [
+      "EVEREST",
+      "Plus haut sommet terrestre"
+    ],
+    [
+      "NEIGE",
+      "Cristaux d'eau gelée"
+    ],
+    [
+      "SKI",
+      "Planche de glisse"
+    ],
+    [
+      "COL",
+      "Passage entre deux sommets"
+    ],
+    [
+      "PIC",
+      "Sommet pointu"
+    ],
+    [
+      "ROC",
+      "Masse rocheuse"
+    ],
+    [
+      "CIME",
+      "Partie la plus haute d'un arbre"
+    ],
+    [
+      "LAC",
+      "Étendue d'eau"
+    ],
+    [
+      "SAC",
+      "Contenant du randonneur"
+    ],
+    [
+      "MONTBLANC",
+      "Point culminant des Alpes"
+    ],
+    [
+      "OROGRAPHIE",
+      "Étude descriptive des reliefs"
+    ],
+    [
+      "CORDILLERE",
+      "Longue chaîne de montagnes"
+    ],
+    [
+      "ESCARPEMENT",
+      "Pente très raide"
+    ],
+    [
+      "SERAC",
+      "Bloc de glace dans un glacier"
+    ],
+    [
+      "NEVE",
+      "Neige ancienne et compactée"
+    ],
+    [
+      "COULOIR",
+      "Passage étroit entre parois"
+    ],
+    [
+      "COMBE",
+      "Dépression entre reliefs"
+    ],
+    [
+      "CIRQUE",
+      "Dépression en amphithéâtre"
+    ],
+    [
+      "EBOULIS",
+      "Amas de pierres tombées"
+    ],
+    [
+      "GRAVIER",
+      "Petites pierres"
+    ],
+    [
+      "SENTIER",
+      "Chemin étroit de randonnée"
+    ],
+    [
+      "TRACE",
+      "Marque d'un passage"
+    ],
+    [
+      "BALISE",
+      "Repère de chemin"
+    ],
+    [
+      "GUIDE",
+      "Professionnel accompagnant une ascension"
+    ],
+    [
+      "PENTE",
+      "Inclinaison d'un terrain"
+    ],
+    [
+      "BOIS",
+      "Étendue arborée"
+    ],
+    [
+      "SAPIN",
+      "Conifère montagnard"
+    ],
+    [
+      "PIN",
+      "Arbre à aiguilles groupées"
+    ],
+    [
+      "MELEZE",
+      "Conifère qui perd ses aiguilles"
+    ],
+    [
+      "OURS",
+      "Grand mammifère plantigrade"
+    ],
+    [
+      "LYNX",
+      "Félin aux oreilles à pinceaux"
+    ],
+    [
+      "ISARD",
+      "Chamois des Pyrénées"
+    ],
+    [
+      "GR",
+      "Sentier de grande randonnée"
+    ],
+    [
+      "IGN",
+      "Institut de l'information géographique"
+    ]
+  ]
+}

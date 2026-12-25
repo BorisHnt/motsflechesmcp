@@ -1,0 +1,279 @@
+{
+  "group": "Sciences et nature",
+  "id": "climat",
+  "label": "Climat et météorologie",
+  "rows": [
+    [
+      "METEOROLOGIE",
+      "Étude du temps atmosphérique"
+    ],
+    [
+      "CLIMATOLOGIE",
+      "Étude du climat"
+    ],
+    [
+      "PRECIPITATION",
+      "Eau tombant de l'atmosphère"
+    ],
+    [
+      "EVAPORATION",
+      "Passage du liquide à la vapeur"
+    ],
+    [
+      "CONDENSATION",
+      "Passage de la vapeur au liquide"
+    ],
+    [
+      "ANTICYCLONE",
+      "Zone de haute pression"
+    ],
+    [
+      "DEPRESSION",
+      "Zone de basse pression"
+    ],
+    [
+      "ATMOSPHERE",
+      "Enveloppe gazeuse terrestre"
+    ],
+    [
+      "TEMPERATURE",
+      "Mesure de l'état thermique"
+    ],
+    [
+      "THERMOMETRE",
+      "Instrument de mesure thermique"
+    ],
+    [
+      "BAROMETRE",
+      "Instrument de mesure de pression"
+    ],
+    [
+      "ANEMOMETRE",
+      "Mesure la vitesse du vent"
+    ],
+    [
+      "HYGROMETRE",
+      "Mesure l'humidité de l'air"
+    ],
+    [
+      "CYCLONE",
+      "Tourbillon atmosphérique"
+    ],
+    [
+      "TORNADE",
+      "Tourbillon reliant nuage et sol"
+    ],
+    [
+      "CANICULE",
+      "Période de forte chaleur"
+    ],
+    [
+      "SECHERESSE",
+      "Manque durable d'eau"
+    ],
+    [
+      "INONDATION",
+      "Submersion des terres"
+    ],
+    [
+      "NUAGE",
+      "Gouttelettes ou cristaux suspendus"
+    ],
+    [
+      "CUMULUS",
+      "Nuage à aspect de chou-fleur"
+    ],
+    [
+      "CIRRUS",
+      "Nuage fin de haute altitude"
+    ],
+    [
+      "STRATUS",
+      "Nuage en couche basse"
+    ],
+    [
+      "ORAGE",
+      "Phénomène avec tonnerre"
+    ],
+    [
+      "ECLAIR",
+      "Décharge électrique lumineuse"
+    ],
+    [
+      "TONNERRE",
+      "Bruit de l'éclair"
+    ],
+    [
+      "BROUILLARD",
+      "Nuage au contact du sol"
+    ],
+    [
+      "BRUME",
+      "Brouillard léger"
+    ],
+    [
+      "GELEE",
+      "Température sous zéro"
+    ],
+    [
+      "GRELE",
+      "Précipitation de grains de glace"
+    ],
+    [
+      "NEIGE",
+      "Précipitation de cristaux"
+    ],
+    [
+      "PLUIE",
+      "Précipitation liquide"
+    ],
+    [
+      "GIVRE",
+      "Dépôt de glace"
+    ],
+    [
+      "ROSEE",
+      "Gouttes du matin"
+    ],
+    [
+      "VENT",
+      "Air en mouvement"
+    ],
+    [
+      "MISTRAL",
+      "Vent du nord de la vallée du Rhône"
+    ],
+    [
+      "TRAMONTANE",
+      "Vent régional du sud"
+    ],
+    [
+      "ALIZE",
+      "Vent tropical régulier"
+    ],
+    [
+      "CLIMAT",
+      "Conditions moyennes du temps"
+    ],
+    [
+      "OZONE",
+      "Molécule à trois oxygènes"
+    ],
+    [
+      "UV",
+      "Ultraviolet"
+    ],
+    [
+      "IR",
+      "Infrarouge"
+    ],
+    [
+      "AIR",
+      "Mélange gazeux atmosphérique"
+    ],
+    [
+      "EAU",
+      "Liquide à l'origine de la pluie"
+    ],
+    [
+      "GAZCARBONIQUE",
+      "Dioxyde de carbone"
+    ],
+    [
+      "ISOBARE",
+      "Courbe de pression égale"
+    ],
+    [
+      "ISOTHERME",
+      "Courbe de température égale"
+    ],
+    [
+      "FRONT",
+      "Limite entre masses d'air"
+    ],
+    [
+      "DORSALE",
+      "Extension d'un anticyclone"
+    ],
+    [
+      "TALWEG",
+      "Axe de basses pressions"
+    ],
+    [
+      "JETSTREAM",
+      "Courant-jet de haute altitude"
+    ],
+    [
+      "TROPOSPHERE",
+      "Couche basse de l'atmosphère"
+    ],
+    [
+      "STRATOSPHERE",
+      "Couche au-dessus de la troposphère"
+    ],
+    [
+      "HYDROSPHERE",
+      "Ensemble des eaux terrestres"
+    ],
+    [
+      "ALBEDO",
+      "Proportion de lumière réfléchie"
+    ],
+    [
+      "BRISE",
+      "Vent faible"
+    ],
+    [
+      "RAFALE",
+      "Augmentation brusque du vent"
+    ],
+    [
+      "GRAIN",
+      "Bref coup de vent accompagné de pluie"
+    ],
+    [
+      "MOUSSON",
+      "Vent saisonnier d'Asie du Sud"
+    ],
+    [
+      "SIROCCO",
+      "Vent chaud venu du Sahara"
+    ],
+    [
+      "BORA",
+      "Vent froid régional de l'Adriatique"
+    ],
+    [
+      "METEO",
+      "Prévisions du temps"
+    ],
+    [
+      "GEL",
+      "Solidification de l'eau"
+    ],
+    [
+      "FROID",
+      "Basse température"
+    ],
+    [
+      "CHAUD",
+      "Température élevée"
+    ],
+    [
+      "HUMIDE",
+      "Chargé d'eau"
+    ],
+    [
+      "SEC",
+      "Sans humidité"
+    ],
+    [
+      "DEGEL",
+      "Fonte de la glace au redoux"
+    ],
+    [
+      "RADAR",
+      "Détecte les précipitations à distance"
+    ]
+  ]
+}

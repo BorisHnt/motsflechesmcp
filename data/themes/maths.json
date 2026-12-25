@@ -1,0 +1,291 @@
+{
+  "group": "Culture geek",
+  "id": "maths",
+  "label": "Mathématiques et logique",
+  "rows": [
+    [
+      "MATHEMATIQUES",
+      "Science des nombres et structures"
+    ],
+    [
+      "TRIGONOMETRIE",
+      "Étude des relations angulaires"
+    ],
+    [
+      "PROBABILITE",
+      "Mesure de la chance d'un événement"
+    ],
+    [
+      "COMBINATOIRE",
+      "Étude des dénombrements"
+    ],
+    [
+      "ARITHMETIQUE",
+      "Étude des nombres entiers"
+    ],
+    [
+      "GEOMETRIE",
+      "Étude des formes"
+    ],
+    [
+      "ALGEBRE",
+      "Calcul sur des structures et symboles"
+    ],
+    [
+      "TOPOLOGIE",
+      "Étude des propriétés par déformation continue"
+    ],
+    [
+      "INTEGRATION",
+      "Calcul d'une intégrale"
+    ],
+    [
+      "DERIVATION",
+      "Calcul d'un taux de variation"
+    ],
+    [
+      "DEMONSTRATION",
+      "Raisonnement établissant un résultat"
+    ],
+    [
+      "THEOREME",
+      "Proposition démontrée"
+    ],
+    [
+      "CONJECTURE",
+      "Proposition non encore prouvée"
+    ],
+    [
+      "HYPOTHESE",
+      "Proposition supposée vraie"
+    ],
+    [
+      "EQUATION",
+      "Égalité avec inconnues"
+    ],
+    [
+      "INEQUATION",
+      "Inégalité avec inconnues"
+    ],
+    [
+      "FONCTION",
+      "Associe une image à chaque valeur du domaine"
+    ],
+    [
+      "MATRICE",
+      "Tableau rectangulaire de nombres"
+    ],
+    [
+      "VECTEUR",
+      "Objet possédant des composantes"
+    ],
+    [
+      "SCALAIRE",
+      "Quantité sans direction"
+    ],
+    [
+      "TENSEUR",
+      "Objet généralisant vecteurs et matrices"
+    ],
+    [
+      "FRACTION",
+      "Quotient de nombres"
+    ],
+    [
+      "QUOTIENT",
+      "Résultat d'une division"
+    ],
+    [
+      "SOMME",
+      "Résultat d'une addition"
+    ],
+    [
+      "PRODUIT",
+      "Résultat d'une multiplication"
+    ],
+    [
+      "RACINE",
+      "Nombre dont une puissance donne un autre"
+    ],
+    [
+      "CARRE",
+      "Puissance deux"
+    ],
+    [
+      "CUBE",
+      "Puissance trois"
+    ],
+    [
+      "SINUS",
+      "Fonction trigonométrique"
+    ],
+    [
+      "COSINUS",
+      "Fonction trigonométrique complémentaire"
+    ],
+    [
+      "TANGENTE",
+      "Fonction trigonométrique ou droite de contact"
+    ],
+    [
+      "LOGARITHME",
+      "Fonction inverse d'une exponentielle"
+    ],
+    [
+      "LIMITE",
+      "Valeur vers laquelle tend une suite"
+    ],
+    [
+      "SUITE",
+      "Liste indexée de termes"
+    ],
+    [
+      "ENSEMBLE",
+      "Collection d'objets"
+    ],
+    [
+      "AXIOME",
+      "Énoncé admis sans preuve"
+    ],
+    [
+      "LOGIQUE",
+      "Étude des raisonnements"
+    ],
+    [
+      "PI",
+      "Constante du cercle"
+    ],
+    [
+      "AXE",
+      "Droite de référence"
+    ],
+    [
+      "ARC",
+      "Partie de courbe"
+    ],
+    [
+      "ANGLE",
+      "Écart entre deux directions"
+    ],
+    [
+      "ANGLEDROIT",
+      "Angle de 90 degrés"
+    ],
+    [
+      "NUL",
+      "Égal à zéro"
+    ],
+    [
+      "PAIR",
+      "Divisible par deux"
+    ],
+    [
+      "NEPER",
+      "Nom associé aux logarithmes"
+    ],
+    [
+      "EXPONENTIELLE",
+      "Fonction égale à son taux de variation en base e"
+    ],
+    [
+      "DIFFERENTIELLE",
+      "Application linéaire approchant une fonction"
+    ],
+    [
+      "INTEGRALE",
+      "Opération d'accumulation continue"
+    ],
+    [
+      "ISOMORPHISME",
+      "Correspondance préservant une structure"
+    ],
+    [
+      "BIJECTION",
+      "Application injective et surjective"
+    ],
+    [
+      "INJECTION",
+      "Application à antécédents uniques"
+    ],
+    [
+      "SURJECTION",
+      "Application couvrant tout le codomaine"
+    ],
+    [
+      "DETERMINANT",
+      "Scalaire associé à une matrice carrée"
+    ],
+    [
+      "DIAGONALE",
+      "Segment reliant deux sommets non consécutifs"
+    ],
+    [
+      "POLYNOME",
+      "Somme de monômes"
+    ],
+    [
+      "MONOME",
+      "Terme algébrique unique"
+    ],
+    [
+      "COEFFICIENT",
+      "Facteur numérique d'un terme"
+    ],
+    [
+      "MEDIANE",
+      "Valeur centrale d'une série ordonnée"
+    ],
+    [
+      "MOYENNE",
+      "Somme divisée par l'effectif"
+    ],
+    [
+      "VARIANCE",
+      "Mesure de dispersion autour de la moyenne"
+    ],
+    [
+      "ECARTTYPE",
+      "Racine carrée de la variance"
+    ],
+    [
+      "SIGMA",
+      "Lettre grecque utilisée pour une somme"
+    ],
+    [
+      "DELTA",
+      "Lettre grecque souvent symbole de variation"
+    ],
+    [
+      "TAU",
+      "Lettre grecque parfois associée au tour complet"
+    ],
+    [
+      "ETA",
+      "Septième lettre grecque"
+    ],
+    [
+      "PSI",
+      "Vingt-troisième lettre grecque"
+    ],
+    [
+      "BETA",
+      "Deuxième lettre grecque"
+    ],
+    [
+      "RHO",
+      "Dix-septième lettre grecque"
+    ],
+    [
+      "INFINI",
+      "Absence de borne finie"
+    ],
+    [
+      "ZERO",
+      "Nombre neutre de l'addition"
+    ],
+    [
+      "UN",
+      "Nombre neutre de la multiplication"
+    ]
+  ]
+}

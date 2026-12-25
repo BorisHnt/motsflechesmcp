@@ -1,0 +1,275 @@
+{
+  "group": "Société et politique",
+  "id": "syndicats",
+  "label": "Syndicalisme et monde du travail",
+  "rows": [
+    [
+      "SYNDICALISME",
+      "Organisation collective des travailleurs"
+    ],
+    [
+      "CONVENTION",
+      "Accord entre parties"
+    ],
+    [
+      "COLLECTIVITE",
+      "Ensemble organisé de personnes"
+    ],
+    [
+      "PROTECTION",
+      "Action de préserver des risques"
+    ],
+    [
+      "RETRAITE",
+      "Fin de la vie professionnelle"
+    ],
+    [
+      "COTISATION",
+      "Contribution versée régulièrement"
+    ],
+    [
+      "NEGOCIATION",
+      "Discussion visant un accord"
+    ],
+    [
+      "REPRESENTANT",
+      "Personne mandatée pour autrui"
+    ],
+    [
+      "DELEGATION",
+      "Groupe chargé de représenter"
+    ],
+    [
+      "REVENDICATION",
+      "Demande formulée par un groupe"
+    ],
+    [
+      "LICENCIEMENT",
+      "Rupture du contrat par l'employeur"
+    ],
+    [
+      "PRECARITE",
+      "Situation de grande instabilité"
+    ],
+    [
+      "CHOMAGE",
+      "Absence d'emploi"
+    ],
+    [
+      "EMPLOYEUR",
+      "Personne qui emploie"
+    ],
+    [
+      "SALARIE",
+      "Personne rémunérée par contrat"
+    ],
+    [
+      "SALAIRE",
+      "Rémunération du travail"
+    ],
+    [
+      "SMIC",
+      "Salaire minimum légal"
+    ],
+    [
+      "CDI",
+      "Contrat à durée indéterminée"
+    ],
+    [
+      "CDD",
+      "Contrat à durée déterminée"
+    ],
+    [
+      "CSE",
+      "Comité social et économique"
+    ],
+    [
+      "CGT",
+      "Confédération générale du travail"
+    ],
+    [
+      "CFDT",
+      "Confédération française démocratique du travail"
+    ],
+    [
+      "FO",
+      "Force ouvrière"
+    ],
+    [
+      "FSU",
+      "Fédération syndicale unitaire"
+    ],
+    [
+      "UNSA",
+      "Union nationale des syndicats autonomes"
+    ],
+    [
+      "SUD",
+      "Solidaires, unitaires, démocratiques"
+    ],
+    [
+      "DS",
+      "Délégué syndical"
+    ],
+    [
+      "RH",
+      "Ressources humaines"
+    ],
+    [
+      "IRP",
+      "Instances représentatives du personnel"
+    ],
+    [
+      "GREVE",
+      "Arrêt collectif du travail"
+    ],
+    [
+      "SYNDICAT",
+      "Organisation professionnelle"
+    ],
+    [
+      "TRAVAIL",
+      "Activité productive"
+    ],
+    [
+      "EMPLOI",
+      "Activité professionnelle"
+    ],
+    [
+      "DROITS",
+      "Prérogatives reconnues"
+    ],
+    [
+      "CONGE",
+      "Période autorisée d'absence"
+    ],
+    [
+      "REPOS",
+      "Temps sans activité professionnelle"
+    ],
+    [
+      "PRIME",
+      "Complément de rémunération"
+    ],
+    [
+      "HEURE",
+      "Unité du temps de travail"
+    ],
+    [
+      "TAUX",
+      "Rapport exprimé en pourcentage"
+    ],
+    [
+      "CAISSE",
+      "Organisme de gestion de fonds"
+    ],
+    [
+      "BULLETIN",
+      "Document de paie"
+    ],
+    [
+      "ATELIER",
+      "Lieu de travail manuel"
+    ],
+    [
+      "USINE",
+      "Lieu de production industrielle"
+    ],
+    [
+      "DIALOGUESOCIAL",
+      "Échange entre employeurs et représentants du personnel"
+    ],
+    [
+      "CONTRATDETRAVAIL",
+      "Accord fondant une relation salariale"
+    ],
+    [
+      "DROITDEGREVE",
+      "Liberté de cesser collectivement le travail"
+    ],
+    [
+      "INDEMNISATION",
+      "Versement d'une compensation"
+    ],
+    [
+      "RECLASSEMENT",
+      "Affectation à un nouvel emploi"
+    ],
+    [
+      "CONCERTATION",
+      "Discussion avec plusieurs parties"
+    ],
+    [
+      "BURNOUT",
+      "Épuisement professionnel, en anglais"
+    ],
+    [
+      "FORMATION",
+      "Acquisition de compétences"
+    ],
+    [
+      "QUALIFICATION",
+      "Capacité professionnelle reconnue"
+    ],
+    [
+      "APPRENTI",
+      "Personne en formation professionnelle"
+    ],
+    [
+      "STAGIAIRE",
+      "Personne effectuant un stage"
+    ],
+    [
+      "OUVRIER",
+      "Travailleur manuel"
+    ],
+    [
+      "CADRE",
+      "Salarié à responsabilités"
+    ],
+    [
+      "GREVISTE",
+      "Personne participant à une grève"
+    ],
+    [
+      "CHANTIER",
+      "Lieu de travaux"
+    ],
+    [
+      "BUREAU",
+      "Lieu de travail administratif"
+    ],
+    [
+      "AT",
+      "Accident du travail, en abrégé"
+    ],
+    [
+      "MP",
+      "Maladie professionnelle, en abrégé"
+    ],
+    [
+      "CP",
+      "Congé payé, en abrégé"
+    ],
+    [
+      "RTT",
+      "Réduction du temps de travail"
+    ],
+    [
+      "BRUT",
+      "Salaire avant déductions"
+    ],
+    [
+      "NET",
+      "Salaire après déductions"
+    ],
+    [
+      "PAIE",
+      "Versement de la rémunération"
+    ],
+    [
+      "ACCORD",
+      "Entente entre les parties"
+    ]
+  ]
+}

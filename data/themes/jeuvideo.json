@@ -1,0 +1,271 @@
+{
+  "group": "Culture geek",
+  "id": "jeuvideo",
+  "label": "Jeux vidéo",
+  "rows": [
+    [
+      "JEUVIDEO",
+      "Activité ludique sur écran"
+    ],
+    [
+      "GAMEPLAY",
+      "Façon de jouer"
+    ],
+    [
+      "LEVELDESIGN",
+      "Conception des niveaux"
+    ],
+    [
+      "PIXELART",
+      "Dessin à pixels visibles"
+    ],
+    [
+      "MULTIJOUEUR",
+      "Mode à plusieurs joueurs"
+    ],
+    [
+      "SPEEDRUN",
+      "Partie visant un temps minimal"
+    ],
+    [
+      "PLATEFORME",
+      "Genre de jeux de sauts"
+    ],
+    [
+      "SIMULATION",
+      "Reproduction interactive d'un système"
+    ],
+    [
+      "STRATEGIE",
+      "Genre axé sur des choix tactiques"
+    ],
+    [
+      "INDEPENDANT",
+      "Jeu hors grands studios"
+    ],
+    [
+      "SAUVEGARDE",
+      "État enregistré de la partie"
+    ],
+    [
+      "CONTROLEUR",
+      "Périphérique de jeu"
+    ],
+    [
+      "CLASSEMENT",
+      "Ordre des scores"
+    ],
+    [
+      "INVENTAIRE",
+      "Liste des objets possédés"
+    ],
+    [
+      "MISSION",
+      "Objectif proposé au joueur"
+    ],
+    [
+      "QUETE",
+      "Tâche dans un jeu de rôle"
+    ],
+    [
+      "AVATAR",
+      "Personnage représentant le joueur"
+    ],
+    [
+      "BOSS",
+      "Adversaire majeur"
+    ],
+    [
+      "NIVEAU",
+      "Étape de progression"
+    ],
+    [
+      "SCORE",
+      "Nombre de points"
+    ],
+    [
+      "COMBO",
+      "Enchaînement d'actions"
+    ],
+    [
+      "LOOT",
+      "Butin, en anglais"
+    ],
+    [
+      "MANA",
+      "Ressource magique"
+    ],
+    [
+      "SKIN",
+      "Apparence cosmétique"
+    ],
+    [
+      "PATCH",
+      "Correctif logiciel"
+    ],
+    [
+      "BUG",
+      "Erreur de fonctionnement"
+    ],
+    [
+      "LAG",
+      "Retard perceptible"
+    ],
+    [
+      "FPS",
+      "Jeu de tir à la première personne"
+    ],
+    [
+      "RPG",
+      "Jeu de rôle"
+    ],
+    [
+      "RTS",
+      "Stratégie en temps réel"
+    ],
+    [
+      "MMO",
+      "Jeu massivement multijoueur"
+    ],
+    [
+      "PNJ",
+      "Personnage non joueur"
+    ],
+    [
+      "IA",
+      "Intelligence artificielle"
+    ],
+    [
+      "XP",
+      "Points d'expérience"
+    ],
+    [
+      "DLC",
+      "Contenu téléchargeable"
+    ],
+    [
+      "VR",
+      "Réalité virtuelle"
+    ],
+    [
+      "HUD",
+      "Interface de jeu"
+    ],
+    [
+      "AFK",
+      "Loin du clavier"
+    ],
+    [
+      "PAD",
+      "Manette"
+    ],
+    [
+      "PC",
+      "Ordinateur personnel"
+    ],
+    [
+      "GG",
+      "Bien joué, en anglais"
+    ],
+    [
+      "LUDO",
+      "Préfixe relatif au jeu"
+    ],
+    [
+      "CARTE",
+      "Plan d'un niveau"
+    ],
+    [
+      "ROGUELIKE",
+      "Genre à progression recommencée après défaite"
+    ],
+    [
+      "METROIDVANIA",
+      "Genre d'exploration à capacités débloquées"
+    ],
+    [
+      "SOULSLIKE",
+      "Genre inspiré des jeux Souls"
+    ],
+    [
+      "SANDBOX",
+      "Jeu laissant une grande liberté"
+    ],
+    [
+      "OPENWORLD",
+      "Monde ouvert en anglais"
+    ],
+    [
+      "BATTLEROYALE",
+      "Mode où le dernier survivant gagne"
+    ],
+    [
+      "HORREUR",
+      "Genre visant à susciter la peur"
+    ],
+    [
+      "PUZZLE",
+      "Jeu de résolution d'énigmes"
+    ],
+    [
+      "CHECKPOINT",
+      "Point de reprise"
+    ],
+    [
+      "RESPAWN",
+      "Réapparition d'un personnage"
+    ],
+    [
+      "HITBOX",
+      "Zone de collision"
+    ],
+    [
+      "SHADER",
+      "Programme de rendu graphique"
+    ],
+    [
+      "TEXTURE",
+      "Image appliquée à une surface"
+    ],
+    [
+      "MOTEUR",
+      "Ensemble logiciel d'un jeu"
+    ],
+    [
+      "MOD",
+      "Modification communautaire"
+    ],
+    [
+      "MAP",
+      "Carte en anglais"
+    ],
+    [
+      "ITEM",
+      "Objet en anglais"
+    ],
+    [
+      "NPC",
+      "Personnage non joueur en anglais"
+    ],
+    [
+      "PVP",
+      "Joueur contre joueur"
+    ],
+    [
+      "PVE",
+      "Joueur contre environnement"
+    ],
+    [
+      "LAN",
+      "Partie sur réseau local"
+    ],
+    [
+      "COOP",
+      "Mode coopératif"
+    ],
+    [
+      "HP",
+      "Points de vie en anglais"
+    ]
+  ]
+}

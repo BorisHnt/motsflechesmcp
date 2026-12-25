@@ -1,0 +1,267 @@
+{
+  "group": "Société et politique",
+  "id": "ecologie",
+  "label": "Écologie et transition",
+  "rows": [
+    [
+      "TRANSITION",
+      "Passage vers un autre fonctionnement"
+    ],
+    [
+      "DECARBONATION",
+      "Réduction des émissions carbonées"
+    ],
+    [
+      "BIODIVERSITE",
+      "Variété des formes de vie"
+    ],
+    [
+      "ECOSYSTEME",
+      "Milieu et organismes qui y vivent"
+    ],
+    [
+      "REFORESTATION",
+      "Plantation de nouveaux arbres"
+    ],
+    [
+      "RENOUVELABLE",
+      "Qui se reconstitue naturellement"
+    ],
+    [
+      "RECUPERATION",
+      "Action de récupérer une ressource"
+    ],
+    [
+      "REUTILISATION",
+      "Nouvel usage d'un objet"
+    ],
+    [
+      "COMPOSTAGE",
+      "Décomposition de matières organiques"
+    ],
+    [
+      "RECYCLAGE",
+      "Transformation de déchets en ressources"
+    ],
+    [
+      "AGROECOLOGIE",
+      "Pratiques agricoles fondées sur l'écologie"
+    ],
+    [
+      "SOBRIETE",
+      "Réduction des besoins et usages"
+    ],
+    [
+      "ISOLATION",
+      "Limitation des pertes thermiques"
+    ],
+    [
+      "GEOTHERMIE",
+      "Énergie issue de la chaleur terrestre"
+    ],
+    [
+      "EOLIENNE",
+      "Machine produisant grâce au vent"
+    ],
+    [
+      "PHOTOVOLTAIQUE",
+      "Qui transforme la lumière en électricité"
+    ],
+    [
+      "HYDRAULIQUE",
+      "Relatif à l'énergie de l'eau"
+    ],
+    [
+      "POLLUTION",
+      "Dégradation d'un milieu"
+    ],
+    [
+      "EMISSIONS",
+      "Rejets dans l'atmosphère"
+    ],
+    [
+      "METHANE",
+      "Gaz à effet de serre"
+    ],
+    [
+      "CARBONE",
+      "Élément présent dans le CO2"
+    ],
+    [
+      "HUMUS",
+      "Matière organique du sol"
+    ],
+    [
+      "FORET",
+      "Étendue boisée"
+    ],
+    [
+      "HAIE",
+      "Alignement d'arbustes"
+    ],
+    [
+      "POLLEN",
+      "Grains reproducteurs des plantes"
+    ],
+    [
+      "SOL",
+      "Milieu des racines"
+    ],
+    [
+      "EAU",
+      "Ressource vitale"
+    ],
+    [
+      "AIR",
+      "Mélange gazeux"
+    ],
+    [
+      "ENERGIE",
+      "Capacité à produire un travail"
+    ],
+    [
+      "VELO",
+      "Transport à pédales"
+    ],
+    [
+      "TRAM",
+      "Rame urbaine circulant en surface"
+    ],
+    [
+      "TRAIN",
+      "Transport sur voie ferrée"
+    ],
+    [
+      "VRAC",
+      "Sans emballage individuel"
+    ],
+    [
+      "TRI",
+      "Séparation des déchets"
+    ],
+    [
+      "BAC",
+      "Récipient de collecte"
+    ],
+    [
+      "BIO",
+      "Abréviation de biologique"
+    ],
+    [
+      "VEGETAL",
+      "Relatif aux plantes"
+    ],
+    [
+      "FLORE",
+      "Ensemble des plantes"
+    ],
+    [
+      "FAUNE",
+      "Ensemble des animaux"
+    ],
+    [
+      "ACCORD",
+      "Entente entre parties"
+    ],
+    [
+      "CLIMAT",
+      "Conditions météo moyennes"
+    ],
+    [
+      "DEFORESTATION",
+      "Disparition d'une surface forestière"
+    ],
+    [
+      "ARTIFICIALISATION",
+      "Transformation durable d'un sol naturel"
+    ],
+    [
+      "PERMACULTURE",
+      "Conception de systèmes agricoles durables"
+    ],
+    [
+      "RECHAUFFEMENT",
+      "Hausse de la température"
+    ],
+    [
+      "PRESERVATION",
+      "Action de protéger durablement"
+    ],
+    [
+      "ECONOMIECIRCULAIRE",
+      "Réduction du gaspillage par boucles de ressources"
+    ],
+    [
+      "PHYTOREMEDIATION",
+      "Dépollution à l'aide de plantes"
+    ],
+    [
+      "METHANISATION",
+      "Production de biogaz par fermentation"
+    ],
+    [
+      "COMPOST",
+      "Matière issue de déchets organiques"
+    ],
+    [
+      "BIOGAZ",
+      "Gaz produit par dégradation biologique"
+    ],
+    [
+      "PANNEAU",
+      "Dispositif photovoltaïque ou thermique"
+    ],
+    [
+      "BATTERIE",
+      "Stockage électrochimique"
+    ],
+    [
+      "COVOITURAGE",
+      "Partage d'une voiture"
+    ],
+    [
+      "MOBILITE",
+      "Possibilité de se déplacer"
+    ],
+    [
+      "VELOROUTE",
+      "Itinéraire cyclable continu"
+    ],
+    [
+      "VEGETATION",
+      "Plantes d'un milieu"
+    ],
+    [
+      "ARBRE",
+      "Plante ligneuse à tronc"
+    ],
+    [
+      "SEVE",
+      "Liquide circulant dans les plantes"
+    ],
+    [
+      "RACINE",
+      "Organe souterrain d'une plante"
+    ],
+    [
+      "GRAINE",
+      "Structure à l'origine d'une plante"
+    ],
+    [
+      "TROC",
+      "Échange sans monnaie"
+    ],
+    [
+      "DON",
+      "Transfert sans contrepartie"
+    ],
+    [
+      "REMPLOI",
+      "Nouvel usage d'un produit"
+    ],
+    [
+      "DECHET",
+      "Résidu dont on se défait"
+    ]
+  ]
+}

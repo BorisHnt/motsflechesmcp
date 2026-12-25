@@ -1,0 +1,431 @@
+{
+  "group": "Société et politique",
+  "id": "manifestations",
+  "label": "Manifestations et mouvements sociaux",
+  "rows": [
+    [
+      "MANIFESTATION",
+      "Rassemblement public revendicatif"
+    ],
+    [
+      "MOBILISATION",
+      "Mise en action collective"
+    ],
+    [
+      "REVENDICATION",
+      "Demande portée collectivement"
+    ],
+    [
+      "SOLIDARITE",
+      "Soutien mutuel"
+    ],
+    [
+      "DROITSOCIAL",
+      "Ensemble de règles du travail"
+    ],
+    [
+      "RASSEMBLEMENT",
+      "Réunion de personnes"
+    ],
+    [
+      "CONTESTATION",
+      "Expression d'un désaccord"
+    ],
+    [
+      "NEGOCIATION",
+      "Recherche d'un accord"
+    ],
+    [
+      "DIALOGUE",
+      "Échange entre interlocuteurs"
+    ],
+    [
+      "DEFILE",
+      "Cortège en mouvement"
+    ],
+    [
+      "CORTEGE",
+      "Groupe marchant ensemble"
+    ],
+    [
+      "BANDEROLE",
+      "Grande toile portant un message"
+    ],
+    [
+      "PANCARTE",
+      "Support rigide d'un message"
+    ],
+    [
+      "MEGAPHONE",
+      "Amplificateur de voix"
+    ],
+    [
+      "TRACT",
+      "Feuille distribuée au public"
+    ],
+    [
+      "SLOGAN",
+      "Formule brève et mémorable"
+    ],
+    [
+      "PETITION",
+      "Demande signée par plusieurs personnes"
+    ],
+    [
+      "ASSEMBLEE",
+      "Réunion pour débattre"
+    ],
+    [
+      "AG",
+      "Assemblée générale"
+    ],
+    [
+      "GREVE",
+      "Arrêt collectif du travail"
+    ],
+    [
+      "PIQUET",
+      "Rassemblement de grévistes"
+    ],
+    [
+      "MILITANT",
+      "Personne engagée"
+    ],
+    [
+      "CITOYEN",
+      "Personne membre de la communauté politique"
+    ],
+    [
+      "DEBAT",
+      "Échange d'arguments"
+    ],
+    [
+      "TRIBUNE",
+      "Texte publié ou lieu de discours"
+    ],
+    [
+      "PAROLE",
+      "Expression orale"
+    ],
+    [
+      "DROIT",
+      "Faculté reconnue par la loi"
+    ],
+    [
+      "LIBERTE",
+      "Possibilité d'agir sans contrainte illégitime"
+    ],
+    [
+      "EGALITE",
+      "Mêmes droits ou traitement"
+    ],
+    [
+      "FRATERNITE",
+      "Principe de solidarité civique"
+    ],
+    [
+      "SYNDICAT",
+      "Organisation défendant des intérêts professionnels"
+    ],
+    [
+      "COLLECTIF",
+      "Groupe organisé"
+    ],
+    [
+      "ASSOCIATION",
+      "Groupement de personnes"
+    ],
+    [
+      "MARCHE",
+      "Déplacement à pied"
+    ],
+    [
+      "PLACE",
+      "Espace public ouvert"
+    ],
+    [
+      "RUE",
+      "Voie publique"
+    ],
+    [
+      "VILLE",
+      "Agglomération"
+    ],
+    [
+      "ELU",
+      "Personne choisie par suffrage"
+    ],
+    [
+      "ONG",
+      "Organisation non gouvernementale"
+    ],
+    [
+      "ONU",
+      "Organisation des Nations unies"
+    ],
+    [
+      "UE",
+      "Union européenne"
+    ],
+    [
+      "VOIX",
+      "Moyen de s'exprimer"
+    ],
+    [
+      "ACAB",
+      "Sigle d'un slogan anti-police en anglais"
+    ],
+    [
+      "VIOLENCESPOLICIERES",
+      "Violences commises par des agents de police"
+    ],
+    [
+      "REPRESSION",
+      "Action de réprimer une contestation"
+    ],
+    [
+      "MAINTIENDELORDRE",
+      "Mission de sécurité lors des rassemblements"
+    ],
+    [
+      "INTERPELLATION",
+      "Appréhension d'une personne par les autorités"
+    ],
+    [
+      "GARDEAVUE",
+      "Mesure temporaire de privation de liberté"
+    ],
+    [
+      "CONTROLE",
+      "Vérification d'une situation ou d'une identité"
+    ],
+    [
+      "BAVURE",
+      "Faute grave commise lors d'une intervention"
+    ],
+    [
+      "BRUTALITE",
+      "Comportement violent"
+    ],
+    [
+      "IMPUNITE",
+      "Absence de sanction"
+    ],
+    [
+      "CONTREPOUVOIR",
+      "Force qui limite un pouvoir"
+    ],
+    [
+      "DROITDEMANIFESTER",
+      "Liberté de participer à un rassemblement public"
+    ],
+    [
+      "DESOBEISSANCECIVILE",
+      "Refus public et non violent d'une règle jugée injuste"
+    ],
+    [
+      "ANTIFASCISME",
+      "Opposition au fascisme"
+    ],
+    [
+      "ANTIFA",
+      "Abréviation d'antifasciste"
+    ],
+    [
+      "ANTIRACISME",
+      "Opposition au racisme"
+    ],
+    [
+      "ANARCHISME",
+      "Courant critiquant les hiérarchies et l'État"
+    ],
+    [
+      "AUTOGESTION",
+      "Gestion collective par les personnes concernées"
+    ],
+    [
+      "LUTTESSOCIALES",
+      "Mouvements collectifs pour des droits"
+    ],
+    [
+      "JUSTICESOCIALE",
+      "Principe de réduction des inégalités"
+    ],
+    [
+      "GREVEGENERALE",
+      "Arrêt du travail touchant plusieurs secteurs"
+    ],
+    [
+      "BLACKBLOC",
+      "Mode de manifestation à tenue noire"
+    ],
+    [
+      "ZAD",
+      "Zone à défendre"
+    ],
+    [
+      "CRS",
+      "Compagnies républicaines de sécurité"
+    ],
+    [
+      "IGPN",
+      "Inspection générale de la Police nationale"
+    ],
+    [
+      "FDO",
+      "Forces de l'ordre, en abrégé"
+    ],
+    [
+      "LBD",
+      "Lanceur de balles de défense, en abrégé"
+    ],
+    [
+      "POLICE",
+      "Institution chargée de la sécurité publique"
+    ],
+    [
+      "GENDARMERIE",
+      "Force de sécurité à statut militaire"
+    ],
+    [
+      "LACRYMOGENE",
+      "Qui provoque des larmes"
+    ],
+    [
+      "OBSERVATEUR",
+      "Personne qui documente un événement"
+    ],
+    [
+      "TEMOIN",
+      "Personne ayant vu les faits"
+    ],
+    [
+      "MEDIAS",
+      "Moyens de diffusion d'information"
+    ],
+    [
+      "DOSSIER",
+      "Ensemble de pièces documentaires"
+    ],
+    [
+      "RECOURS",
+      "Démarche pour contester une décision"
+    ],
+    [
+      "AVOCAT",
+      "Professionnel du droit"
+    ],
+    [
+      "JUGE",
+      "Personne chargée de trancher un litige"
+    ],
+    [
+      "PLAINTE",
+      "Démarche signalant des faits"
+    ],
+    [
+      "BAC",
+      "Brigade anticriminalité"
+    ],
+    [
+      "PV",
+      "Procès-verbal"
+    ],
+    [
+      "OPJ",
+      "Officier de police judiciaire"
+    ],
+    [
+      "TA",
+      "Tribunal administratif"
+    ],
+    [
+      "GAZ",
+      "Substance à l’état gazeux"
+    ],
+    [
+      "CRI",
+      "Appel sonore"
+    ],
+    [
+      "SON",
+      "Vibration audible"
+    ],
+    [
+      "JUSTICE",
+      "Principe de respect des droits"
+    ],
+    [
+      "ANTIAUTORITARISME",
+      "Opposition aux formes autoritaires de pouvoir"
+    ],
+    [
+      "AUTONOMIE",
+      "Capacité à se gouverner soi-même"
+    ],
+    [
+      "LIBERTAIRE",
+      "Relatif à la pensée anarchiste"
+    ],
+    [
+      "INSURRECTION",
+      "Soulèvement collectif contre l'autorité"
+    ],
+    [
+      "REVOLTE",
+      "Action de s'opposer à une autorité"
+    ],
+    [
+      "OPPOSITION",
+      "Groupe ou attitude de désaccord"
+    ],
+    [
+      "PROTESTATION",
+      "Expression d'une réprobation"
+    ],
+    [
+      "CONTENTIEUX",
+      "Ensemble de litiges"
+    ],
+    [
+      "MEDIATION",
+      "Intervention d'un tiers pour un accord"
+    ],
+    [
+      "DEONTOLOGIE",
+      "Règles éthiques d'une profession"
+    ],
+    [
+      "DEFENSE",
+      "Action de protéger des droits"
+    ],
+    [
+      "PREFECTURE",
+      "Administration territoriale de l'État"
+    ],
+    [
+      "JOURNALISTE",
+      "Professionnel de l'information"
+    ],
+    [
+      "ASSISTANCE",
+      "Aide apportée à une personne"
+    ],
+    [
+      "SECOURS",
+      "Aide en situation de danger"
+    ],
+    [
+      "CASSATION",
+      "Annulation d'une décision juridictionnelle"
+    ],
+    [
+      "CIVIL",
+      "Qui n'est pas militaire"
+    ],
+    [
+      "NOM",
+      "Mot permettant d'identifier"
+    ]
+  ]
+}

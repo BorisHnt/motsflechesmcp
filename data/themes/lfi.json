@@ -1,0 +1,739 @@
+{
+  "group": "Société et politique",
+  "id": "lfi",
+  "label": "La France insoumise",
+  "rows": [
+    [
+      "FRANCEINSOUMISE",
+      "Nom du mouvement politique abrégé LFI"
+    ],
+    [
+      "MELENCHON",
+      "Jean-Luc, initiateur du mouvement en 2016"
+    ],
+    [
+      "LAVENIRENCOMMUN",
+      "Titre du programme insoumis"
+    ],
+    [
+      "INSOUMIS",
+      "Membres ou sympathisants du mouvement"
+    ],
+    [
+      "INSOUMISE",
+      "Féminin du nom des militants"
+    ],
+    [
+      "CONSTITUANTE",
+      "Assemblée chargée de rédiger une Constitution"
+    ],
+    [
+      "CONSTITUTION",
+      "Texte fondamental de la République"
+    ],
+    [
+      "REPUBLIQUE",
+      "Régime politique dont le chef n’est pas héréditaire"
+    ],
+    [
+      "SIXIEME",
+      "Numéro de la République proposée par LFI"
+    ],
+    [
+      "PLANIFICATION",
+      "Organisation à long terme de l’action publique"
+    ],
+    [
+      "ECOLOGIQUE",
+      "Relatif à la protection de l’environnement"
+    ],
+    [
+      "BIFURCATION",
+      "Changement de cap politique"
+    ],
+    [
+      "DEMOCRATIE",
+      "Régime fondé sur la souveraineté populaire"
+    ],
+    [
+      "PARLEMENTAIRE",
+      "Relatif aux assemblées législatives"
+    ],
+    [
+      "REFERENDUM",
+      "Vote direct des citoyens"
+    ],
+    [
+      "SOUVERAINETE",
+      "Pouvoir suprême d’un peuple"
+    ],
+    [
+      "CITOYENNETE",
+      "Qualité de citoyen"
+    ],
+    [
+      "DEPUTATION",
+      "Mandat ou ensemble des députés"
+    ],
+    [
+      "PRESIDENTIELLE",
+      "Élection du chef de l’État"
+    ],
+    [
+      "LEGISLATIVES",
+      "Élections des députés"
+    ],
+    [
+      "MUNICIPALES",
+      "Élections des conseils municipaux"
+    ],
+    [
+      "EUROPEENNES",
+      "Élections au Parlement européen"
+    ],
+    [
+      "PROPORTIONNELLE",
+      "Mode de scrutin proposé pour l’Assemblée"
+    ],
+    [
+      "ABSTENTION",
+      "Fait de ne pas participer à un vote"
+    ],
+    [
+      "SUFFRAGE",
+      "Expression d’un choix électoral"
+    ],
+    [
+      "CIRCONSCRIPTION",
+      "Territoire électoral d’un député"
+    ],
+    [
+      "NATIONALE",
+      "Qualifie l’Assemblée où siègent les députés"
+    ],
+    [
+      "HEMICYCLE",
+      "Salle parlementaire en demi-cercle"
+    ],
+    [
+      "AMENDEMENT",
+      "Modification proposée à un texte de loi"
+    ],
+    [
+      "RESOLUTION",
+      "Texte exprimant une position de l’Assemblée"
+    ],
+    [
+      "DELIBERATION",
+      "Examen collectif avant décision"
+    ],
+    [
+      "INTERPELLATION",
+      "Question publique adressée à un responsable"
+    ],
+    [
+      "MOTION",
+      "Proposition soumise au vote"
+    ],
+    [
+      "CENSURE",
+      "Motion visant à renverser le gouvernement"
+    ],
+    [
+      "OPPOSITION",
+      "Élus situés hors de la majorité"
+    ],
+    [
+      "MAJORITE",
+      "Groupe disposant de plus de la moitié des voix"
+    ],
+    [
+      "COALITION",
+      "Alliance entre formations politiques"
+    ],
+    [
+      "GROUPE",
+      "Ensemble de députés associés"
+    ],
+    [
+      "LEGISLATURE",
+      "Période de mandat d’une assemblée"
+    ],
+    [
+      "PRESIDENCE",
+      "Fonction de direction d’une institution"
+    ],
+    [
+      "MILITANTISME",
+      "Engagement actif dans un mouvement"
+    ],
+    [
+      "MILITANT",
+      "Personne engagée dans une organisation"
+    ],
+    [
+      "ENGAGEMENT",
+      "Participation active à une cause"
+    ],
+    [
+      "MOBILISATION",
+      "Action collective autour d’un objectif"
+    ],
+    [
+      "MANIFESTATION",
+      "Rassemblement public revendicatif"
+    ],
+    [
+      "REVENDICATION",
+      "Demande formulée collectivement"
+    ],
+    [
+      "PETITION",
+      "Texte collectif transmis aux autorités"
+    ],
+    [
+      "TRACTAGE",
+      "Distribution de feuillets militants"
+    ],
+    [
+      "CAMPAGNE",
+      "Période de mobilisation électorale"
+    ],
+    [
+      "CONVENTION",
+      "Réunion organisée autour d’un projet"
+    ],
+    [
+      "PROGRAMME",
+      "Ensemble de propositions politiques"
+    ],
+    [
+      "PROPOSITION",
+      "Mesure soumise au débat"
+    ],
+    [
+      "DEBATPUBLIC",
+      "Échange ouvert à la population"
+    ],
+    [
+      "POPULAIRE",
+      "Relatif au peuple"
+    ],
+    [
+      "FRONTPOPULAIRE",
+      "Alliance historique de gauche en 1936"
+    ],
+    [
+      "NOUVEAUFRONT",
+      "Premiers mots du nom de l’alliance de gauche de 2024"
+    ],
+    [
+      "NUPES",
+      "Alliance électorale de gauche formée en 2022"
+    ],
+    [
+      "NFP",
+      "Sigle de l’alliance Nouveau Front populaire"
+    ],
+    [
+      "BOMPARD",
+      "Manuel, figure de La France insoumise"
+    ],
+    [
+      "PANOT",
+      "Mathilde, figure parlementaire insoumise"
+    ],
+    [
+      "GUETTE",
+      "Clémence, personnalité de LFI"
+    ],
+    [
+      "COQUEREL",
+      "Éric, député associé à LFI"
+    ],
+    [
+      "CORBIERE",
+      "Alexis, ancien député du groupe LFI"
+    ],
+    [
+      "MATHILDE",
+      "Prénom de Panot"
+    ],
+    [
+      "MANUEL",
+      "Prénom de Bompard"
+    ],
+    [
+      "CLEMENCE",
+      "Prénom de Guetté"
+    ],
+    [
+      "JEANLUC",
+      "Prénoms de Mélenchon"
+    ],
+    [
+      "LFI",
+      "Sigle du mouvement insoumis"
+    ],
+    [
+      "RIC",
+      "Référendum d’initiative citoyenne"
+    ],
+    [
+      "SMIC",
+      "Salaire minimum légal"
+    ],
+    [
+      "RETRAITE",
+      "Cessation d’activité professionnelle"
+    ],
+    [
+      "REPARTITION",
+      "Principe de financement des retraites"
+    ],
+    [
+      "REDISTRIBUTION",
+      "Rééquilibrage des ressources économiques"
+    ],
+    [
+      "FISCALITE",
+      "Ensemble des règles d’imposition"
+    ],
+    [
+      "PROGRESSIVITE",
+      "Hausse du taux d’imposition selon le revenu"
+    ],
+    [
+      "IMPOT",
+      "Prélèvement destiné aux dépenses publiques"
+    ],
+    [
+      "REVENUS",
+      "Sommes perçues par les ménages"
+    ],
+    [
+      "SALAIRES",
+      "Rémunérations du travail"
+    ],
+    [
+      "TRAVAILLEURS",
+      "Personnes exerçant une activité professionnelle"
+    ],
+    [
+      "EMPLOI",
+      "Activité professionnelle rémunérée"
+    ],
+    [
+      "CHOMAGE",
+      "Situation d’une personne sans emploi"
+    ],
+    [
+      "PRECARITE",
+      "Situation économique instable"
+    ],
+    [
+      "PAUVRETE",
+      "Manque de ressources financières"
+    ],
+    [
+      "INEGALITES",
+      "Écarts de situation entre individus"
+    ],
+    [
+      "DISCRIMINATION",
+      "Traitement défavorable fondé sur un critère prohibé"
+    ],
+    [
+      "SOLIDARITE",
+      "Soutien mutuel au sein d’une collectivité"
+    ],
+    [
+      "FRATERNITE",
+      "Troisième terme de la devise française"
+    ],
+    [
+      "EGALITE",
+      "Deuxième terme de la devise française"
+    ],
+    [
+      "LIBERTE",
+      "Premier terme de la devise française"
+    ],
+    [
+      "JUSTICESOCIALE",
+      "Notion de répartition équitable des droits et ressources"
+    ],
+    [
+      "ACCESSIBILITE",
+      "Possibilité d’accéder à un lieu ou à un service"
+    ],
+    [
+      "LOGEMENT",
+      "Lieu où l’on habite"
+    ],
+    [
+      "HEBERGEMENT",
+      "Accueil temporaire d’une personne"
+    ],
+    [
+      "IMMOBILIER",
+      "Secteur des terrains et bâtiments"
+    ],
+    [
+      "LOCATAIRE",
+      "Personne qui loue un logement"
+    ],
+    [
+      "GRATUITE",
+      "Absence de prix à payer"
+    ],
+    [
+      "SERVICEPUBLIC",
+      "Activité d’intérêt général"
+    ],
+    [
+      "NATIONALISATION",
+      "Transfert d’une entreprise au secteur public"
+    ],
+    [
+      "PRIVATISATION",
+      "Transfert d’une activité au secteur privé"
+    ],
+    [
+      "RENATIONALISER",
+      "Replacer une entreprise dans le secteur public"
+    ],
+    [
+      "PROTECTION",
+      "Action de préserver des droits"
+    ],
+    [
+      "ASSURANCE",
+      "Mécanisme de garantie contre un risque"
+    ],
+    [
+      "SECURITESOCIALE",
+      "Système de couverture des risques sociaux"
+    ],
+    [
+      "HOPITAL",
+      "Établissement de soins"
+    ],
+    [
+      "EDUCATION",
+      "Transmission de connaissances"
+    ],
+    [
+      "ENSEIGNEMENT",
+      "Activité de transmission des savoirs"
+    ],
+    [
+      "UNIVERSITE",
+      "Établissement d’enseignement supérieur"
+    ],
+    [
+      "ECOLOGIE",
+      "Étude des rapports entre êtres vivants et milieu"
+    ],
+    [
+      "BIODIVERSITE",
+      "Variété du vivant"
+    ],
+    [
+      "ENVIRONNEMENT",
+      "Ensemble des milieux naturels"
+    ],
+    [
+      "RENOUVELABLE",
+      "Se dit d’une énergie se reconstituant naturellement"
+    ],
+    [
+      "DECARBONATION",
+      "Réduction des émissions de carbone"
+    ],
+    [
+      "RECHAUFFEMENT",
+      "Hausse de la température moyenne du climat"
+    ],
+    [
+      "TRANSITION",
+      "Passage d’un modèle énergétique à un autre"
+    ],
+    [
+      "AGRICULTURE",
+      "Culture de la terre et élevage"
+    ],
+    [
+      "AGROECOLOGIE",
+      "Application de principes écologiques à l’agriculture"
+    ],
+    [
+      "ALIMENTATION",
+      "Ensemble des pratiques liées à la nourriture"
+    ],
+    [
+      "PRODUCTION",
+      "Création de biens ou services"
+    ],
+    [
+      "CONSOMMATION",
+      "Utilisation de biens et services"
+    ],
+    [
+      "INDUSTRIE",
+      "Secteur de la transformation des matières"
+    ],
+    [
+      "RELOCALISATION",
+      "Retour d’une activité productive sur un territoire"
+    ],
+    [
+      "TRANSPORTS",
+      "Moyens de déplacement"
+    ],
+    [
+      "FERROVIAIRE",
+      "Relatif au chemin de fer"
+    ],
+    [
+      "ENERGIE",
+      "Capacité à produire un travail physique"
+    ],
+    [
+      "ELECTRICITE",
+      "Forme d’énergie distribuée par réseau"
+    ],
+    [
+      "NUCLEAIRE",
+      "Relatif au noyau atomique"
+    ],
+    [
+      "DIPLOMATIE",
+      "Conduite des relations entre États"
+    ],
+    [
+      "INTERNATIONAL",
+      "Qui concerne plusieurs nations"
+    ],
+    [
+      "PACIFISME",
+      "Doctrine privilégiant la paix"
+    ],
+    [
+      "NONALIGNEMENT",
+      "Refus d’appartenir à un bloc géopolitique"
+    ],
+    [
+      "LAICITE",
+      "Principe de neutralité religieuse de l’État"
+    ],
+    [
+      "DISCOURS",
+      "Prise de parole structurée"
+    ],
+    [
+      "COMMUNICATION",
+      "Transmission d’un message"
+    ],
+    [
+      "INFORMATION",
+      "Élément de connaissance transmis"
+    ],
+    [
+      "DEMOCRATIQUE",
+      "Relatif à la démocratie"
+    ],
+    [
+      "SOCIAL",
+      "Relatif aux rapports dans la société"
+    ],
+    [
+      "GAUCHE",
+      "Famille politique de LFI"
+    ],
+    [
+      "DROIT",
+      "Ensemble des règles juridiques"
+    ],
+    [
+      "LOI",
+      "Texte adopté par le Parlement"
+    ],
+    [
+      "ETAT",
+      "Organisation politique d’un territoire"
+    ],
+    [
+      "ELU",
+      "Personne choisie par suffrage"
+    ],
+    [
+      "VOTE",
+      "Expression d’un choix politique"
+    ],
+    [
+      "URNE",
+      "Boîte destinée aux bulletins"
+    ],
+    [
+      "VOIX",
+      "Suffrage exprimé"
+    ],
+    [
+      "LISTE",
+      "Ensemble de candidats"
+    ],
+    [
+      "TOUR",
+      "Étape d’un scrutin"
+    ],
+    [
+      "SENAT",
+      "Seconde chambre du Parlement"
+    ],
+    [
+      "DEPUTE",
+      "Élu de l’Assemblée nationale"
+    ],
+    [
+      "PEUPLE",
+      "Ensemble des citoyens d’un pays"
+    ],
+    [
+      "UNION",
+      "Rassemblement de plusieurs forces"
+    ],
+    [
+      "LOIS",
+      "Textes votés par le Parlement"
+    ],
+    [
+      "PAIX",
+      "Absence de guerre"
+    ],
+    [
+      "MER",
+      "Milieu marin"
+    ],
+    [
+      "EAU",
+      "Ressource vitale"
+    ],
+    [
+      "AIR",
+      "Mélange gazeux de l’atmosphère"
+    ],
+    [
+      "DONS",
+      "Contributions volontaires"
+    ],
+    [
+      "IA",
+      "Intelligence artificielle"
+    ],
+    [
+      "UE",
+      "Union européenne"
+    ],
+    [
+      "ONU",
+      "Organisation des Nations unies"
+    ],
+    [
+      "TV",
+      "Média audiovisuel"
+    ],
+    [
+      "ONG",
+      "Organisation non gouvernementale"
+    ],
+    [
+      "SNCF",
+      "Entreprise ferroviaire nationale"
+    ],
+    [
+      "EDF",
+      "Entreprise historique de l’électricité"
+    ],
+    [
+      "RSA",
+      "Revenu de solidarité active"
+    ],
+    [
+      "APL",
+      "Aide personnalisée au logement"
+    ],
+    [
+      "IVG",
+      "Interruption volontaire de grossesse"
+    ],
+    [
+      "CDD",
+      "Contrat de travail à durée déterminée"
+    ],
+    [
+      "CDI",
+      "Contrat de travail sans durée fixée"
+    ],
+    [
+      "TVA",
+      "Taxe sur la valeur ajoutée"
+    ],
+    [
+      "ISF",
+      "Ancien impôt sur la fortune"
+    ],
+    [
+      "HLM",
+      "Habitations à loyer modéré"
+    ],
+    [
+      "CSE",
+      "Comité social et économique"
+    ],
+    [
+      "DS",
+      "Délégué syndical"
+    ],
+    [
+      "GA",
+      "Groupe d’action, en abrégé"
+    ],
+    [
+      "PHI",
+      "Lettre grecque utilisée comme emblème de LFI"
+    ],
+    [
+      "ELECTION",
+      "Choix par scrutin"
+    ],
+    [
+      "MANDAT",
+      "Fonction conférée par suffrage"
+    ],
+    [
+      "ASSEMBLEE",
+      "Réunion délibérante"
+    ],
+    [
+      "PROPOSITIONDELOI",
+      "Initiative législative parlementaire"
+    ],
+    [
+      "DROITS",
+      "Facultés reconnues par la loi"
+    ],
+    [
+      "ECOLE",
+      "Lieu d'enseignement"
+    ],
+    [
+      "SANTE",
+      "État de bien-être"
+    ],
+    [
+      "JUSTICE",
+      "Institution chargée de juger"
+    ]
+  ]
+}

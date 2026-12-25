@@ -1,0 +1,279 @@
+{
+  "group": "Transports",
+  "id": "voitures",
+  "label": "Automobiles et mécanique",
+  "rows": [
+    [
+      "AUTOMOBILE",
+      "Véhicule routier motorisé"
+    ],
+    [
+      "CARROSSERIE",
+      "Enveloppe extérieure du véhicule"
+    ],
+    [
+      "ELECTROMOBILITE",
+      "Déplacement à traction électrique"
+    ],
+    [
+      "TRANSMISSION",
+      "Mécanisme conduisant le couple"
+    ],
+    [
+      "DIFFERENTIEL",
+      "Répartit le couple entre les roues"
+    ],
+    [
+      "AMORTISSEUR",
+      "Atténue les chocs"
+    ],
+    [
+      "SUSPENSION",
+      "Liaison souple des roues au châssis"
+    ],
+    [
+      "EMBRAYAGE",
+      "Accouple moteur et boîte"
+    ],
+    [
+      "DEMARREUR",
+      "Lance le moteur"
+    ],
+    [
+      "ALTERNATEUR",
+      "Produit du courant électrique"
+    ],
+    [
+      "CARBURATEUR",
+      "Dose le mélange carburé"
+    ],
+    [
+      "INJECTEUR",
+      "Pulvérise le carburant"
+    ],
+    [
+      "TURBO",
+      "Compresse l'air d'admission"
+    ],
+    [
+      "CULASSE",
+      "Ferme le haut des cylindres"
+    ],
+    [
+      "PISTON",
+      "Pièce mobile dans le cylindre"
+    ],
+    [
+      "SOUPAPE",
+      "Ouvre ou ferme un conduit"
+    ],
+    [
+      "BOUGIE",
+      "Produit une étincelle"
+    ],
+    [
+      "COURROIE",
+      "Bande de transmission"
+    ],
+    [
+      "FILTRE",
+      "Retient les impuretés"
+    ],
+    [
+      "FUSIBLE",
+      "Protège un circuit"
+    ],
+    [
+      "BATTERIE",
+      "Réserve d'électricité"
+    ],
+    [
+      "VOLANT",
+      "Commande la direction"
+    ],
+    [
+      "PNEU",
+      "Enveloppe de roue"
+    ],
+    [
+      "JANTE",
+      "Support du pneu"
+    ],
+    [
+      "FREIN",
+      "Ralentisseur du véhicule"
+    ],
+    [
+      "PEDALE",
+      "Commande actionnée au pied"
+    ],
+    [
+      "CAPOT",
+      "Couvre le moteur"
+    ],
+    [
+      "MOTEUR",
+      "Fournit la puissance"
+    ],
+    [
+      "HABITACLE",
+      "Espace des occupants"
+    ],
+    [
+      "BERLINE",
+      "Type de voiture"
+    ],
+    [
+      "BREAK",
+      "Voiture à coffre prolongé"
+    ],
+    [
+      "COUPE",
+      "Voiture à silhouette sportive"
+    ],
+    [
+      "SUV",
+      "Véhicule de type utilitaire sportif"
+    ],
+    [
+      "ABS",
+      "Antiblocage des roues"
+    ],
+    [
+      "ESP",
+      "Contrôle électronique de stabilité"
+    ],
+    [
+      "GPL",
+      "Gaz de pétrole liquéfié"
+    ],
+    [
+      "DIESEL",
+      "Moteur à allumage par compression"
+    ],
+    [
+      "ESSENCE",
+      "Carburant automobile"
+    ],
+    [
+      "HUILE",
+      "Lubrifiant du moteur"
+    ],
+    [
+      "KM",
+      "Symbole du kilomètre"
+    ],
+    [
+      "CV",
+      "Cheval-vapeur, symbole courant"
+    ],
+    [
+      "ROUE",
+      "Élément roulant"
+    ],
+    [
+      "AXE",
+      "Pièce autour de laquelle on tourne"
+    ],
+    [
+      "VILEBREQUIN",
+      "Transforme le mouvement des pistons"
+    ],
+    [
+      "ARBREACAMES",
+      "Commande l'ouverture des soupapes"
+    ],
+    [
+      "DISTRIBUTION",
+      "Synchronise soupapes et pistons"
+    ],
+    [
+      "RADIATEUR",
+      "Évacue la chaleur du moteur"
+    ],
+    [
+      "POMPE",
+      "Met un liquide en circulation"
+    ],
+    [
+      "DEBIMETRE",
+      "Mesure un débit"
+    ],
+    [
+      "SONDE",
+      "Capteur de mesure"
+    ],
+    [
+      "CATALYSEUR",
+      "Réduit certains polluants des gaz"
+    ],
+    [
+      "ECHANGEUR",
+      "Transfère de la chaleur"
+    ],
+    [
+      "CARTER",
+      "Enveloppe d'un mécanisme"
+    ],
+    [
+      "CADRE",
+      "Structure porteuse"
+    ],
+    [
+      "CHASSIS",
+      "Ossature du véhicule"
+    ],
+    [
+      "ETRIER",
+      "Support des plaquettes de frein"
+    ],
+    [
+      "DISQUE",
+      "Pièce circulaire de freinage"
+    ],
+    [
+      "MOYEU",
+      "Centre d'une roue"
+    ],
+    [
+      "CARDAN",
+      "Articulation transmettant un couple"
+    ],
+    [
+      "MARCHE",
+      "Position de boîte ou fonctionnement"
+    ],
+    [
+      "GAZ",
+      "Produits de combustion"
+    ],
+    [
+      "AIR",
+      "Fluide aspiré par le moteur"
+    ],
+    [
+      "EAU",
+      "Liquide de refroidissement courant"
+    ],
+    [
+      "FAP",
+      "Filtre à particules"
+    ],
+    [
+      "EGR",
+      "Recirculation des gaz d'échappement"
+    ],
+    [
+      "OBD",
+      "Diagnostic embarqué"
+    ],
+    [
+      "VIN",
+      "Numéro d'identification du véhicule"
+    ],
+    [
+      "GPS",
+      "Positionnement par satellites"
+    ]
+  ]
+}

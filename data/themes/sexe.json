@@ -1,0 +1,336 @@
+{
+  "id": "sexe",
+  "label": "Sexe et sexualité",
+  "group": "Thèmes +18",
+  "adult": true,
+  "rows": [
+    [
+      "SEXUALITE",
+      "Ensemble des dimensions intimes du désir"
+    ],
+    [
+      "SEXE",
+      "Caractère biologique ou intimité"
+    ],
+    [
+      "DESIR",
+      "Envie d'intimité"
+    ],
+    [
+      "LIBIDO",
+      "Désir sexuel"
+    ],
+    [
+      "CONSENTEMENT",
+      "Accord libre et explicite"
+    ],
+    [
+      "INTIMITE",
+      "Sphère personnelle et privée"
+    ],
+    [
+      "EROTISME",
+      "Art de suggérer le désir"
+    ],
+    [
+      "PLAISIR",
+      "Sensation agréable"
+    ],
+    [
+      "ATTRACTION",
+      "Attirance envers autrui"
+    ],
+    [
+      "SEDUCTION",
+      "Action de plaire"
+    ],
+    [
+      "SENSUALITE",
+      "Sensibilité aux sensations"
+    ],
+    [
+      "TENDRESSE",
+      "Affection douce"
+    ],
+    [
+      "CARESSE",
+      "Geste tendre"
+    ],
+    [
+      "BAISER",
+      "Contact des lèvres"
+    ],
+    [
+      "FLIRT",
+      "Jeu de séduction"
+    ],
+    [
+      "ROMANCE",
+      "Histoire sentimentale"
+    ],
+    [
+      "COUPLE",
+      "Deux partenaires"
+    ],
+    [
+      "PARTENAIRE",
+      "Personne avec qui on partage une relation"
+    ],
+    [
+      "COMPLICITE",
+      "Entente intime"
+    ],
+    [
+      "CONFIANCE",
+      "Sentiment de sécurité avec autrui"
+    ],
+    [
+      "LIMITE",
+      "Frontière personnelle à respecter"
+    ],
+    [
+      "RESPECT",
+      "Considération des limites d'autrui"
+    ],
+    [
+      "DIALOGUE",
+      "Échange verbal"
+    ],
+    [
+      "SANTE",
+      "État de bien-être"
+    ],
+    [
+      "PREVENTION",
+      "Mesures pour éviter les risques"
+    ],
+    [
+      "CONTRACEPTION",
+      "Moyens d'éviter une grossesse"
+    ],
+    [
+      "PRESERVATIF",
+      "Protection barrière contre les IST"
+    ],
+    [
+      "PILULE",
+      "Contraceptif oral"
+    ],
+    [
+      "STERILET",
+      "Dispositif intra-utérin"
+    ],
+    [
+      "DIU",
+      "Sigle du dispositif intra-utérin"
+    ],
+    [
+      "IST",
+      "Infection sexuellement transmissible"
+    ],
+    [
+      "DEPISTAGE",
+      "Recherche d'une infection"
+    ],
+    [
+      "VIH",
+      "Virus de l'immunodéficience humaine"
+    ],
+    [
+      "PREP",
+      "Prophylaxie préexposition au VIH"
+    ],
+    [
+      "LUBRIFIANT",
+      "Produit qui réduit les frottements"
+    ],
+    [
+      "ANATOMIE",
+      "Étude des structures du corps"
+    ],
+    [
+      "VULVE",
+      "Organes génitaux externes féminins"
+    ],
+    [
+      "VAGIN",
+      "Canal génital interne"
+    ],
+    [
+      "CLITORIS",
+      "Organe érectile de la vulve"
+    ],
+    [
+      "PENIS",
+      "Organe génital externe masculin"
+    ],
+    [
+      "GLAND",
+      "Extrémité du pénis"
+    ],
+    [
+      "PREPUCE",
+      "Repli cutané du gland"
+    ],
+    [
+      "TESTICULE",
+      "Glande productrice de spermatozoïdes"
+    ],
+    [
+      "OVAIRES",
+      "Glandes contenant les ovocytes"
+    ],
+    [
+      "UTERUS",
+      "Organe de la gestation"
+    ],
+    [
+      "SEIN",
+      "Partie de la poitrine"
+    ],
+    [
+      "MAMELON",
+      "Extrémité du sein"
+    ],
+    [
+      "HORMONE",
+      "Messager chimique du corps"
+    ],
+    [
+      "OESTROGENE",
+      "Hormone sexuelle féminine"
+    ],
+    [
+      "TESTOSTERONE",
+      "Principale hormone androgène"
+    ],
+    [
+      "OXYTOCINE",
+      "Hormone liée notamment à l'attachement"
+    ],
+    [
+      "ERECTION",
+      "Rigidification d'un tissu érectile"
+    ],
+    [
+      "ORGASME",
+      "Point culminant de l'excitation sexuelle"
+    ],
+    [
+      "EJACULATION",
+      "Expulsion du sperme"
+    ],
+    [
+      "OVULATION",
+      "Libération d'un ovocyte"
+    ],
+    [
+      "CYCLE",
+      "Succession périodique"
+    ],
+    [
+      "FERTILITE",
+      "Aptitude à procréer"
+    ],
+    [
+      "INFERTILITE",
+      "Difficulté à concevoir"
+    ],
+    [
+      "SPERME",
+      "Liquide contenant des spermatozoïdes"
+    ],
+    [
+      "OVULE",
+      "Cellule reproductrice féminine"
+    ],
+    [
+      "MUTUEL",
+      "Réciproque"
+    ],
+    [
+      "ASEXUALITE",
+      "Absence ou rareté d'attirance sexuelle"
+    ],
+    [
+      "BISEXUALITE",
+      "Attirance pour plus d'un genre"
+    ],
+    [
+      "HETEROSEXUALITE",
+      "Attirance pour un autre genre"
+    ],
+    [
+      "HOMOSEXUALITE",
+      "Attirance pour le même genre"
+    ],
+    [
+      "PANSEXUALITE",
+      "Attirance indépendamment du genre"
+    ],
+    [
+      "MONOGAMIE",
+      "Relation exclusive entre deux partenaires"
+    ],
+    [
+      "POLYAMOUR",
+      "Relations amoureuses multiples consenties"
+    ],
+    [
+      "SEXUALISATION",
+      "Attribution d'une dimension sexuelle"
+    ],
+    [
+      "SEXOLOGIE",
+      "Étude de la sexualité humaine"
+    ],
+    [
+      "SEXOLOGUE",
+      "Spécialiste de la sexualité"
+    ],
+    [
+      "MASTURBATION",
+      "Stimulation sexuelle de soi-même"
+    ],
+    [
+      "FELLATION",
+      "Pratique sexuelle orale sur le pénis"
+    ],
+    [
+      "CUNNILINGUS",
+      "Pratique sexuelle orale sur la vulve"
+    ],
+    [
+      "SODOMIE",
+      "Pratique sexuelle anale"
+    ],
+    [
+      "COIT",
+      "Rapport sexuel"
+    ],
+    [
+      "KAMASUTRA",
+      "Traité indien sur l'amour"
+    ],
+    [
+      "NU",
+      "Sans vêtements"
+    ],
+    [
+      "NUDITE",
+      "État d'une personne dévêtue"
+    ],
+    [
+      "LATEX",
+      "Matériau de certains préservatifs"
+    ],
+    [
+      "GEL",
+      "Produit à consistance semi-solide"
+    ],
+    [
+      "SIDA",
+      "Syndrome d'immunodéficience acquise"
+    ]
+  ]
+}

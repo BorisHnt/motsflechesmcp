@@ -1,0 +1,267 @@
+{
+  "group": "Société et politique",
+  "id": "institutions",
+  "label": "République et institutions",
+  "rows": [
+    [
+      "CONSTITUTION",
+      "Texte juridique fondamental"
+    ],
+    [
+      "CONSTITUANTE",
+      "Assemblée chargée d'en rédiger une"
+    ],
+    [
+      "REPUBLIQUE",
+      "Régime non héréditaire"
+    ],
+    [
+      "DEMOCRATIE",
+      "Régime fondé sur la souveraineté populaire"
+    ],
+    [
+      "PARLEMENT",
+      "Institution législative"
+    ],
+    [
+      "LEGISLATIVES",
+      "Élections des députés"
+    ],
+    [
+      "PRESIDENTIELLE",
+      "Élection du chef de l'État"
+    ],
+    [
+      "REFERENDUM",
+      "Consultation directe des électeurs"
+    ],
+    [
+      "CIRCONSCRIPTION",
+      "Territoire électoral"
+    ],
+    [
+      "PROPORTIONNELLE",
+      "Mode de scrutin selon les voix"
+    ],
+    [
+      "SOUVERAINETE",
+      "Autorité politique suprême"
+    ],
+    [
+      "CITOYENNETE",
+      "Qualité de citoyen"
+    ],
+    [
+      "GOUVERNEMENT",
+      "Organe exécutif"
+    ],
+    [
+      "HEMICYCLE",
+      "Salle en demi-cercle"
+    ],
+    [
+      "DELIBERATION",
+      "Discussion avant une décision"
+    ],
+    [
+      "AMENDEMENT",
+      "Modification d'un texte proposé"
+    ],
+    [
+      "PROMULGATION",
+      "Acte rendant une loi exécutoire"
+    ],
+    [
+      "ASSEMBLEE",
+      "Chambre de députés"
+    ],
+    [
+      "SENAT",
+      "Chambre haute"
+    ],
+    [
+      "DEPUTE",
+      "Membre de l'Assemblée nationale"
+    ],
+    [
+      "SENATEUR",
+      "Membre du Sénat"
+    ],
+    [
+      "MINISTRE",
+      "Membre du gouvernement"
+    ],
+    [
+      "MAIRE",
+      "Responsable élu d'une commune"
+    ],
+    [
+      "PREFET",
+      "Représentant de l'État"
+    ],
+    [
+      "ELECTION",
+      "Choix par vote"
+    ],
+    [
+      "SCRUTIN",
+      "Opération électorale"
+    ],
+    [
+      "BULLETIN",
+      "Papier utilisé pour voter"
+    ],
+    [
+      "ISOLOIR",
+      "Cabine de vote"
+    ],
+    [
+      "URNE",
+      "Boîte recevant les votes"
+    ],
+    [
+      "MANDAT",
+      "Fonction conférée par élection"
+    ],
+    [
+      "MOTION",
+      "Texte soumis au vote"
+    ],
+    [
+      "DEBAT",
+      "Échange argumenté"
+    ],
+    [
+      "LOI",
+      "Règle votée"
+    ],
+    [
+      "DECRET",
+      "Acte réglementaire de l'exécutif"
+    ],
+    [
+      "ETAT",
+      "Organisation politique d'un territoire"
+    ],
+    [
+      "ELU",
+      "Personne choisie par suffrage"
+    ],
+    [
+      "REP",
+      "République, en abrégé"
+    ],
+    [
+      "JO",
+      "Journal officiel"
+    ],
+    [
+      "UE",
+      "Union européenne"
+    ],
+    [
+      "ONU",
+      "Organisation des Nations unies"
+    ],
+    [
+      "RIC",
+      "Référendum d'initiative citoyenne"
+    ],
+    [
+      "TV",
+      "Média audiovisuel"
+    ],
+    [
+      "DECENTRALISATION",
+      "Transfert de compétences aux collectivités"
+    ],
+    [
+      "SEPARATIONDESPOUVOIRS",
+      "Distinction entre fonctions de l'État"
+    ],
+    [
+      "CONSEILCONSTITUTIONNEL",
+      "Institution contrôlant la constitutionnalité"
+    ],
+    [
+      "DROITDEVOTE",
+      "Prérogatives électorales"
+    ],
+    [
+      "FONCTIONPUBLIQUE",
+      "Emplois au service de l'administration"
+    ],
+    [
+      "LEGISLATION",
+      "Ensemble des lois"
+    ],
+    [
+      "JURISPRUDENCE",
+      "Ensemble des décisions de justice"
+    ],
+    [
+      "CONSEIL",
+      "Organe de délibération"
+    ],
+    [
+      "COLLECTIVITE",
+      "Personne publique territoriale"
+    ],
+    [
+      "COMMUNE",
+      "Collectivité de proximité"
+    ],
+    [
+      "DEPARTEMENT",
+      "Division administrative"
+    ],
+    [
+      "REGION",
+      "Collectivité territoriale"
+    ],
+    [
+      "CANTON",
+      "Circonscription départementale"
+    ],
+    [
+      "BUDGET",
+      "Prévision des recettes et dépenses"
+    ],
+    [
+      "IMPOT",
+      "Prélèvement obligatoire"
+    ],
+    [
+      "TAXE",
+      "Prélèvement affecté ou spécifique"
+    ],
+    [
+      "RECETTE",
+      "Somme perçue"
+    ],
+    [
+      "DEPENSE",
+      "Somme payée"
+    ],
+    [
+      "MAIRIE",
+      "Administration communale"
+    ],
+    [
+      "DRAPEAU",
+      "Emblème national"
+    ],
+    [
+      "DC",
+      "Décision du Conseil constitutionnel (sigle)"
+    ],
+    [
+      "CE",
+      "Conseil d'État, en abrégé"
+    ],
+    [
+      "AN",
+      "Assemblée nationale, en abrégé"
+    ]
+  ]
+}

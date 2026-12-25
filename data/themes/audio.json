@@ -1,0 +1,295 @@
+{
+  "group": "Culture geek",
+  "id": "audio",
+  "label": "Synthétiseurs et son électronique",
+  "rows": [
+    [
+      "SYNTHETISEUR",
+      "Instrument produisant un son électronique"
+    ],
+    [
+      "SYNTHESE",
+      "Production organisée d'un signal sonore"
+    ],
+    [
+      "OSCILLATEUR",
+      "Source de signal périodique"
+    ],
+    [
+      "MODULATION",
+      "Variation d'un paramètre sonore"
+    ],
+    [
+      "EQUALISEUR",
+      "Ajuste les bandes de fréquences"
+    ],
+    [
+      "COMPRESSEUR",
+      "Réduit les écarts de niveau"
+    ],
+    [
+      "DISTORSION",
+      "Déformation d'un signal"
+    ],
+    [
+      "SATURATION",
+      "Coloration d'un signal par non-linéarité"
+    ],
+    [
+      "REVERBERATION",
+      "Persistance d'un son dans un espace"
+    ],
+    [
+      "ECHANTILLON",
+      "Fragment audio numérique"
+    ],
+    [
+      "ARRANGEUR",
+      "Organise les pistes dans le temps"
+    ],
+    [
+      "SEQUENCEUR",
+      "Programme des événements musicaux"
+    ],
+    [
+      "ARPEGIATEUR",
+      "Joue successivement les notes d'un accord"
+    ],
+    [
+      "ENVELOPPE",
+      "Évolution temporelle d'un paramètre"
+    ],
+    [
+      "FILTRE",
+      "Atténue certaines fréquences"
+    ],
+    [
+      "RESONANCE",
+      "Accentuation autour d'une fréquence"
+    ],
+    [
+      "HARMONIQUE",
+      "Composante multiple d'une fondamentale"
+    ],
+    [
+      "FREQUENCE",
+      "Nombre de cycles par seconde"
+    ],
+    [
+      "AMPLITUDE",
+      "Importance d'une oscillation"
+    ],
+    [
+      "PHASE",
+      "Position dans un cycle"
+    ],
+    [
+      "SINUS",
+      "Onde pure"
+    ],
+    [
+      "CARRE",
+      "Onde à deux niveaux"
+    ],
+    [
+      "SCIE",
+      "Onde en dents de scie"
+    ],
+    [
+      "BRUIT",
+      "Signal aléatoire"
+    ],
+    [
+      "BASSE",
+      "Registre grave"
+    ],
+    [
+      "AIGU",
+      "Registre élevé"
+    ],
+    [
+      "TEMPO",
+      "Vitesse d'un morceau"
+    ],
+    [
+      "ACCORD",
+      "Notes jouées ensemble"
+    ],
+    [
+      "NOTE",
+      "Son de hauteur déterminée"
+    ],
+    [
+      "MIXAGE",
+      "Équilibrage des pistes"
+    ],
+    [
+      "MASTER",
+      "Sortie générale"
+    ],
+    [
+      "DELAY",
+      "Effet de retard"
+    ],
+    [
+      "CHORUS",
+      "Effet d'épaississement"
+    ],
+    [
+      "PAN",
+      "Position stéréo"
+    ],
+    [
+      "FM",
+      "Modulation de fréquence"
+    ],
+    [
+      "AM",
+      "Modulation d'amplitude"
+    ],
+    [
+      "LFO",
+      "Oscillateur basse fréquence"
+    ],
+    [
+      "VCO",
+      "Oscillateur commandé en tension"
+    ],
+    [
+      "VCF",
+      "Filtre commandé en tension"
+    ],
+    [
+      "VCA",
+      "Amplificateur commandé en tension"
+    ],
+    [
+      "MIDI",
+      "Protocole musical numérique"
+    ],
+    [
+      "ADSR",
+      "Attaque déclin maintien relâchement"
+    ],
+    [
+      "DAW",
+      "Station audio numérique"
+    ],
+    [
+      "VST",
+      "Format d'instrument ou effet logiciel"
+    ],
+    [
+      "BPM",
+      "Battements par minute"
+    ],
+    [
+      "SPECTROGRAMME",
+      "Représentation temps-fréquence"
+    ],
+    [
+      "ANALYSEUR",
+      "Instrument de mesure du signal"
+    ],
+    [
+      "DYNAMIQUE",
+      "Écart entre niveaux sonores"
+    ],
+    [
+      "SOUSTRACTIVE",
+      "Synthèse par filtrage d'un signal riche"
+    ],
+    [
+      "ADDITIVE",
+      "Synthèse par somme de sinusoïdes"
+    ],
+    [
+      "GRANULAIRE",
+      "Synthèse par fragments brefs"
+    ],
+    [
+      "WAVETABLE",
+      "Table de formes d'onde"
+    ],
+    [
+      "FORMANT",
+      "Zone de résonance d'un spectre"
+    ],
+    [
+      "CLIPPING",
+      "Écrêtage d'un signal"
+    ],
+    [
+      "LIMITEUR",
+      "Empêche un niveau de dépasser un seuil"
+    ],
+    [
+      "GATE",
+      "Coupe le signal sous un seuil"
+    ],
+    [
+      "SIDECHAIN",
+      "Signal de commande externe"
+    ],
+    [
+      "BITCRUSHER",
+      "Réduit la résolution numérique"
+    ],
+    [
+      "FLANGER",
+      "Effet de retard modulé très court"
+    ],
+    [
+      "PHASER",
+      "Effet de déphasage variable"
+    ],
+    [
+      "GLIDE",
+      "Transition continue entre notes"
+    ],
+    [
+      "UNISON",
+      "Voix jouant la même note"
+    ],
+    [
+      "DETUNE",
+      "Désaccordage de voix"
+    ],
+    [
+      "MUTE",
+      "Coupe une piste"
+    ],
+    [
+      "SOLO",
+      "Isole une piste"
+    ],
+    [
+      "GAIN",
+      "Facteur d'amplification"
+    ],
+    [
+      "MIX",
+      "Mélange"
+    ],
+    [
+      "DRY",
+      "Signal non traité"
+    ],
+    [
+      "WET",
+      "Signal traité"
+    ],
+    [
+      "FFT",
+      "Transformée de Fourier rapide"
+    ],
+    [
+      "MPE",
+      "Expression polyphonique MIDI"
+    ],
+    [
+      "CV",
+      "Tension de commande"
+    ]
+  ]
+}

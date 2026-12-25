@@ -1,0 +1,311 @@
+{
+  "group": "Transports",
+  "id": "trains",
+  "label": "Trains et chemins de fer",
+  "rows": [
+    [
+      "FERROVIAIRE",
+      "Relatif au chemin de fer"
+    ],
+    [
+      "LOCOMOTIVE",
+      "Véhicule tracteur de wagons"
+    ],
+    [
+      "AUTOMOTRICE",
+      "Rame à motorisation intégrée"
+    ],
+    [
+      "ELECTRIFICATION",
+      "Équipement pour traction électrique"
+    ],
+    [
+      "SIGNALISATION",
+      "Ensemble des signaux du réseau"
+    ],
+    [
+      "CATENAIRE",
+      "Ligne électrique aérienne"
+    ],
+    [
+      "PANTOGRAPHE",
+      "Capteur de courant sur la toiture"
+    ],
+    [
+      "AIGUILLAGE",
+      "Dispositif changeant de voie"
+    ],
+    [
+      "INTERCITES",
+      "Trains nationaux hors TGV"
+    ],
+    [
+      "TRAVERSE",
+      "Pièce soutenant les rails"
+    ],
+    [
+      "BALLAST",
+      "Lit de pierres sous la voie"
+    ],
+    [
+      "ESSIEU",
+      "Axe portant des roues"
+    ],
+    [
+      "TRAMWAY",
+      "Train urbain"
+    ],
+    [
+      "FUNICULAIRE",
+      "Transport sur pente à câble"
+    ],
+    [
+      "FRET",
+      "Transport de marchandises"
+    ],
+    [
+      "WAGON",
+      "Véhicule ferroviaire de fret"
+    ],
+    [
+      "VOITURE",
+      "Véhicule ferroviaire de voyageurs"
+    ],
+    [
+      "BOGIE",
+      "Chariot situé sous la caisse"
+    ],
+    [
+      "GARE",
+      "Lieu d'arrêt des trains"
+    ],
+    [
+      "QUAI",
+      "Bord où montent les voyageurs"
+    ],
+    [
+      "RAIL",
+      "Profilé guidant les roues"
+    ],
+    [
+      "VOIE",
+      "Deux rails parallèles"
+    ],
+    [
+      "RAME",
+      "Ensemble de véhicules"
+    ],
+    [
+      "METRO",
+      "Transport urbain souvent souterrain"
+    ],
+    [
+      "TRAIN",
+      "Convoi ferroviaire"
+    ],
+    [
+      "TER",
+      "Transport express régional"
+    ],
+    [
+      "TGV",
+      "Train à grande vitesse"
+    ],
+    [
+      "SNCF",
+      "Entreprise ferroviaire française"
+    ],
+    [
+      "RER",
+      "Réseau express régional"
+    ],
+    [
+      "LGV",
+      "Ligne à grande vitesse"
+    ],
+    [
+      "HALTE",
+      "Petit arrêt ferroviaire"
+    ],
+    [
+      "DEPOT",
+      "Lieu d'entretien des rames"
+    ],
+    [
+      "FREIN",
+      "Dispositif de ralentissement"
+    ],
+    [
+      "TUNNEL",
+      "Passage souterrain"
+    ],
+    [
+      "VIADUC",
+      "Pont franchissant un obstacle"
+    ],
+    [
+      "SILLON",
+      "Créneau horaire d'un train"
+    ],
+    [
+      "BUTOIR",
+      "Arrêt mécanique en bout de voie"
+    ],
+    [
+      "CABINE",
+      "Poste de conduite"
+    ],
+    [
+      "DIESEL",
+      "Motorisation thermique"
+    ],
+    [
+      "VAPEUR",
+      "Ancienne énergie de traction"
+    ],
+    [
+      "TICKET",
+      "Titre de transport"
+    ],
+    [
+      "TRACTION",
+      "Action de tirer le convoi"
+    ],
+    [
+      "AR",
+      "Aller-retour, en abrégé"
+    ],
+    [
+      "PK",
+      "Point kilométrique"
+    ],
+    [
+      "PN",
+      "Passage à niveau"
+    ],
+    [
+      "VU",
+      "Voie unique"
+    ],
+    [
+      "DV",
+      "Double voie"
+    ],
+    [
+      "UM",
+      "Unité multiple de traction"
+    ],
+    [
+      "BB",
+      "Locomotive à deux bogies de deux essieux moteurs"
+    ],
+    [
+      "CC",
+      "Locomotive à deux bogies de trois essieux moteurs"
+    ],
+    [
+      "FER",
+      "Métal des rails"
+    ],
+    [
+      "AXE",
+      "Ligne de rotation"
+    ],
+    [
+      "FEU",
+      "Signal lumineux"
+    ],
+    [
+      "BUS",
+      "Transport routier collectif"
+    ],
+    [
+      "BOITE",
+      "Caisse ou boîtier de mécanisme"
+    ],
+    [
+      "PANTO",
+      "Pantographe, familièrement"
+    ],
+    [
+      "BIELLE",
+      "Relie deux pièces d'une machine"
+    ],
+    [
+      "PIVOT",
+      "Point d'articulation du bogie"
+    ],
+    [
+      "ATTELAGE",
+      "Joint deux véhicules ferroviaires"
+    ],
+    [
+      "ECLISSE",
+      "Pièce reliant deux rails"
+    ],
+    [
+      "TRAVERSEES",
+      "Passages d'un train"
+    ],
+    [
+      "GABARIT",
+      "Encombrement maximal autorisé"
+    ],
+    [
+      "RACCORD",
+      "Joint entre deux éléments"
+    ],
+    [
+      "HORAIRE",
+      "Heure prévue de départ"
+    ],
+    [
+      "DESSERTE",
+      "Service d'une localité"
+    ],
+    [
+      "EXPRESS",
+      "Train à arrêts limités"
+    ],
+    [
+      "OMNIBUS",
+      "Train desservant tous les arrêts"
+    ],
+    [
+      "DIRECT",
+      "Trajet sans correspondance"
+    ],
+    [
+      "CORAIL",
+      "Famille de voitures SNCF"
+    ],
+    [
+      "RATP",
+      "Régie des transports parisiens"
+    ],
+    [
+      "OUIGO",
+      "Marque de trains à bas coût"
+    ],
+    [
+      "IC",
+      "Intercity, abrégé"
+    ],
+    [
+      "GSMR",
+      "Radio numérique ferroviaire"
+    ],
+    [
+      "KVB",
+      "Contrôle de vitesse par balises"
+    ],
+    [
+      "ETCS",
+      "Contrôle européen des trains"
+    ],
+    [
+      "TIV",
+      "Tableau indicateur de vitesse"
+    ]
+  ]
+}

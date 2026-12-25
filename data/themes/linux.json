@@ -1,0 +1,295 @@
+{
+  "group": "Culture geek",
+  "id": "linux",
+  "label": "Linux et systèmes",
+  "rows": [
+    [
+      "SYSTEME",
+      "Ensemble de composants organisés"
+    ],
+    [
+      "KERNEL",
+      "Noyau du système"
+    ],
+    [
+      "DISTRIBUTION",
+      "Ensemble logiciel basé sur Linux"
+    ],
+    [
+      "VIRTUALISATION",
+      "Simulation de ressources informatiques"
+    ],
+    [
+      "CONTENEUR",
+      "Environnement isolé de processus"
+    ],
+    [
+      "ORDONNANCEUR",
+      "Répartit le temps processeur"
+    ],
+    [
+      "PROCESSUS",
+      "Programme en exécution"
+    ],
+    [
+      "PERIPHERIQUE",
+      "Matériel connecté"
+    ],
+    [
+      "TERMINAL",
+      "Interface textuelle pour commandes"
+    ],
+    [
+      "CONSOLE",
+      "Interface textuelle"
+    ],
+    [
+      "FICHIER",
+      "Ensemble de données nommé"
+    ],
+    [
+      "REPERTOIRE",
+      "Conteneur de fichiers"
+    ],
+    [
+      "PERMISSION",
+      "Droit d'accès"
+    ],
+    [
+      "UTILISATEUR",
+      "Compte du système"
+    ],
+    [
+      "ADMINISTRATEUR",
+      "Responsable des accès"
+    ],
+    [
+      "MEMOIRE",
+      "Espace de stockage de données"
+    ],
+    [
+      "SWAP",
+      "Mémoire d'échange"
+    ],
+    [
+      "INODE",
+      "Structure de métadonnées de fichier"
+    ],
+    [
+      "SYSTEMD",
+      "Gestionnaire de services Linux"
+    ],
+    [
+      "DOCKER",
+      "Plateforme de conteneurs"
+    ],
+    [
+      "DEBIAN",
+      "Distribution communautaire"
+    ],
+    [
+      "FEDORA",
+      "Distribution Linux à cycle court"
+    ],
+    [
+      "UBUNTU",
+      "Distribution dérivée de Debian"
+    ],
+    [
+      "ARCH",
+      "Distribution à mises à jour continues"
+    ],
+    [
+      "LINUX",
+      "Noyau initié par Linus Torvalds"
+    ],
+    [
+      "UNIX",
+      "Famille de systèmes historiques"
+    ],
+    [
+      "BASH",
+      "Shell Bourne Again"
+    ],
+    [
+      "ZSH",
+      "Shell Z alternatif à Bash"
+    ],
+    [
+      "SHELL",
+      "Interpréteur de commandes"
+    ],
+    [
+      "ROOT",
+      "Compte administrateur historique"
+    ],
+    [
+      "SUDO",
+      "Commande d'élévation de privilèges"
+    ],
+    [
+      "GREP",
+      "Recherche de motifs dans du texte"
+    ],
+    [
+      "SED",
+      "Éditeur de flux"
+    ],
+    [
+      "AWK",
+      "Langage de traitement textuel"
+    ],
+    [
+      "CHMOD",
+      "Modifie les droits d'accès"
+    ],
+    [
+      "MOUNT",
+      "Monte un système de fichiers"
+    ],
+    [
+      "KILL",
+      "Envoie un signal au processus"
+    ],
+    [
+      "CPU",
+      "Processeur central"
+    ],
+    [
+      "RAM",
+      "Mémoire vive"
+    ],
+    [
+      "SSD",
+      "Stockage à mémoire flash"
+    ],
+    [
+      "PID",
+      "Identifiant de processus"
+    ],
+    [
+      "UID",
+      "Identifiant utilisateur"
+    ],
+    [
+      "SSH",
+      "Connexion distante sécurisée"
+    ],
+    [
+      "LS",
+      "Liste le contenu d'un dossier"
+    ],
+    [
+      "CD",
+      "Change de dossier"
+    ],
+    [
+      "FORK",
+      "Crée un processus fils"
+    ],
+    [
+      "EXEC",
+      "Remplace un programme par un autre"
+    ],
+    [
+      "PIPE",
+      "Canal de communication entre processus"
+    ],
+    [
+      "DAEMON",
+      "Processus en arrière-plan"
+    ],
+    [
+      "SERVICE",
+      "Programme géré par le système"
+    ],
+    [
+      "SIGNAL",
+      "Notification envoyée à un processus"
+    ],
+    [
+      "SOCKET",
+      "Interface de communication"
+    ],
+    [
+      "SYMLINK",
+      "Lien symbolique"
+    ],
+    [
+      "JOURNAL",
+      "Fichier d'événements"
+    ],
+    [
+      "LOG",
+      "Journal, en anglais"
+    ],
+    [
+      "PATH",
+      "Variable de recherche des commandes"
+    ],
+    [
+      "HOME",
+      "Répertoire personnel"
+    ],
+    [
+      "TTY",
+      "Terminal textuel"
+    ],
+    [
+      "PS",
+      "Liste les processus"
+    ],
+    [
+      "TOP",
+      "Surveille les processus en direct"
+    ],
+    [
+      "CAT",
+      "Concatène et affiche des fichiers"
+    ],
+    [
+      "ECHO",
+      "Affiche une chaîne"
+    ],
+    [
+      "MKDIR",
+      "Crée un répertoire"
+    ],
+    [
+      "RMDIR",
+      "Supprime un répertoire vide"
+    ],
+    [
+      "MV",
+      "Déplace ou renomme"
+    ],
+    [
+      "CP",
+      "Copie"
+    ],
+    [
+      "RM",
+      "Supprime des fichiers"
+    ],
+    [
+      "PWD",
+      "Affiche le répertoire courant"
+    ],
+    [
+      "TAR",
+      "Archive des fichiers"
+    ],
+    [
+      "ZIP",
+      "Format d'archive compressée"
+    ],
+    [
+      "VIM",
+      "Éditeur modal"
+    ],
+    [
+      "NANO",
+      "Éditeur de terminal"
+    ]
+  ]
+}

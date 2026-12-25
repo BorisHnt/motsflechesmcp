@@ -1,0 +1,247 @@
+{
+  "group": "Culture geek",
+  "id": "sciencefiction",
+  "label": "Science-fiction",
+  "rows": [
+    [
+      "SCIENCEFICTION",
+      "Fiction spéculant sur sciences et futur"
+    ],
+    [
+      "ANTICIPATION",
+      "Récit imaginant l'avenir"
+    ],
+    [
+      "INTELLIGENCE",
+      "Faculté de comprendre"
+    ],
+    [
+      "TELEPORTATION",
+      "Transfert instantané fictif"
+    ],
+    [
+      "TERRAFORMATION",
+      "Transformation d'une planète en milieu habitable"
+    ],
+    [
+      "HYPERESPACE",
+      "Espace fictif au-delà du nôtre"
+    ],
+    [
+      "EXTRATERRESTRE",
+      "Être originaire d'un autre monde"
+    ],
+    [
+      "TRANSHUMANISME",
+      "Courant visant à augmenter les capacités humaines"
+    ],
+    [
+      "CYBERPUNK",
+      "Genre mêlant haute technologie et marginalité"
+    ],
+    [
+      "STEAMPUNK",
+      "Genre rétrofuturiste à vapeur"
+    ],
+    [
+      "DYSTOPIE",
+      "Société fictive oppressante"
+    ],
+    [
+      "UTOPIE",
+      "Société idéale imaginée"
+    ],
+    [
+      "COLONISATION",
+      "Installation sur un nouveau territoire"
+    ],
+    [
+      "CRYOGENIE",
+      "Technique des très basses températures"
+    ],
+    [
+      "HOLOGRAMME",
+      "Image produite par holographie"
+    ],
+    [
+      "ANDROIDE",
+      "Robot d'apparence humaine"
+    ],
+    [
+      "CYBORG",
+      "Organisme doté de parties artificielles"
+    ],
+    [
+      "VAISSEAU",
+      "Engin spatial"
+    ],
+    [
+      "PORTAIL",
+      "Passage entre deux mondes"
+    ],
+    [
+      "DIMENSION",
+      "Direction ou univers alternatif en fiction"
+    ],
+    [
+      "PARADOXE",
+      "Situation contradictoire"
+    ],
+    [
+      "MUTATION",
+      "Modification génétique"
+    ],
+    [
+      "CLONE",
+      "Copie génétique"
+    ],
+    [
+      "LASER",
+      "Faisceau lumineux cohérent"
+    ],
+    [
+      "ALIEN",
+      "Être extraterrestre, en anglais"
+    ],
+    [
+      "UFO",
+      "OVNI en anglais"
+    ],
+    [
+      "OVNI",
+      "Objet volant non identifié"
+    ],
+    [
+      "ROBOT",
+      "Machine programmable"
+    ],
+    [
+      "DRONE",
+      "Engin autonome ou télépiloté"
+    ],
+    [
+      "IA",
+      "Intelligence artificielle"
+    ],
+    [
+      "MONDE",
+      "Univers ou planète"
+    ],
+    [
+      "FUTUR",
+      "Temps à venir"
+    ],
+    [
+      "TEMPS",
+      "Dimension des événements"
+    ],
+    [
+      "ESPACE",
+      "Étendue entre les astres"
+    ],
+    [
+      "LUNE",
+      "Satellite naturel"
+    ],
+    [
+      "MARS",
+      "Planète rouge"
+    ],
+    [
+      "SOLEIL",
+      "Étoile de notre système"
+    ],
+    [
+      "ORBITE",
+      "Trajectoire autour d'un corps"
+    ],
+    [
+      "SF",
+      "Science-fiction, en abrégé"
+    ],
+    [
+      "ROBOTISATION",
+      "Remplacement de tâches par des robots"
+    ],
+    [
+      "UCHRONIE",
+      "Fiction modifiant le cours de l'histoire"
+    ],
+    [
+      "RETROFUTURISME",
+      "Vision ancienne d'un futur imaginaire"
+    ],
+    [
+      "PARALLELE",
+      "Relatif à un autre univers fictif"
+    ],
+    [
+      "INTERSTELLAIRE",
+      "Situé entre les étoiles"
+    ],
+    [
+      "INTERPLANETAIRE",
+      "Entre deux planètes"
+    ],
+    [
+      "HOLOGRAPHIE",
+      "Technique d'enregistrement d'une image en volume"
+    ],
+    [
+      "EXOPLANETE",
+      "Planète orbitant une autre étoile"
+    ],
+    [
+      "STASE",
+      "État fictif de suspension vitale"
+    ],
+    [
+      "HIBERNATION",
+      "Sommeil prolongé"
+    ],
+    [
+      "DROIDE",
+      "Robot humanoïde de fiction"
+    ],
+    [
+      "SONDE",
+      "Engin d'exploration"
+    ],
+    [
+      "BASE",
+      "Installation d'exploration"
+    ],
+    [
+      "COLONIE",
+      "Établissement sur un territoire"
+    ],
+    [
+      "REPLICANT",
+      "Humanoïde artificiel de fiction"
+    ],
+    [
+      "NANO",
+      "Préfixe d'un milliardième"
+    ],
+    [
+      "CYBER",
+      "Préfixe relatif aux technologies numériques"
+    ],
+    [
+      "UNIVERS",
+      "Ensemble du cosmos"
+    ],
+    [
+      "ASTRE",
+      "Corps du ciel"
+    ],
+    [
+      "VIDE",
+      "Absence presque totale de matière"
+    ],
+    [
+      "SAS",
+      "Compartiment étanche de transition"
+    ]
+  ]
+}

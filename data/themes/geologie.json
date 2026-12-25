@@ -1,0 +1,271 @@
+{
+  "group": "Sciences et nature",
+  "id": "geologie",
+  "label": "Volcans et géologie",
+  "rows": [
+    [
+      "TECTONIQUE",
+      "Étude des mouvements de l'écorce"
+    ],
+    [
+      "STRATIGRAPHIE",
+      "Étude des couches géologiques"
+    ],
+    [
+      "SEDIMENTATION",
+      "Dépôt de particules"
+    ],
+    [
+      "VOLCANOLOGIE",
+      "Étude des volcans"
+    ],
+    [
+      "SISMOLOGIE",
+      "Étude des séismes"
+    ],
+    [
+      "METAMORPHISME",
+      "Transformation d'une roche"
+    ],
+    [
+      "LITHOSPHERE",
+      "Enveloppe rigide de la Terre"
+    ],
+    [
+      "ASTHENOSPHERE",
+      "Partie ductile du manteau"
+    ],
+    [
+      "SUBDUCTION",
+      "Enfoncement d'une plaque"
+    ],
+    [
+      "ERUPTION",
+      "Sortie de magma ou de gaz"
+    ],
+    [
+      "MAGMATIQUE",
+      "Relatif au magma"
+    ],
+    [
+      "PYROCLASTIQUE",
+      "Relatif aux projections volcaniques"
+    ],
+    [
+      "SISMOGRAPHE",
+      "Appareil enregistrant les secousses"
+    ],
+    [
+      "EPICENTRE",
+      "Point de surface au-dessus du foyer"
+    ],
+    [
+      "CALDEIRA",
+      "Grande dépression volcanique"
+    ],
+    [
+      "CRATERE",
+      "Ouverture d'un volcan"
+    ],
+    [
+      "CENDRES",
+      "Fines projections volcaniques"
+    ],
+    [
+      "BASALTE",
+      "Roche volcanique sombre"
+    ],
+    [
+      "GRANITE",
+      "Roche à grains visibles"
+    ],
+    [
+      "OBSIDIENNE",
+      "Verre volcanique naturel"
+    ],
+    [
+      "PONCE",
+      "Roche volcanique poreuse"
+    ],
+    [
+      "CALCAIRE",
+      "Roche riche en carbonate"
+    ],
+    [
+      "MARBRE",
+      "Calcaire métamorphisé"
+    ],
+    [
+      "QUARTZ",
+      "Minéral de silice"
+    ],
+    [
+      "MICA",
+      "Minéral en feuillets"
+    ],
+    [
+      "FELDSPATH",
+      "Minéral fréquent du granite"
+    ],
+    [
+      "FOSSILE",
+      "Trace conservée d'un être vivant"
+    ],
+    [
+      "STRATE",
+      "Couche de terrain"
+    ],
+    [
+      "FAILLE",
+      "Fracture avec déplacement"
+    ],
+    [
+      "PLAQUE",
+      "Fragment de lithosphère"
+    ],
+    [
+      "NOYAU",
+      "Partie centrale de la Terre"
+    ],
+    [
+      "MANTEAU",
+      "Couche sous la croûte"
+    ],
+    [
+      "CROUTE",
+      "Enveloppe superficielle solide"
+    ],
+    [
+      "MAGMA",
+      "Roche fondue en profondeur"
+    ],
+    [
+      "LAVE",
+      "Magma parvenu à l'air libre"
+    ],
+    [
+      "ETNA",
+      "Volcan sicilien"
+    ],
+    [
+      "VESUVE",
+      "Volcan proche de Naples"
+    ],
+    [
+      "FUJI",
+      "Volcan japonais"
+    ],
+    [
+      "RIFT",
+      "Zone d'écartement tectonique"
+    ],
+    [
+      "SOL",
+      "Couche superficielle terrestre"
+    ],
+    [
+      "ROC",
+      "Masse de roche"
+    ],
+    [
+      "OR",
+      "Métal précieux"
+    ],
+    [
+      "FER",
+      "Métal ferromagnétique"
+    ],
+    [
+      "GEOMORPHOLOGIE",
+      "Étude des formes du relief"
+    ],
+    [
+      "PALEONTOLOGIE",
+      "Étude des organismes fossiles"
+    ],
+    [
+      "PETROLOGIE",
+      "Étude de l'origine des roches"
+    ],
+    [
+      "MINERALOGIE",
+      "Étude des minéraux"
+    ],
+    [
+      "OROGENESE",
+      "Formation des chaînes de montagnes"
+    ],
+    [
+      "ISOSTASIE",
+      "Équilibre vertical de la lithosphère"
+    ],
+    [
+      "FUMEROLLE",
+      "Émission de gaz volcanique"
+    ],
+    [
+      "GEYSER",
+      "Jet intermittent d'eau chaude"
+    ],
+    [
+      "LAHAR",
+      "Coulée boueuse volcanique"
+    ],
+    [
+      "TUF",
+      "Roche de projections consolidées"
+    ],
+    [
+      "SCHISTE",
+      "Roche se débitant en feuillets"
+    ],
+    [
+      "GNEISS",
+      "Roche métamorphique rubanée"
+    ],
+    [
+      "GRES",
+      "Roche formée de grains cimentés"
+    ],
+    [
+      "SILEX",
+      "Roche siliceuse dure"
+    ],
+    [
+      "ARGILE",
+      "Sédiment à grains fins"
+    ],
+    [
+      "SABLE",
+      "Sédiment granulaire"
+    ],
+    [
+      "LIMON",
+      "Sédiment de taille intermédiaire"
+    ],
+    [
+      "MINE",
+      "Lieu d'extraction"
+    ],
+    [
+      "FILON",
+      "Corps minéral dans une fracture"
+    ],
+    [
+      "GEMME",
+      "Pierre précieuse ou fine"
+    ],
+    [
+      "ZINC",
+      "Métal souvent extrait de minerais"
+    ],
+    [
+      "CUIVRE",
+      "Métal rougeâtre"
+    ],
+    [
+      "SOUFRE",
+      "Élément jaune fréquent près des volcans"
+    ]
+  ]
+}

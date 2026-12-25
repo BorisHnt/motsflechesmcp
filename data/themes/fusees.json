@@ -1,0 +1,279 @@
+{
+  "group": "Sciences et nature",
+  "id": "fusees",
+  "label": "Fusées et astronautique",
+  "rows": [
+    [
+      "ASTRONAUTIQUE",
+      "Navigation dans l'espace"
+    ],
+    [
+      "SPATIONAUTE",
+      "Voyageur de l'espace"
+    ],
+    [
+      "COSMONAUTE",
+      "Astronaute russe"
+    ],
+    [
+      "ASTRONAUTE",
+      "Membre d'un équipage spatial"
+    ],
+    [
+      "PROPERGOL",
+      "Substance servant à la propulsion"
+    ],
+    [
+      "PROPULSION",
+      "Action de faire avancer un engin"
+    ],
+    [
+      "DECOLLAGE",
+      "Départ du sol"
+    ],
+    [
+      "MISEENORBITE",
+      "Placement autour d'un astre"
+    ],
+    [
+      "TRAJECTOIRE",
+      "Chemin suivi par un mobile"
+    ],
+    [
+      "TELEMETRIE",
+      "Mesure transmise à distance"
+    ],
+    [
+      "TELECOMMANDE",
+      "Pilotage à distance"
+    ],
+    [
+      "SATELLITE",
+      "Objet en orbite"
+    ],
+    [
+      "COMBINAISON",
+      "Vêtement de sortie spatiale"
+    ],
+    [
+      "PARACHUTE",
+      "Frein textile pour la descente"
+    ],
+    [
+      "PRESSURISER",
+      "Mettre sous pression"
+    ],
+    [
+      "RENDEZVOUS",
+      "Rencontre de deux engins en orbite"
+    ],
+    [
+      "ISS",
+      "Station spatiale internationale"
+    ],
+    [
+      "NASA",
+      "Agence spatiale américaine"
+    ],
+    [
+      "ESA",
+      "Agence spatiale européenne"
+    ],
+    [
+      "CNES",
+      "Agence spatiale française"
+    ],
+    [
+      "ARIANE",
+      "Famille de lanceurs européens"
+    ],
+    [
+      "SOYOUZ",
+      "Famille de vaisseaux russes"
+    ],
+    [
+      "APOLLO",
+      "Programme lunaire américain"
+    ],
+    [
+      "MERCURY",
+      "Premier programme habité américain"
+    ],
+    [
+      "GEMINI",
+      "Programme américain à deux places"
+    ],
+    [
+      "SPACEX",
+      "Entreprise de lanceurs américaine"
+    ],
+    [
+      "FALCON",
+      "Famille de fusées de SpaceX"
+    ],
+    [
+      "ORION",
+      "Capsule du programme Artemis"
+    ],
+    [
+      "ARTEMIS",
+      "Programme lunaire contemporain"
+    ],
+    [
+      "TUYERE",
+      "Canal de sortie des gaz"
+    ],
+    [
+      "CAPSULE",
+      "Habitacle de rentrée"
+    ],
+    [
+      "LANCEUR",
+      "Engin de mise en orbite"
+    ],
+    [
+      "ETAGE",
+      "Partie largable d'une fusée"
+    ],
+    [
+      "COIFFE",
+      "Protection de la charge utile"
+    ],
+    [
+      "RAMPE",
+      "Support de lancement"
+    ],
+    [
+      "POUSSEE",
+      "Force produite par le moteur"
+    ],
+    [
+      "FUSEE",
+      "Engin propulsé par réaction"
+    ],
+    [
+      "ORBITE",
+      "Chemin autour d'un astre"
+    ],
+    [
+      "SAS",
+      "Compartiment de transition étanche"
+    ],
+    [
+      "SOL",
+      "Lieu de départ du lanceur"
+    ],
+    [
+      "TIR",
+      "Lancement"
+    ],
+    [
+      "MIR",
+      "Ancienne station spatiale russe"
+    ],
+    [
+      "OXYGENE",
+      "Gaz comburant"
+    ],
+    [
+      "HYDROGENE",
+      "Combustible léger"
+    ],
+    [
+      "AERODYNAMIQUE",
+      "Étude des écoulements autour d'un engin"
+    ],
+    [
+      "ASTROPORT",
+      "Lieu de départ spatial en fiction"
+    ],
+    [
+      "EXTRAVEHICULAIRE",
+      "Qui se déroule hors du vaisseau"
+    ],
+    [
+      "COSMODROME",
+      "Base de lancements spatiaux"
+    ],
+    [
+      "RENTREE",
+      "Retour dans l'atmosphère"
+    ],
+    [
+      "MICROGRAVITE",
+      "Pesanteur apparente très faible"
+    ],
+    [
+      "INERTIE",
+      "Tendance à conserver son mouvement"
+    ],
+    [
+      "GYROSCOPE",
+      "Mesure les variations d'orientation"
+    ],
+    [
+      "VERNIER",
+      "Petit propulseur de correction"
+    ],
+    [
+      "TELEMETRE",
+      "Instrument de mesure à distance"
+    ],
+    [
+      "MODULE",
+      "Élément autonome d'un vaisseau"
+    ],
+    [
+      "SONDE",
+      "Engin exploratoire non habité"
+    ],
+    [
+      "ERGOL",
+      "Constituant d'un propergol"
+    ],
+    [
+      "GIMBAL",
+      "Support orientable en anglais"
+    ],
+    [
+      "KOUROU",
+      "Ville proche du centre spatial guyanais"
+    ],
+    [
+      "BAIKONOUR",
+      "Cosmodrome du Kazakhstan"
+    ],
+    [
+      "BUZZ",
+      "Prénom de l'astronaute Aldrin"
+    ],
+    [
+      "NEIL",
+      "Prénom de l'astronaute Armstrong"
+    ],
+    [
+      "AMARRAGE",
+      "Jonction mécanique de deux vaisseaux"
+    ],
+    [
+      "RCS",
+      "Système de contrôle par réaction"
+    ],
+    [
+      "GNC",
+      "Guidage navigation contrôle"
+    ],
+    [
+      "LEO",
+      "Orbite terrestre basse en anglais"
+    ],
+    [
+      "GEO",
+      "Orbite géostationnaire en abrégé"
+    ],
+    [
+      "LUNE",
+      "Destination du programme Apollo"
+    ]
+  ]
+}

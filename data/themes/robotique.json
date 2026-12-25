@@ -1,0 +1,279 @@
+{
+  "group": "Culture geek",
+  "id": "robotique",
+  "label": "Robotique et intelligence artificielle",
+  "rows": [
+    [
+      "INTELLIGENCEARTIFICIELLE",
+      "Techniques simulant des tâches cognitives"
+    ],
+    [
+      "APPRENTISSAGE",
+      "Acquisition de capacités par données"
+    ],
+    [
+      "RESEAUNEURONAL",
+      "Modèle composé de neurones artificiels"
+    ],
+    [
+      "RECONNAISSANCE",
+      "Identification de formes ou signaux"
+    ],
+    [
+      "AUTOMATISATION",
+      "Exécution de tâches sans intervention répétée"
+    ],
+    [
+      "ROBOTIQUE",
+      "Conception et commande des robots"
+    ],
+    [
+      "ASSERVISSEMENT",
+      "Commande avec retour de mesure"
+    ],
+    [
+      "CINEMATIQUE",
+      "Étude du mouvement sans les forces"
+    ],
+    [
+      "ACTIONNEUR",
+      "Convertit une commande en action"
+    ],
+    [
+      "SERVOMOTEUR",
+      "Moteur à commande de position"
+    ],
+    [
+      "ACCELEROMETRE",
+      "Capteur d'accélération"
+    ],
+    [
+      "GYROSCOPE",
+      "Mesure les rotations"
+    ],
+    [
+      "MICROCONTROLEUR",
+      "Calculateur intégré"
+    ],
+    [
+      "ALGORITHME",
+      "Procédure de résolution"
+    ],
+    [
+      "CAPTEUR",
+      "Transforme une grandeur en mesure"
+    ],
+    [
+      "MOTEUR",
+      "Produit un mouvement"
+    ],
+    [
+      "DRONE",
+      "Engin sans pilote à bord"
+    ],
+    [
+      "ROBOT",
+      "Machine programmable"
+    ],
+    [
+      "ANDROIDE",
+      "Robot d'apparence humaine"
+    ],
+    [
+      "AUTOMATE",
+      "Machine exécutant des opérations"
+    ],
+    [
+      "VISION",
+      "Perception optique"
+    ],
+    [
+      "CAMERA",
+      "Capteur d'images"
+    ],
+    [
+      "LIDAR",
+      "Mesure de distance par laser"
+    ],
+    [
+      "RADAR",
+      "Détection par ondes radio"
+    ],
+    [
+      "SONAR",
+      "Détection acoustique"
+    ],
+    [
+      "PINCE",
+      "Organe de préhension"
+    ],
+    [
+      "AXE",
+      "Ligne de rotation"
+    ],
+    [
+      "BRAS",
+      "Membre articulé du robot"
+    ],
+    [
+      "ROUE",
+      "Organe roulant"
+    ],
+    [
+      "MODELE",
+      "Représentation d'un système"
+    ],
+    [
+      "DONNEES",
+      "Informations traitées"
+    ],
+    [
+      "TOKEN",
+      "Unité de texte traitée"
+    ],
+    [
+      "NEURONE",
+      "Unité élémentaire d'un réseau"
+    ],
+    [
+      "PROMPT",
+      "Instruction donnée à un modèle"
+    ],
+    [
+      "IA",
+      "Intelligence artificielle"
+    ],
+    [
+      "ML",
+      "Apprentissage automatique en anglais"
+    ],
+    [
+      "LLM",
+      "Grand modèle de langage"
+    ],
+    [
+      "GPU",
+      "Processeur graphique"
+    ],
+    [
+      "CPU",
+      "Processeur central"
+    ],
+    [
+      "RAM",
+      "Mémoire vive"
+    ],
+    [
+      "API",
+      "Interface de programmation"
+    ],
+    [
+      "ROS",
+      "Robot Operating System"
+    ],
+    [
+      "PID",
+      "Régulateur proportionnel intégral dérivé"
+    ],
+    [
+      "ODOMETRIE",
+      "Estimation du déplacement à partir de mesures"
+    ],
+    [
+      "LOCALISATION",
+      "Estimation d'une position"
+    ],
+    [
+      "CARTOGRAPHIE",
+      "Construction d'une carte"
+    ],
+    [
+      "PLANIFICATION",
+      "Calcul d'une suite d'actions"
+    ],
+    [
+      "PERCEPTION",
+      "Interprétation des mesures"
+    ],
+    [
+      "INFERENCE",
+      "Calcul d'une sortie par un modèle"
+    ],
+    [
+      "ENTRAINEMENT",
+      "Ajustement des paramètres d'un modèle"
+    ],
+    [
+      "VALIDATION",
+      "Vérification des performances"
+    ],
+    [
+      "CLASSIFICATION",
+      "Affectation à une catégorie"
+    ],
+    [
+      "REGRESSION",
+      "Prédiction d'une grandeur numérique"
+    ],
+    [
+      "OPTIMISATION",
+      "Recherche d'une meilleure solution"
+    ],
+    [
+      "GRADIENT",
+      "Direction de variation d'une fonction"
+    ],
+    [
+      "TRANSFORMER",
+      "Architecture à mécanismes d'attention"
+    ],
+    [
+      "ATTENTION",
+      "Mécanisme de pondération d'informations"
+    ],
+    [
+      "MATRICE",
+      "Tableau numérique"
+    ],
+    [
+      "TENSEUR",
+      "Tableau multidimensionnel"
+    ],
+    [
+      "POIDS",
+      "Paramètre ajustable d'un réseau"
+    ],
+    [
+      "BIAIS",
+      "Terme additionnel d'un neurone"
+    ],
+    [
+      "LOSS",
+      "Fonction de perte, en anglais"
+    ],
+    [
+      "CNN",
+      "Réseau neuronal convolutif"
+    ],
+    [
+      "RNN",
+      "Réseau neuronal récurrent"
+    ],
+    [
+      "SVM",
+      "Machine à vecteurs de support"
+    ],
+    [
+      "SLAM",
+      "Localisation et cartographie simultanées"
+    ],
+    [
+      "NLP",
+      "Traitement du langage naturel en anglais"
+    ],
+    [
+      "RL",
+      "Apprentissage par renforcement en anglais"
+    ]
+  ]
+}

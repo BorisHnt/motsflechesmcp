@@ -1,0 +1,391 @@
+{
+  "group": "Culture geek",
+  "id": "code",
+  "label": "Code et programmation",
+  "rows": [
+    [
+      "PROGRAMMATION",
+      "Écriture d'instructions informatiques"
+    ],
+    [
+      "ALGORITHME",
+      "Suite d'étapes pour résoudre un problème"
+    ],
+    [
+      "IMPLEMENTATION",
+      "Réalisation concrète d'une spécification"
+    ],
+    [
+      "COMPILATION",
+      "Transformation du code source"
+    ],
+    [
+      "REFACTORISATION",
+      "Réorganisation du code sans changer son effet"
+    ],
+    [
+      "RECURSIVITE",
+      "Fonction qui s'appelle elle-même"
+    ],
+    [
+      "ENCAPSULATION",
+      "Regroupement de données et méthodes"
+    ],
+    [
+      "POLYMORPHISME",
+      "Interface commune à plusieurs formes"
+    ],
+    [
+      "HERITAGE",
+      "Réutilisation d'une classe par extension"
+    ],
+    [
+      "INTERPRETEUR",
+      "Exécute le code sans compilation préalable"
+    ],
+    [
+      "DEBOGAGE",
+      "Recherche et correction de bugs"
+    ],
+    [
+      "FONCTION",
+      "Bloc réutilisable de code"
+    ],
+    [
+      "VARIABLE",
+      "Emplacement nommé de valeur"
+    ],
+    [
+      "CONSTANTE",
+      "Valeur qui ne change pas"
+    ],
+    [
+      "POINTEUR",
+      "Variable contenant une adresse"
+    ],
+    [
+      "TABLEAU",
+      "Collection indexée"
+    ],
+    [
+      "STRUCTURE",
+      "Regroupement de champs"
+    ],
+    [
+      "LISTE",
+      "Collection ordonnée"
+    ],
+    [
+      "BOUCLE",
+      "Répétition d'instructions"
+    ],
+    [
+      "CONDITION",
+      "Expression décidant d'une branche"
+    ],
+    [
+      "OPERATEUR",
+      "Symbole réalisant une opération"
+    ],
+    [
+      "CLASSE",
+      "Type définissant objets et méthodes"
+    ],
+    [
+      "OBJET",
+      "Instance d'une classe"
+    ],
+    [
+      "METHODE",
+      "Fonction associée à un objet"
+    ],
+    [
+      "MODULE",
+      "Unité de code réutilisable"
+    ],
+    [
+      "BIBLIOTHEQUE",
+      "Ensemble de composants réutilisables"
+    ],
+    [
+      "PYTHON",
+      "Langage créé par Guido van Rossum"
+    ],
+    [
+      "JAVASCRIPT",
+      "Langage très utilisé sur le Web"
+    ],
+    [
+      "RUST",
+      "Langage axé sur la sûreté mémoire"
+    ],
+    [
+      "JAVA",
+      "Langage à machine virtuelle"
+    ],
+    [
+      "LISP",
+      "Famille de langages à listes"
+    ],
+    [
+      "BASH",
+      "Shell et langage de scripts"
+    ],
+    [
+      "SQL",
+      "Langage de requêtes"
+    ],
+    [
+      "HTML",
+      "Langage de balisage du Web"
+    ],
+    [
+      "CSS",
+      "Feuilles de style"
+    ],
+    [
+      "API",
+      "Interface de programmation"
+    ],
+    [
+      "IDE",
+      "Environnement de développement"
+    ],
+    [
+      "GIT",
+      "Gestionnaire de versions"
+    ],
+    [
+      "BUG",
+      "Erreur logicielle"
+    ],
+    [
+      "TEST",
+      "Vérification d'un comportement"
+    ],
+    [
+      "NULL",
+      "Absence de référence"
+    ],
+    [
+      "TRUE",
+      "Vrai en anglais"
+    ],
+    [
+      "INT",
+      "Type entier"
+    ],
+    [
+      "CHAR",
+      "Type caractère"
+    ],
+    [
+      "VAR",
+      "Mot-clé de variable"
+    ],
+    [
+      "UI",
+      "Interface utilisateur"
+    ],
+    [
+      "UX",
+      "Expérience utilisateur"
+    ],
+    [
+      "CI",
+      "Intégration continue"
+    ],
+    [
+      "CD",
+      "Déploiement continu, en anglais"
+    ],
+    [
+      "IO",
+      "Entrée-sortie, en anglais"
+    ],
+    [
+      "OS",
+      "Système d’exploitation"
+    ],
+    [
+      "VM",
+      "Machine virtuelle"
+    ],
+    [
+      "RAM",
+      "Mémoire vive"
+    ],
+    [
+      "CPU",
+      "Processeur central"
+    ],
+    [
+      "EOF",
+      "Fin de fichier"
+    ],
+    [
+      "REPL",
+      "Boucle interactive de lecture et évaluation"
+    ],
+    [
+      "GCC",
+      "Collection de compilateurs GNU"
+    ],
+    [
+      "VIM",
+      "Éditeur de texte modal"
+    ],
+    [
+      "GDB",
+      "Débogueur GNU"
+    ],
+    [
+      "MAKE",
+      "Outil d’automatisation de compilation"
+    ],
+    [
+      "PILE",
+      "Collection dernier entré premier sorti"
+    ],
+    [
+      "TAS",
+      "Structure de données en arbre"
+    ],
+    [
+      "PUSH",
+      "Ajoute un élément à une pile"
+    ],
+    [
+      "POP",
+      "Retire un élément d’une pile"
+    ],
+    [
+      "CONCURRENCE",
+      "Exécution de tâches qui se chevauchent"
+    ],
+    [
+      "PARALLELISME",
+      "Exécution simultanée de tâches"
+    ],
+    [
+      "ALLOCATION",
+      "Réservation de mémoire"
+    ],
+    [
+      "DESALLOCATION",
+      "Libération de mémoire réservée"
+    ],
+    [
+      "SEGFAULT",
+      "Erreur d'accès mémoire interdite"
+    ],
+    [
+      "THREAD",
+      "Fil d'exécution"
+    ],
+    [
+      "MUTEX",
+      "Verrou d'exclusion mutuelle"
+    ],
+    [
+      "SEMAPHORE",
+      "Primitive de synchronisation"
+    ],
+    [
+      "DEADLOCK",
+      "Blocage mutuel"
+    ],
+    [
+      "RACE",
+      "Accès concurrent non coordonné, en anglais"
+    ],
+    [
+      "HEAP",
+      "Tas mémoire en anglais"
+    ],
+    [
+      "STACK",
+      "Pile mémoire en anglais"
+    ],
+    [
+      "QUEUE",
+      "File d'attente en anglais"
+    ],
+    [
+      "BUFFER",
+      "Zone mémoire temporaire"
+    ],
+    [
+      "CACHE",
+      "Mémoire d'accès rapide"
+    ],
+    [
+      "CAST",
+      "Conversion de type"
+    ],
+    [
+      "ENUM",
+      "Type énuméré"
+    ],
+    [
+      "BOOL",
+      "Type booléen"
+    ],
+    [
+      "FLOAT",
+      "Type à virgule flottante"
+    ],
+    [
+      "DOUBLE",
+      "Type flottant double précision"
+    ],
+    [
+      "LONG",
+      "Type entier long"
+    ],
+    [
+      "VOID",
+      "Absence de valeur retournée"
+    ],
+    [
+      "FOR",
+      "Mot-clé de boucle"
+    ],
+    [
+      "IF",
+      "Mot-clé de condition"
+    ],
+    [
+      "ELSE",
+      "Branche alternative"
+    ],
+    [
+      "WHILE",
+      "Boucle à condition"
+    ],
+    [
+      "BREAK",
+      "Sortie d'une boucle"
+    ],
+    [
+      "RETURN",
+      "Renvoie une valeur"
+    ],
+    [
+      "PRINTF",
+      "Fonction d'affichage formaté du C"
+    ],
+    [
+      "MALLOC",
+      "Fonction d'allocation mémoire du C"
+    ],
+    [
+      "FREE",
+      "Libère une allocation en C"
+    ],
+    [
+      "STRLEN",
+      "Longueur d'une chaîne en C"
+    ]
+  ]
+}
