@@ -1,5 +1,7 @@
-import {createPlayer} from './play.js';
+import {createPlayer} from './play.js?v=4.2';
+import {createGridView} from './grid-view.js?v=4.2';
 const $=s=>document.querySelector(s),data=$('#data'),grid=$('#grid'),status=$('#status');let show=false,lastGrid=null;
+const view=createGridView(grid);
 const play=createPlayer(grid,{bar:$('#play-bar'),status:$('#play-status'),checkButton:$('#play-check'),resetButton:$('#play-reset'),onChange:()=>saveGridSession()});
 // Load editable, versioned static corpora. An incomplete load is an explicit error.
 const json=async path=>{
@@ -72,7 +74,7 @@ $('#adult-toggle').onclick=()=>{
   }
   refreshAdultUI();savePreferences();
 };
-function clearDisplayed(){lastGrid=null;lastSignature=null;show=false;play.clearGrid();saveGridSession();grid.replaceChildren();$('#print-document').replaceChildren();$('#metrics').replaceChildren();$('#unplaced').textContent='';$('#solution').disabled=true;$('#print').disabled=true}
+function clearDisplayed(){lastGrid=null;lastSignature=null;show=false;play.clearGrid();saveGridSession();grid.replaceChildren();view.clear();$('#print-document').replaceChildren();$('#metrics').replaceChildren();$('#unplaced').textContent='';$('#solution').disabled=true;$('#print').disabled=true}
 themeSelect.addEventListener('change',()=>{refreshMixPanel();if(themeSelect.value==='mix'){mixChanged();return}const t=themes.find(t=>t.id===themeSelect.value);if(!t){savePreferences();return}data.value=t.rows.map(row=>row.map(csvCell).join(';')).join('\n');clearDisplayed();status.textContent=t.label+' · '+t.rows.length+' mots prêts à être placés.';savePreferences()});
 data.addEventListener('input',()=>{themeSelect.value='';lastSignature=null;savePreferences()});
 function parse(text){let sep=text.split('\n')[0].includes(';')?';':',';let rows=[],row=[],field='',q=false;for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(q&&text[i+1]==='"'){field+='"';i++}else q=!q}else if(c===sep&&!q){row.push(field);field=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(field);if(row.some(x=>x.trim()))rows.push(row);row=[];field=''}else field+=c}row.push(field);if(row.some(x=>x.trim()))rows.push(row);return rows}
@@ -124,7 +126,7 @@ function renderProgress(p){
     fragment.append(el);
   }
   for(const {item,anchor} of links){const first=nodes.get(item.start);if(first)first.append(makeArrow(item,anchor))}
-  grid.replaceChildren(fragment);fitClues();
+  grid.replaceChildren(fragment);view.preview();fitClues();
   $('#progress-label').textContent=(p.phase==='structure'?'Recherche de structures sans séparateurs':p.phase==='crossed'?'Recherche sans séparateurs':'Remplissage et optimisation')+' · '+p.count+' mots en place dans cet essai';
 }
 function generationControls(active){
@@ -132,7 +134,7 @@ function generationControls(active){
   for(const el of mixPanel.querySelectorAll('input,button'))el.disabled=active;
   $('#stop').hidden=!active;$('#progress-area').hidden=!active;
   $('#generate').textContent=active?'Recherche…':'Générer';
-  $('#solution').disabled=active||!lastGrid;$('#print').disabled=active||!lastGrid;play.setAvailable(!active&&!show);
+  $('#solution').disabled=active||!lastGrid;$('#print').disabled=active||!lastGrid;play.setAvailable(!active&&!show);view.setReady(!active&&!!lastGrid);
 }
 $('#stop').onclick=()=>stopCurrent?.();
 async function generateGrid({allowFiller=$('#fillers').checked,strictOnly=$('#strict-only').checked,budgetMs=Number($('#search-time').value)}={}){
@@ -165,7 +167,7 @@ async function generateGrid({allowFiller=$('#fillers').checked,strictOnly=$('#st
     if(lastGrid.repeated)status.textContent+=' · Aucune variante différente trouvée dans le temps imparti';
     return lastGrid;
   }catch(err){
-    if(previous){render(previous);setSolution(previousShow);if(strictOnly&&!previous.stats.strict)throw Error(err.message+' Ancienne grille conservée : elle peut comporter des séparateurs.')}else{grid.replaceChildren();$('#print-document').replaceChildren()}
+    if(previous){render(previous);setSolution(previousShow);if(strictOnly&&!previous.stats.strict)throw Error(err.message+' Ancienne grille conservée : elle peut comporter des séparateurs.')}else{grid.replaceChildren();view.clear();$('#print-document').replaceChildren()}
     throw err;
   }finally{clearInterval(clock);generating=false;generationControls(false);preparePrint()}
 }
@@ -236,6 +238,7 @@ function preparePrint(){
     copy.className='grid print-grid'+(correction?' solution':'');
     copy.style.setProperty('--rows',lastGrid.height);
     copy.style.removeProperty('--cell');
+    copy.style.removeProperty('transform');
     for(const node of copy.querySelectorAll('[tabindex],.active-clue,.active-word,.active-arrow')){
       node.removeAttribute('tabindex');node.classList.remove('active-clue','active-word','active-arrow');
     }
@@ -279,7 +282,7 @@ function render(g,restoredEntries){
     part.addEventListener('blur',()=>{focused=false;highlight()});
   }
   play.mount(g,nodes,links,restoredEntries);play.setAvailable(!generating);
-  fitClues();preparePrint();
+  fitClues();view.mount();preparePrint();
   $('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;
   const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s) · '+st.crossingCoverage+' % de lettres croisées'+(st.strict?' · grille intégralement croisée':' · grille partiellement croisée');
   const metrics=$('#metrics');metrics.replaceChildren();for(const [t,className] of [[g.placed.length+' mots',''],[st.theme+' du thème',''],[st.fillers+' de complément',''],[st.crossings+'/'+st.letters+' lettres croisées',st.uncrossed===0?'crossing-good':'crossing-warn'],[st.components+' ensemble(s)',st.components===1?'crossing-good':'crossing-warn'],[st.separationBars+' séparateur(s)',st.separationBars===0?'crossing-good':'crossing-warn'],[st.bentArrows+' flèches coudées',''],[st.doubleClues+' cases doubles',''],[st.restarts+' recherches','']]){const el=document.createElement('span');el.textContent=t;if(className)el.className=className;metrics.append(el)}

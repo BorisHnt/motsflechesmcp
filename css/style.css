@@ -87,3 +87,36 @@
 .grid:not(.solution) .entry-arrow.play-arrow{color:#176b84}
 .grid:not(.print-grid):not(.solution) .clue-part{cursor:pointer}
 @media print{.play-input,.play-bar{display:none!important}}
+
+/* Canvas navigation: one real grid, a scrollable surface sized to its visual scale. */
+#grid-panel{min-width:0}
+.grid-toolbar,.zoom-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px}
+.grid-toolbar{margin:18px auto 0}
+.grid-toolbar[hidden]{display:none}
+.grid-toolbar button{padding:8px 12px}
+.zoom-controls{flex-wrap:nowrap;gap:4px}
+#zoom-level{font-variant-numeric:tabular-nums;min-width:64px;color:#444}
+.navigation-hint{flex:1 0 100%;color:#666}
+#grid-viewport{position:relative;max-height:70vh;min-height:0;margin:20px auto;overscroll-behavior:contain}
+#grid-stage{position:relative;width:max-content;height:auto;min-width:0;margin:auto;overflow:hidden}
+#grid-stage #grid{margin:0;transform-origin:top left;flex:none}
+#grid-viewport.has-grid{border:1px solid #ddd;background:#f7f7f7;padding:12px;scrollbar-gutter:stable}
+#grid-viewport.panning,#grid-viewport.panning *{cursor:grabbing!important;user-select:none!important}
+#grid-panel.full-page{position:fixed;inset:0;z-index:1000;background:#fff;display:flex;flex-direction:column;padding:12px;overflow:hidden}
+#grid-panel.full-page .grid-toolbar,#grid-panel.full-page .play-bar{flex:none;margin:0 auto 8px;max-width:100%}
+#grid-panel.full-page #grid-viewport{flex:1 1 0;min-height:0;max-height:none;width:100%;margin:0}
+#grid-panel.full-page #grid-stage{min-height:0}
+body.grid-full-page{overflow:hidden}
+body.grid-full-page header,body.grid-full-page main>:not(#grid-panel){visibility:hidden}
+@media (max-width:620px){
+  #grid-panel.full-page{padding:8px}
+  .grid-toolbar{gap:5px}
+  .grid-toolbar button{padding:8px 7px;font-size:12px}
+  .navigation-hint{display:none}
+  #grid-panel.full-page .play-bar .hint{display:none}
+  #grid-viewport.has-grid{padding:6px;max-height:70vh}
+}
+@media print{#grid-panel{display:none!important}}
+/* Clip the transformed surface without creating a nested scroll container. */
+#grid-stage{overflow:clip}
+@media print{body.grid-full-page{overflow:visible}}

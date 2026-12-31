@@ -96,7 +96,7 @@ export function createPlayer(root,{bar,status,checkButton,resetButton,onChange=(
       const [x,y]=pos.split(',').map(Number);input.setAttribute('aria-label',`Case ligne ${y+1}, colonne ${x+1}`);
       inputs.set(pos,input);node.append(input);setLetter(pos,saved.get(pos)||'');
       input.addEventListener('focus',()=>{if(!enabled)return;if(activePos!==pos)select(pos);input.select()});
-      input.addEventListener('pointerdown',()=>{if(enabled&&document.activeElement===input)cycle(pos)});
+      input.addEventListener('pointerdown',e=>{if(e.button===0&&enabled&&document.activeElement===input)cycle(pos)});
       input.addEventListener('click',()=>input.select());
       input.addEventListener('keydown',e=>onKey(e,pos));
       input.addEventListener('input',e=>{
