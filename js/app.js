@@ -119,7 +119,7 @@ for(const sel of ['#data','#custom-fillers','#cols','#rows','#fillers','#search-
 let stopCurrent=null,progressStarted=0;
 function runGenerator(words,width,height,options){
   return new Promise((resolve,reject)=>{
-    let worker;try{worker=new Worker(new URL('./worker.js?v=4.6',import.meta.url),{type:'module'})}catch(err){reject(err);return}
+    let worker;try{worker=new Worker(new URL('./worker.js?v=4.7',import.meta.url),{type:'module'})}catch(err){reject(err);return}
     let best=null,finished=false;
     const cleanup=()=>{if(finished)return;finished=true;clearTimeout(timer);worker.terminate();stopCurrent=null};
     const stop=()=>{cleanup();if(best&&best.placed.length){best.stopped=true;best.stats.elapsedMs=Date.now()-progressStarted;resolve(best)}else reject(Error('Recherche arrêtée, aucune proposition disponible.'))};
@@ -185,7 +185,7 @@ async function generateGrid({allowFiller=$('#fillers').checked,strictOnly=$('#st
   const avoidFingerprints=prior.map(r=>r.fingerprint),avoidShapeFingerprints=prior.map(r=>r.shapeFingerprint).filter(Boolean),avoidShapeMasks=prior.slice(-6).map(r=>r.shapeMask).filter(Boolean);
   // Include the visible previous shape, including saved v4.3 grids without a shape hash.
   if(autoSeed.checked&&lastGrid?.width===width&&lastGrid?.height===height){let mask='';for(let y=0;y<height;y++)for(let x=0;x<width;x++){const c=lastGrid.cells.get(x+','+y);mask+=c?.type==='clue'?'C':c?.type==='letter'?'L':'_'}let h=2166136261;for(const c of width+'x'+height+'|'+mask){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}avoidShapeFingerprints.push((h>>>0).toString(16).padStart(8,'0'));avoidShapeMasks.push(mask)}
-  let signature=JSON.stringify({words,width,height,allowFiller,strictOnly,customFillers,seed,budgetMs,engine:17,difficulty,crossThemes,themeTarget,themeMinimum});
+  let signature=JSON.stringify({words,width,height,allowFiller,strictOnly,customFillers,seed,budgetMs,engine:18,difficulty,crossThemes,themeTarget,themeMinimum});
   const previous=lastGrid,previousShow=show;
   savePreferences();generating=true;generationControls(true);progressStarted=Date.now();status.textContent='Recherche de la meilleure grille…';$('#metrics').replaceChildren();$('#unplaced').textContent='';
   $('#print-document').replaceChildren();$('#progress-bar').value=0;$('#progress-label').textContent='Préparation de la recherche…';
