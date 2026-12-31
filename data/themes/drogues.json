@@ -6,7 +6,9 @@
   "sources": [
     "https://www.drogues-info-service.fr/Tout-savoir-sur-les-drogues/Le-dico-des-drogues",
     "https://www.drogues-info-service.fr/Tout-savoir-sur-les-drogues/Les-drogues-et-leur-consommation/Qu-est-ce-qu-une-drogue",
-    "https://www.ofdt.fr/glossaire/hallucinogene"
+    "https://www.ofdt.fr/glossaire/hallucinogene",
+    "https://www.ofdt.fr/glossaire/hhc",
+    "https://www.drogues-info-service.fr/Tout-savoir-sur-les-drogues/Le-dico-des-drogues/Cathinones"
   ],
   "note": "Vocabulaire de prévention et de toxicologie. Définitions originales, sans instructions de consommation.",
   "rows": [
@@ -897,6 +899,279 @@
     [
       "SOBRIETE",
       "État de lucidité sans intoxication alcoolique ou démarche de modération"
+    ],
+    [
+      "HHC",
+      "Sigle de l'hexahydrocannabinol"
+    ],
+    [
+      "HHCO",
+      "Abréviation d'un dérivé acétylé du HHC"
+    ],
+    [
+      "HHCP",
+      "Sigle d'un cannabinoïde apparenté au HHC"
+    ],
+    [
+      "THCP",
+      "Sigle du tétrahydrocannabiphorol"
+    ],
+    [
+      "THCA",
+      "Sigle de l'acide tétrahydrocannabinolique"
+    ],
+    [
+      "CBDA",
+      "Sigle de l'acide cannabidiolique"
+    ],
+    [
+      "THCV",
+      "Sigle de la tétrahydrocannabivarine"
+    ],
+    [
+      "MDPV",
+      "Cathinone de synthèse désignée par quatre lettres"
+    ],
+    [
+      "MEPHEDRONE",
+      "Cathinone de synthèse également appelée 4-MMC"
+    ],
+    [
+      "SPICE",
+      "Nom donné à certains produits contenant des cannabinoïdes de synthèse"
+    ],
+    [
+      "KIEF",
+      "Nom d'une matière résineuse issue du cannabis"
+    ],
+    [
+      "SKUNK",
+      "Appellation de certaines variétés de cannabis"
+    ],
+    [
+      "HERO",
+      "Abréviation familière d'héroïne"
+    ],
+    [
+      "RITALINE",
+      "Nom de marque du méthylphénidate"
+    ],
+    [
+      "ACAMPROSATE",
+      "Médicament parfois prescrit dans la prise en charge d'une dépendance à l'alcool"
+    ],
+    [
+      "DISULFIRAME",
+      "Médicament utilisé dans certaines prises en charge de la dépendance alcoolique"
+    ],
+    [
+      "NITRITES",
+      "Famille des composés communément associés aux poppers"
+    ],
+    [
+      "CHICHA",
+      "Pipe à eau, notamment associée à l'usage de tabac"
+    ],
+    [
+      "SNUS",
+      "Produit oral à base de tabac"
+    ],
+    [
+      "SACHET",
+      "Petit emballage pouvant contenir un produit nicotinique oral"
+    ],
+    [
+      "MEGOT",
+      "Reste d'une cigarette"
+    ],
+    [
+      "FUMEE",
+      "Mélange de gaz et particules produit par une combustion"
+    ],
+    [
+      "FUMEUR",
+      "Personne qui fume"
+    ],
+    [
+      "PATCH",
+      "Forme pharmaceutique appliquée sur la peau, notamment utilisée dans certains traitements"
+    ],
+    [
+      "TABAGISME",
+      "Consommation habituelle de tabac"
+    ],
+    [
+      "ETHYLIQUE",
+      "Relatif à l'alcool éthylique"
+    ],
+    [
+      "ABUS",
+      "Usage excessif ou inadapté"
+    ],
+    [
+      "BESOIN",
+      "Sensation de nécessité"
+    ],
+    [
+      "USAGER",
+      "Personne utilisant un produit ou un service"
+    ],
+    [
+      "REIN",
+      "Organe impliqué dans l'élimination de nombreuses substances"
+    ],
+    [
+      "FOIE",
+      "Organe majeur du métabolisme de nombreuses molécules"
+    ],
+    [
+      "POUMON",
+      "Organe respiratoire affecté par la fumée"
+    ],
+    [
+      "GIN",
+      "Spiritueux aromatisé notamment au genièvre"
+    ],
+    [
+      "CO",
+      "Formule chimique du monoxyde de carbone, toxique présent dans les fumées"
+    ],
+    [
+      "SNC",
+      "Sigle du système nerveux central"
+    ],
+    [
+      "CB",
+      "Lettres communes aux noms des principaux récepteurs cannabinoïdes"
+    ],
+    [
+      "EI",
+      "Abréviation d'effet indésirable en pharmacologie"
+    ],
+    [
+      "LP",
+      "Abréviation de libération prolongée sur certains médicaments"
+    ],
+    [
+      "TA",
+      "Abréviation médicale de tension artérielle"
+    ],
+    [
+      "FC",
+      "Abréviation de fréquence cardiaque"
+    ],
+    [
+      "ECG",
+      "Sigle de l'électrocardiogramme"
+    ],
+    [
+      "EEG",
+      "Sigle de l'électroencéphalogramme"
     ]
+  ],
+  "core": [
+    "ACAMPROSATE",
+    "ACIDE",
+    "ALCOOL",
+    "AMPHETAMINE",
+    "AMPHETAMINES",
+    "BARBITURIQUE",
+    "BENZO",
+    "BENZODIAZEPINE",
+    "BEUH",
+    "BIERE",
+    "BUPRENORPHINE",
+    "CAFE",
+    "CAFEINE",
+    "CANNABINOIDE",
+    "CANNABIS",
+    "CATHINONE",
+    "CATHINONES",
+    "CBD",
+    "CBDA",
+    "CBG",
+    "CBN",
+    "CHANVRE",
+    "CIDRE",
+    "CIGARE",
+    "CIGARETTE",
+    "COCA",
+    "COCAINE",
+    "CODEINE",
+    "COKE",
+    "CRACK",
+    "DATURA",
+    "DISULFIRAME",
+    "DMT",
+    "DROGUE",
+    "DXM",
+    "ECSTASY",
+    "ETHANOL",
+    "FENTANYL",
+    "GANJA",
+    "GBL",
+    "GHB",
+    "GIN",
+    "GUARANA",
+    "HASCHISCH",
+    "HASH",
+    "HERBE",
+    "HERO",
+    "HEROINE",
+    "HHC",
+    "HHCO",
+    "HHCP",
+    "IBOGA",
+    "IBOGAINE",
+    "ICE",
+    "KETA",
+    "KETAMINE",
+    "KHAT",
+    "KIEF",
+    "LSD",
+    "MARIJUANA",
+    "MDA",
+    "MDMA",
+    "MDPV",
+    "MEPHEDRONE",
+    "MESCALINE",
+    "METH",
+    "METHADONE",
+    "METHAMPHETAMINE",
+    "MOLLY",
+    "MORPHINE",
+    "NALOXONE",
+    "NALTREXONE",
+    "NICOTINE",
+    "OPIACE",
+    "OPIOIDE",
+    "OPIUM",
+    "OXYCODONE",
+    "PASTIS",
+    "PAVOT",
+    "PCP",
+    "PEYOTL",
+    "POPPERS",
+    "PSILOCINE",
+    "PSILOCYBINE",
+    "RESINE",
+    "RHUM",
+    "RITALINE",
+    "SHIT",
+    "SKUNK",
+    "SNUS",
+    "SPEED",
+    "SPICE",
+    "TABAC",
+    "THC",
+    "THCA",
+    "THCP",
+    "THCV",
+    "THE",
+    "TRAMADOL",
+    "VIN",
+    "VODKA",
+    "WEED",
+    "WHISKY"
   ]
 }

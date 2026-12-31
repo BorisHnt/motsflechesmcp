@@ -1,5 +1,5 @@
 import {EASY_SEEDS} from "./certified-easy.js?v=4.4";
-import {LARGE_SEEDS} from "./certified-large.js?v=4.3";
+import {LARGE_SEEDS} from "./certified-large.js?v=4.6";
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
   {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
@@ -235,7 +235,7 @@ function findStructures(width,height,random,deadline,existing=[]){
 
 // Clues are unique independently of case, accents, punctuation and whitespace.
 function clueIdentity(text){return String(text).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^a-z0-9]/g,'')}
-function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],baseFillers=[],bankFillers=[],deadline,random=Math.random,avoid=new Set(),avoidShapes=new Set(),avoidShapeMasks=[],onProgress,onBest,preferFirst=true}={}){
+function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],baseFillers=[],bankFillers=[],deadline,random=Math.random,avoid=new Set(),avoidShapes=new Set(),avoidShapeMasks=[],themeTarget=0.45,onProgress,onBest,preferFirst=true}={}){
  const report=progressReporter(width,height,onProgress);
  let {direct:layouts}=existingStructures(width,height);
  // For new dimensions, create a bank of valid structures before word filling.
@@ -274,14 +274,15 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   const stat=topologyStats(cells,placed,width,height),theme=placed.filter(w=>!w.filler).length;
   if(cells.size!==n||stat.uncrossed!==0||stat.components!==1||stat.separationBars!==0)throw Error('La grille croisée n’est pas complète');
   const fingerprint=gridIdentity(cells,width,height),mask=shapeMask(cells,width,height),shapeFingerprint=hashString(width+'x'+height+'|'+mask),distance=shapeDistance(mask,avoidShapeMasks),mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
-  const score=1e9+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?900000+distance*2500:0)+mixedThemes*12000+(avoid.size&&!avoid.has(fingerprint)?250000:0)+(priority&&used.has(priority)?2000000:0)+theme*100000+(width>=12?placed.filter(w=>!w.filler&&w.word.length>=8).length*30000:0)+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
-  return {cells,placed,fingerprint,shapeFingerprint,shapeMask:mask,pending:words.filter(w=>!used.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied:n,empty:0,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:100,mixedThemes,...stat,layoutMode:'crossed',strict:true}}
+  const core=placed.filter(w=>!w.filler&&w.core).length,themeShare=theme/Math.max(1,placed.length);
+  const score=1e9+Math.round(themeShare*18000000)+(themeShare>=themeTarget?2000000:0)+core*85000+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?1100000+distance*1000:0)+mixedThemes*12000+(avoid.size&&!avoid.has(fingerprint)?50000:0)+(priority&&used.has(priority)?300000:0)+theme*10000+(width>=12?placed.filter(w=>!w.filler&&w.word.length>=8).length*3000:0)+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
+  return {cells,placed,fingerprint,shapeFingerprint,shapeMask:mask,pending:words.filter(w=>!used.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied:n,empty:0,theme,core,themeShare,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:100,mixedThemes,...stat,layoutMode:'crossed',strict:true}}
  }
- function solve(layout,stop,forceLong=false,forcePriority=false,warm=null){
+ function solve(layout,stop,forceLong=false,forcePriority=false,warm=null,forcedTheme=new Set(),minTheme=0){
   const size=layout.length,links=Array.from({length:size},()=>[]),cells=new Map();
   layout.forEach((s,i)=>s.path.forEach((p,o)=>{if(cells.has(p)){let [j,k]=cells.get(p);links[i].push([j,o,k]);links[j].push([i,k,o])}else cells.set(p,[i,o])}));
   const pinned=forcePriority&&priority?layout.findIndex(s=>s.path.length===priority.length):-1;
-  const domains=layout.map((s,i)=>(byLength.get(s.path.length)??[]).filter(id=>(i!==pinned||pool[id].word===priority)&&(!forceLong||s.path.length<8||!pool[id].filler)&&(!warm||warm[i]===undefined||id===warm[i]))),used=new Set(),usedClues=new Set(),assigned=new Uint8Array(size);
+  const domains=layout.map((s,i)=>(byLength.get(s.path.length)??[]).filter(id=>(i!==pinned||pool[id].word===priority)&&(!forceLong||s.path.length<8||!pool[id].filler)&&(!warm||warm[i]===undefined||id===warm[i])&&(!forcedTheme.has(i)||!pool[id].filler))),used=new Set(),usedClues=new Set(),assigned=new Uint8Array(size);
   let nodes=0,result=null,repeated=null;
   function showAssignments(ds,lastIndex){
    report('crossed',assigned.reduce((n,x)=>n+x,0),()=>{
@@ -308,11 +309,12 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
      // Most constrained slot first; use thematic slots to break similar choices.
      const rank=count+(topical?0:0.25)+random()*0.1;if(rank<small){small=rank;i=j}
    }
+   if(th+remainingTheme<minTheme)return false;
    if(i<0){const chosen=ds.map(d=>d[0]);if(avoid.has(chosenIdentity(chosen))){repeated??=chosen;return false}result=chosen;return true}
    // Do not discard full grids from alternate layouts, even with fewer theme words.
    const large=width*height>=240;
-   const support=large?links[i].map(([j,o,k])=>{const counts=new Uint32Array(26);for(const id of ds[j])counts[pool[id].word.charCodeAt(k)-65]++;return [o,counts]}):[];
-   const choice=ds[i].map(id=>({id,rank:large?(pool[id].filler?0:17)+pool[id].quality*.6+random()*3+support.reduce((v,[o,c])=>v+Math.log1p(c[pool[id].word.charCodeAt(o)-65]),0):(pool[id].filler?0:100)+pool[id].quality+random()*4})).sort((a,b)=>b.rank-a.rank);
+   const support=links[i].map(([j,o,k])=>{const counts=new Uint32Array(26);for(const id of ds[j])counts[pool[id].word.charCodeAt(k)-65]++;return [o,counts]});
+   const choice=ds[i].map(id=>({id,rank:(pool[id].filler?0:large?16:25)+(pool[id].core&&!pool[id].filler?5:0)+pool[id].quality*.6+random()*3+support.reduce((v,[o,c])=>v+Math.log1p(c[pool[id].word.charCodeAt(o)-65]),0)})).sort((a,b)=>b.rank-a.rank);
    for(const {id} of choice){
     if(Date.now()>=stop)break;const ck=pool[id].clueKey;if(used.has(id)||usedClues.has(ck))continue;
     const next=ds.slice();next[i]=[id];const queue=[i];let ok=true;
@@ -336,9 +338,15 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    const candidate=build(toLayout(t.layout),t.ids);
    if(!best||candidate.score>best.score){best=candidate;bestState={layout:toLayout(t.layout),chosen:t.ids};candidate.stats.restarts=0;candidate.stats.nodes=0;onBest?.(candidate);}
  }
+ const thematicByLength=new Map();for(const w of pool)if(!w.filler)thematicByLength.set(w.word.length,(thematicByLength.get(w.word.length)||0)+1);
+ const thematicFit=raw=>{
+  const count=new Map();for(const s of raw)count.set(s[4],(count.get(s[4])||0)+1);
+  let fit=0;for(const [len,n] of count)fit+=Math.min(n,thematicByLength.get(len)||0)*Math.min(1,(thematicByLength.get(len)||0)/Math.max(3,n));
+  return fit/raw.length;
+ };
  const scarcity=raw=>raw.reduce((v,s)=>v+Math.log1p(1000/Math.max(1,byLength.get(s[4])?.length||0))+(s[4]>8?4:0),0)/raw.length;
  const shapePenalty=raw=>Number(avoidShapes.has(rawShape(raw,width,height)));
- let order=shuffled(layouts.map((_,i)=>i),random).sort((a,b)=>shapePenalty(layouts[a])-shapePenalty(layouts[b])||(avoidShapeMasks.length?shapeDistance(rawMask(layouts[b],width,height),avoidShapeMasks)-shapeDistance(rawMask(layouts[a],width,height),avoidShapeMasks):0)||(width*height>=240?scarcity(layouts[a])-scarcity(layouts[b]):priority?Number(layouts[b].some(s=>s[4]===priority.length))-Number(layouts[a].some(s=>s[4]===priority.length)):0));
+ let order=shuffled(layouts.map((_,i)=>i),random).sort((a,b)=>(thematicFit(layouts[b])-thematicFit(layouts[a]))||shapePenalty(layouts[a])-shapePenalty(layouts[b])||(avoidShapeMasks.length?shapeDistance(rawMask(layouts[b],width,height),avoidShapeMasks)-shapeDistance(rawMask(layouts[a],width,height),avoidShapeMasks):0)||(width*height>=240?scarcity(layouts[a])-scarcity(layouts[b]):priority?Number(layouts[b].some(s=>s[4]===priority.length))-Number(layouts[a].some(s=>s[4]===priority.length)):0));
  const related=[];
  if(width*height>=240){
   for(const [w,h,seeds] of seedGroups)for(const t of seeds)for(const flip of [false,true]){
@@ -360,7 +368,7 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    const current=pool[chosen[i]].word;
    for(const w of unused)if(w.word.length===current.length){
     let same=0;for(let j=0;j<current.length;j++)same+=Number(current[j]===w.word[j]);
-    choices.push({i,id:w.id,rank:same/current.length+random()*.32});
+    choices.push({i,id:w.id,rank:same/current.length+(w.core?.18:0)+random()*.32});
    }
   }
   if(!choices.length)return null;
@@ -372,6 +380,12 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   const ring=[...free];
   for(const j of ring)for(const p of layout[j].path)for(const k of paths.get(p))if(pool[chosen[k]].filler&&random()<.60)free.add(k);
   const fixed=chosen.map((v,j)=>free.has(j)?undefined:v);fixed[i]=id;
+  return {layout,fixed}
+ }
+ function richRefill(state){
+  if(!state)return null;
+  const {layout,chosen}=state,keepTheme=.76+random()*.22,keepFiller=.10+random()*.34;
+  const fixed=chosen.map(id=>random()<(pool[id].filler?keepFiller:keepTheme)?id:undefined);
   return {layout,fixed}
  }
  let additional=0;
@@ -399,9 +413,19 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    const options=related.map(map=>({map,count:target.filter(s=>get(map,s)!==undefined).length})).sort((a,b)=>b.count-a.count);
    if(options[0].count>=target.length*.2){const close=options[0].count>=target.length*.85,keep=close?.80+random()*.16:.35+random()*.5,map=close?options[0].map:options[Math.floor(random()*Math.min(2,options.length))].map;fixed=target.map(s=>random()<keep?get(map,s):undefined)}
   }
-  const refine=bestState&&attempts%3===1&&(!avoidShapes.size||!avoidShapes.has(bestState&&best.shapeFingerprint))?thematicRefill(bestState):null;
+  const refine=bestState&&(attempts%6===1?thematicRefill(bestState):attempts%6===4?richRefill(bestState):null);
   if(refine){target=refine.layout;fixed=refine.fixed}
-  const stop=Math.min(deadline,Date.now()+(width*height>=240?Math.min(4000,Math.max(650,(deadline-Date.now())/5)):width*height>=180?Math.min(1800,Math.max(400,(deadline-Date.now())/8)):400)),chosen=solve(target,stop,!refine&&!warm&&width*height<240&&width!==height&&Math.floor(attempts/order.length)%2===0,!refine&&!!priority&&Math.floor(attempts/order.length)%3!==2,fixed);attempts++;
+  const force=new Set();let minimum=0;
+  // Randomised theme-constrained searches: reserve a subset of slots for
+  // thematic entries. Other passes remain unconstrained, so we never
+  // manufacture a result or silently drop the crossing requirements.
+  if((!refine||attempts%6===4)&&allowFiller&&themeTarget>0&&attempts%4>=2){
+   const candidates=shuffled(target.map((s,i)=>i).filter(i=>(thematicByLength.get(target[i].path.length)||0)>=2&&(!fixed||fixed[i]===undefined)),random);
+   const ratio=attempts%4===2?Math.min(.25,themeTarget*.5):Math.min(.45,themeTarget*.75);
+   for(const i of candidates.slice(0,Math.max(1,Math.floor(target.length*ratio))))force.add(i);
+   if(best&&attempts%4===3)minimum=Math.min(Math.ceil(themeTarget*target.length),best.stats.theme+1);
+  }else if(refine&&best)minimum=Math.min(best.stats.theme+(attempts%6===4?1:0),Math.ceil(themeTarget*target.length));
+  const stop=Math.min(deadline,Date.now()+(width*height>=240?Math.min(4000,Math.max(650,(deadline-Date.now())/5)):width*height>=180?Math.min(1800,Math.max(400,(deadline-Date.now())/8)):force.size?600:400)),chosen=solve(target,stop,!refine&&!warm&&!force.size&&width*height<240&&width!==height&&Math.floor(attempts/order.length)%3===0,!refine&&!!priority&&Math.floor(attempts/order.length)%3!==2,fixed,force,minimum);attempts++;
   if(chosen){let g=build(target,chosen);if(!best||g.score>best.score){best=g;bestState={layout:target,chosen};g.stats.restarts=attempts;g.stats.nodes=nodesTotal;onBest?.(g);}}
   if(!allowFiller&&attempts>=layouts.length*2)break;
  }
@@ -416,7 +440,7 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
   if(allowFiller)for(const w of [...customFillers,...baseFillers,...bankFillers])if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&(!unique.has(w.word)||w.thematic&&unique.get(w.word).filler))unique.set(w.word,{...w,filler:!w.thematic});
   const pool=[...unique.values()], byLength=new Map();
   pool.forEach((w,id)=>{w.id=id;w.clueKey=clueIdentity(w.clue);if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(w)});
-  for(const list of byLength.values())shuffled(list,random).sort((a,b)=>Number(a.filler)-Number(b.filler)||(a.difficulty??3)-(b.difficulty??3));
+  for(const list of byLength.values())shuffled(list,random).sort((a,b)=>Number(a.filler)-Number(b.filler)||Number(!!b.core)-Number(!!a.core)||(a.difficulty??3)-(b.difficulty??3));
   const lengths=[...byLength.keys()].sort((a,b)=>b-a), board=Array(n).fill(null), used=new Set(),usedClues=new Set(), placements=[], skipped=new Set();
   let occupied=0,crosses=0,theme=0,bends=0, doubles=0,best=null, nodes=0,restarts=0;
   function geometry(start,len,arrow){
@@ -445,7 +469,7 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
         const bend=g.arrow.symbol!=='→'&&g.arrow.symbol!=='↓';
         const near=(p)=>{const [x,y]=xy(p);return [[x-1,y],[x+1,y],[x,y-1],[x,y+1]].reduce((s,[u,v])=>s+(index(u,v)>=0&&board[index(u,v)]?1:0),0)};
         // More coverage, crossings and shared definitions; mildly favor thematic words.
-        const score=fresh*2.35+cross*12+(c?3.5:0)+(w.filler?0:10)+(w.filler?Math.max(0,4-(w.difficulty??3))*.45:0)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2-(placements.length&&!cross?9:0);
+        const score=fresh*2.35+cross*12+(c?3.5:0)+(w.filler?0:24)+(w.core&&!w.filler?5:0)+(w.filler?Math.max(0,4-(w.difficulty??3))*.45:0)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2-(placements.length&&!cross?9:0);
         out.push({...g,w,score,fresh,cross,bend});if(++count>=7&&cross===0)break;
       }
     }
@@ -472,7 +496,8 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
     const placed=placements.map(g=>g.w), placedWords=new Set(placed.map(w=>w.word)), topology=topologyStats(cells,placed,width,height);
     const fingerprint=occupied===n?gridIdentity(cells,width,height):null,mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
     const shapeFingerprint=shapeIdentity(cells,width,height);
-    const score=occupied*1000000+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?400000:0)+mixedThemes*50+crosses*300+theme*500+doubles*4+bends*0.4+placements.length-topology.components*700-topology.isolatedWords*250-topology.separationBars*150+(fingerprint&&avoid.size&&!avoid.has(fingerprint)?250000:0);
+    const share=theme/Math.max(1,placed.length),core=placed.filter(w=>!w.filler&&w.core).length;
+    const score=occupied*1000000+share*350000+core*1500+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?15000:0)+mixedThemes*50+crosses*300+theme*1000+doubles*4+bends*0.4+placements.length-topology.components*100000-topology.isolatedWords*10000-topology.separationBars*150+(fingerprint&&avoid.size&&!avoid.has(fingerprint)?5000:0);
     if(best&&score<=best.score)return;
     best={cells,placed,fingerprint,pending:words.filter(w=>!placedWords.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied,empty:n-occupied,crossings:crosses,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:Math.round(1000*occupied/n)/10,mixedThemes,...topology,layoutMode:'dense',strict:false,restarts,nodes}};onBest?.(best);
   }
@@ -514,15 +539,32 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
   best.stats.restarts=restarts;best.stats.nodes=nodes;best.stats.elapsedMs=Date.now()-started;return best;
 }
 
-function generate(words,width,height,{allowFiller=true,customFillers=[],baseFillers=[],bankFillers=[],budgetMs=5000,seed=null,avoidFingerprints=[],avoidShapeFingerprints=[],avoidShapeMasks=[],random=null,onProgress,onBest,preferFirst=true,strictOnly=false}={}){
+function generate(words,width,height,{allowFiller=true,customFillers=[],baseFillers=[],bankFillers=[],budgetMs=5000,seed=null,avoidFingerprints=[],avoidShapeFingerprints=[],avoidShapeMasks=[],themeTarget=0.45,themeMinimum=false,random=null,onProgress,onBest,preferFirst=true,strictOnly=false}={}){
  const started=Date.now();random??=seed===null?Math.random:seededRandom(seed);
- const avoid=new Set(avoidFingerprints),avoidShapes=new Set(avoidShapeFingerprints),finish=g=>{g.stats.duplicateClues=g.placed.length-new Set(g.placed.map(w=>clueIdentity(w.clue))).size;if(g.stats.duplicateClues)throw Error("Définition répétée");g.seed=seed;g.fingerprint??=gridIdentity(g.cells,width,height);g.repeated=avoid.has(g.fingerprint);g.shapeMask??=shapeMask(g.cells,width,height);g.shapeFingerprint??=shapeIdentity(g.cells,width,height);g.shapeDistance=shapeDistance(g.shapeMask,avoidShapeMasks);g.repeatedShape=avoidShapes.has(g.shapeFingerprint);return g};
- const publish=g=>onBest?.(finish(g));
- const crossed=generateCrossed(words,width,height,{allowFiller,customFillers,baseFillers,deadline:started+Math.max(100,budgetMs-(strictOnly?0:allowFiller?Math.max(700,Math.floor(budgetMs*.20)):Math.floor(budgetMs*.7))),random,bankFillers,avoid,avoidShapes,avoidShapeMasks,onProgress,onBest:publish,preferFirst});
- if(crossed){crossed.stats.elapsedMs=Date.now()-started;return finish(crossed);}
- if(strictOnly)throw Error('Aucune grille sans séparateur trouvée dans le temps imparti. Essaie une autre taille ou autorise plus de compléments.');
- const result=generateDense(words,width,height,{allowFiller,customFillers,baseFillers,budgetMs:Math.max(100,budgetMs-(Date.now()-started)),random,bankFillers,avoid,avoidShapes,onProgress,onBest:publish});
- result.stats.elapsedMs=Date.now()-started;return finish(result);
+ const avoid=new Set(avoidFingerprints),avoidShapes=new Set(avoidShapeFingerprints),finish=g=>{g.stats.duplicateClues=g.placed.length-new Set(g.placed.map(w=>clueIdentity(w.clue))).size;if(g.stats.duplicateClues)throw Error("Définition répétée");g.seed=seed;g.fingerprint??=gridIdentity(g.cells,width,height);g.repeated=avoid.has(g.fingerprint);g.shapeMask??=shapeMask(g.cells,width,height);g.shapeFingerprint??=shapeIdentity(g.cells,width,height);g.shapeDistance=shapeDistance(g.shapeMask,avoidShapeMasks);g.repeatedShape=avoidShapes.has(g.shapeFingerprint);g.stats.core=g.placed.filter(w=>!w.filler&&w.core).length;g.stats.themeShare=g.stats.theme/Math.max(1,g.placed.length);g.stats.themeTarget=themeTarget;return g};
+ const publicScore=g=>strictOnly?g.score:Math.round(g.stats.coverage*1000000+g.stats.themeShare*18000000+g.stats.core*85000+(g.stats.strict?1000000:0)+(g.stats.themeShare>=themeTarget?2000000:0)+(avoidShapes.size&&!g.repeatedShape?500000:0));
+ const publish=g=>{const candidate=finish(g);if(!themeMinimum||candidate.stats.themeShare>=themeTarget)onBest?.({...candidate,score:publicScore(candidate)})};
+ const crossed=generateCrossed(words,width,height,{allowFiller,customFillers,baseFillers,deadline:started+Math.max(100,strictOnly?budgetMs:Math.floor(budgetMs*.48)),random,bankFillers,avoid,avoidShapes,avoidShapeMasks,themeTarget,onProgress,onBest:publish,preferFirst});
+ const strictCandidate=crossed?finish(crossed):null;
+ if(strictOnly){
+  if(!strictCandidate)throw Error('Aucune grille sans séparateur trouvée dans le temps imparti. Essaie une autre taille ou autorise plus de compléments.');
+  strictCandidate.stats.elapsedMs=Date.now()-started;
+  if(themeMinimum&&strictCandidate.stats.themeShare<themeTarget)throw Error('Objectif thématique non atteint : '+Math.round(strictCandidate.stats.themeShare*100)+' % sur '+Math.round(themeTarget*100)+' %.');
+  return strictCandidate
+ }
+ if(strictCandidate&&strictCandidate.stats.themeShare>=themeTarget){strictCandidate.stats.elapsedMs=Date.now()-started;strictCandidate.score=publicScore(strictCandidate);return strictCandidate}
+ // When separator bars are allowed, actually use that freedom to search a
+ // more thematic grid. A strict solution is still the fallback. Do not rank
+ // internal dense and strict scores against one another.
+ const eligibleDense=d=>!strictCandidate||d.stats.components===1&&d.stats.coverage>=95&&d.stats.themeShare>strictCandidate.stats.themeShare+.06||themeMinimum&&d.stats.components===1&&d.stats.coverage>=90&&d.stats.themeShare>=themeTarget&&strictCandidate.stats.themeShare<themeTarget;
+ const dense=finish(generateDense(words,width,height,{allowFiller,customFillers,baseFillers,budgetMs:Math.max(100,budgetMs-(Date.now()-started)),random,bankFillers,avoid,avoidShapes,onProgress,onBest:g=>{const candidate=finish(g);if(eligibleDense(candidate))publish(candidate)}}));
+ const useDense=eligibleDense(dense);
+ const candidate=useDense?dense:strictCandidate;
+ candidate.stats.elapsedMs=Date.now()-started;candidate.score=publicScore(candidate);
+ if(themeMinimum&&candidate.stats.themeShare<themeTarget)throw Error('Objectif thématique non atteint : '+Math.round(candidate.stats.themeShare*100)+' % sur '+Math.round(themeTarget*100)+' %.');
+ // The worker needs the chosen candidate even if its internal score is lower
+ // than the strict fallback; final done message always carries the selection.
+ return candidate;
 }
 export { generate, shapeIdentity, clueIdentity, seededRandom, gridIdentity, ARROWS, CROSS_LAYOUTS_10, CROSS_LAYOUTS_16, CROSS_LAYOUTS_1612, CROSS_LAYOUTS_128, CROSS_LAYOUTS_1510, findStructures, matchLayout, existingStructures };
 
