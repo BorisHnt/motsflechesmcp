@@ -69,3 +69,21 @@
 @media(prefers-reduced-motion:reduce){.building .placed-now{animation:none}}
 .crossing-good{color:#176739;border-color:#a6caae!important;background:#f4faf5}
 .crossing-warn{color:#8e5016;border-color:#d6b895!important;background:#fff9ef}
+/* Playable grid: keep the player's entries strictly separate from correction and print. */
+.play-bar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:18px auto 0}
+.play-bar[hidden]{display:none}
+.play-bar p{margin:0 6px;font-weight:600;color:#222}
+.play-bar .hint{flex:1 0 100%;color:#666}
+.grid:not(.print-grid) .letter .answer{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.play-input{display:block;width:100%;height:100%;min-width:0;min-height:0;border:0;border-radius:0;padding:0;background:transparent;color:#171717;text-align:center;text-transform:uppercase;font:600 clamp(14px,calc(var(--cell)*.37),27px)/1 system-ui;outline:0;caret-color:#176b84}
+.play-input:focus-visible{outline:2px solid #176b84;outline-offset:-2px}
+.grid.solution .play-input{visibility:hidden;pointer-events:none}
+.grid:not(.solution) .letter.play-word{background:#e8f4f6}
+.grid:not(.solution) .letter.play-selected{background:#c8e5eb}
+.grid:not(.solution) .letter.play-correct{background:#e4f2e7}
+.grid:not(.solution) .letter.play-wrong{background:#f9e3df;color:#8f2f25}
+.grid:not(.solution) .letter.play-wrong .play-input{color:#8f2f25}
+.grid:not(.solution) .clue-part.play-clue{background:#d9edf1}
+.grid:not(.solution) .entry-arrow.play-arrow{color:#176b84}
+.grid:not(.print-grid):not(.solution) .clue-part{cursor:pointer}
+@media print{.play-input,.play-bar{display:none!important}}
