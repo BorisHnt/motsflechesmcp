@@ -105,13 +105,13 @@ for(const sel of ['#data','#custom-fillers','#cols','#rows','#fillers','#search-
 let stopCurrent=null,progressStarted=0;
 function runGenerator(words,width,height,options){
   return new Promise((resolve,reject)=>{
-    let worker;try{worker=new Worker(new URL('./worker.js',import.meta.url),{type:'module'})}catch(err){reject(err);return}
+    let worker;try{worker=new Worker(new URL('./worker.js?v=4.3',import.meta.url),{type:'module'})}catch(err){reject(err);return}
     let best=null,finished=false;
     const cleanup=()=>{if(finished)return;finished=true;clearTimeout(timer);worker.terminate();stopCurrent=null};
     const stop=()=>{cleanup();if(best&&best.placed.length){best.stopped=true;best.stats.elapsedMs=Date.now()-progressStarted;resolve(best)}else reject(Error('Recherche arrêtée, aucune proposition disponible.'))};
     stopCurrent=stop;
     const timer=setTimeout(()=>{if(best&&best.placed.length)stop();else{cleanup();reject(Error('Temps de recherche dépassé.'))}},options.budgetMs+5000);
-    worker.onmessage=e=>{const m=e.data;if(m.type==='progress'){renderProgress(m.progress);return}if(m.type==='best'){best=m.grid;return}cleanup();m.type==='done'?resolve(m.grid):reject(Error(m.error))};
+    worker.onmessage=e=>{const m=e.data;if(m.type==='progress'){if(!best?.stats.strict)renderProgress(m.progress);return}if(m.type==='best'){if(!best||m.grid.score>best.score){best=m.grid;if(best.stats.strict){const cells=[...best.cells].map(([pos,c])=>[pos,c.type==='clue'?{type:'clue',items:c.items.map(({text,dir,exit,start,length})=>({text,dir,exit,start,length}))}:{type:'letter'}]);renderProgress({width:best.width,height:best.height,phase:'best',count:best.placed.length,cells,active:[]});$('#stop').textContent='Jouer maintenant';}}return}cleanup();m.type==='done'?resolve(m.grid):reject(Error(m.error))};
     worker.onerror=e=>{cleanup();reject(Error(e.message||'Erreur du générateur'))};
     worker.postMessage([words,width,height,options]);
   });
@@ -127,12 +127,12 @@ function renderProgress(p){
   }
   for(const {item,anchor} of links){const first=nodes.get(item.start);if(first)first.append(makeArrow(item,anchor))}
   grid.replaceChildren(fragment);view.preview();fitClues();
-  $('#progress-label').textContent=(p.phase==='structure'?'Recherche de structures sans séparateurs':p.phase==='crossed'?'Recherche sans séparateurs':'Remplissage et optimisation')+' · '+p.count+' mots en place dans cet essai';
+  $('#progress-label').textContent=p.phase==='best'?'Grille complète trouvée · '+p.count+' mots · optimisation en cours (Jouer maintenant pour conserver cette grille)':(p.phase==='structure'?'Recherche de structures sans séparateurs':p.phase==='crossed'?'Recherche sans séparateurs':'Remplissage et optimisation')+' · '+p.count+' mots en place dans cet essai';
 }
 function generationControls(active){
   for(const sel of ['#theme-select','#adult-toggle','#seed','#auto-seed','#cols','#rows','#fillers','#strict-only','#search-time','#generate','#file','#data','#custom-fillers'])$(sel).disabled=active;
   for(const el of mixPanel.querySelectorAll('input,button'))el.disabled=active;
-  $('#stop').hidden=!active;$('#progress-area').hidden=!active;
+  $('#stop').hidden=!active;$('#stop').textContent='Arrêter';$('#progress-area').hidden=!active;
   $('#generate').textContent=active?'Recherche…':'Générer';
   $('#solution').disabled=active||!lastGrid;$('#print').disabled=active||!lastGrid;play.setAvailable(!active&&!show);view.setReady(!active&&!!lastGrid);
 }
@@ -151,7 +151,7 @@ async function generateGrid({allowFiller=$('#fillers').checked,strictOnly=$('#st
   if(typeof allowFiller!=='boolean'||!Number.isInteger(budgetMs)||budgetMs<1000||budgetMs>120000)throw Error('Options de génération invalides.');
   const historyGroup=JSON.stringify({theme,words:theme==='mix'?[...selectedMix].sort():words.map(x=>x.word),width,height});
   const avoidFingerprints=autoSeed.checked?recentHistory().filter(r=>r.key===historyGroup).map(r=>r.fingerprint):[];
-  let signature=JSON.stringify({words,width,height,allowFiller,strictOnly,customFillers,seed,budgetMs,engine:13});
+  let signature=JSON.stringify({words,width,height,allowFiller,strictOnly,customFillers,seed,budgetMs,engine:14});
   const previous=lastGrid,previousShow=show;
   savePreferences();generating=true;generationControls(true);progressStarted=Date.now();status.textContent='Recherche de la meilleure grille…';$('#metrics').replaceChildren();$('#unplaced').textContent='';
   $('#print-document').replaceChildren();$('#progress-bar').value=0;$('#progress-label').textContent='Préparation de la recherche…';

@@ -1,3 +1,4 @@
+import {LARGE_SEEDS} from "./certified-large.js?v=4.3";
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
   {dir:'h',exit:'right',dx:1,dy:0,symbol:'→'},
@@ -119,19 +120,50 @@ function fitIndices(source,target,random){
  return a.sort((a,b)=>a-b)
 }
 function existingStructures(width,height){
- const groups=[[20,10,CROSS_LAYOUTS_2010],[10,10,CROSS_LAYOUTS_10],[16,16,CROSS_LAYOUTS_16],[16,12,CROSS_LAYOUTS_1612],[12,8,CROSS_LAYOUTS_128],[15,10,CROSS_LAYOUTS_1510]];
+ const groups=[...LARGE_SEEDS.map(([w,h,seeds])=>[w,h,seeds.map(t=>t.layout)]),[20,10,CROSS_LAYOUTS_2010],[10,10,CROSS_LAYOUTS_10],[16,16,CROSS_LAYOUTS_16],[16,12,CROSS_LAYOUTS_1612],[12,8,CROSS_LAYOUTS_128],[15,10,CROSS_LAYOUTS_1510]];
  const direct=[];for(const [w,h,ls] of groups){if(w===width&&h===height)direct.push(...ls);else if(h===width&&w===height)direct.push(...ls.map(l=>transposeLayout(l,w,h)))}
  return {groups,direct};
 }
 function findStructures(width,height,random,deadline,existing=[]){
- const n=width*height,maxRun=Math.min(16,Math.max(width,height)),out=[],seen=new Set(existing.map(l=>Array.from(makeMask(l,width,height)).join(''))),bases=[];
+ const n=width*height,maxRun=Math.min(width*height>=240?11:16,Math.max(width,height)),out=[],seen=new Set(existing.map(l=>Array.from(makeMask(l,width,height)).join(''))),bases=[];
  const {groups}=existingStructures(width,height);
  for(const [w,h,ls] of groups)for(const l of ls){bases.push({w,h,mask:makeMask(l,w,h)});if(w!==h)bases.push({w:h,h:w,mask:makeMask(transposeLayout(l,w,h),h,w)})}
  bases.sort((a,b)=>(Math.abs(a.w-width)+Math.abs(a.h-height))-(Math.abs(b.w-width)+Math.abs(b.h-height)));
  const near=bases.slice(0,Math.min(45,bases.length));let closest=null,closestPenalty=Infinity;
+ // Large masks should be synthesized from compact connected patterns rather
+ // than stretching every letter run (which creates rare 12–16-letter slots).
+ const compact=bases.filter(b=>b.w<=width&&b.h<=height&&b.w>=8&&b.h>=8);
+ if(n>=240&&compact.length)for(let k=0;k<60;k++){
+  const b=compact[Math.floor(random()*compact.length)],ox=Math.floor(random()*b.w),oy=Math.floor(random()*b.h);
+  const mask=new Uint8Array(n);
+  for(let y=0;y<height;y++)for(let x=0;x<width;x++)mask[y*width+x]=b.mask[((y+oy)%b.h)*b.w+(x+ox)%b.w];
+  const scan=maskSlots(mask,width,height,maxRun);
+  if(scan.penalty<closestPenalty){closestPenalty=scan.penalty;closest=mask.slice()}
+ }
  function consider(mask,scan){
   const k=Array.from(mask).join('');if(seen.has(k))return false;
   const l=matchLayout(mask,width,height,maxRun,scan);if(!l)return false;seen.add(k);out.push(l);return true
+ }
+ // Geometric extension preserves the interior of a certified-sized mask.
+ // Repair only the added strip and its seam, rather than re-randomising the whole board.
+ if(n>=240&&out.length<4){
+  const anchors=bases.filter(b=>b.w<=width&&b.h<=height&&(b.w===width||b.h===height)&&b.w*b.h<n&&b.w*b.h>=n*.45);
+  const end=Math.min(deadline,Date.now()+Math.floor((deadline-Date.now())*.38));
+  for(let turn=0;anchors.length&&Date.now()<end&&out.length<6;turn++){
+   const b=anchors[Math.floor(random()*anchors.length)],mask=new Uint8Array(n),movable=[];
+   for(let y=0;y<height;y++)for(let x=0;x<width;x++){
+    mask[y*width+x]=b.mask[(y%b.h)*b.w+(x%b.w)];
+    if(x>=b.w-3&&b.w<width||y>=b.h-3&&b.h<height)movable.push(y*width+x);
+   }
+   let scan=maskSlots(mask,width,height,maxRun),cost=scan.penalty;
+   const steps=Math.max(1000,movable.length*70);
+   for(let i=0;i<steps&&Date.now()<end&&out.length<6;i++){
+    const p=movable[Math.floor(random()*movable.length)];mask[p]^=1;
+    const trial=maskSlots(mask,width,height,maxRun),valid=!trial.penalty&&consider(mask,trial),next=trial.penalty+(!trial.penalty&&!valid?2:0);
+    if(next<=cost||random()<Math.exp((cost-next)/(2.3*(1-i/steps)+.2))){cost=next;scan=trial;if(trial.penalty<closestPenalty){closestPenalty=trial.penalty;closest=mask.slice()}}
+    else mask[p]^=1;
+   }
+  }
  }
  // Resize real, valid structures by sampling rows and columns. This is fast
  // for nearby sizes, including rectangles and the transposed orientations.
@@ -149,7 +181,7 @@ function findStructures(width,height,random,deadline,existing=[]){
  let mask=closest??Uint8Array.from({length:n},()=>random()<.30?1:0);
  let scan=maskSlots(mask,width,height,maxRun),cost=scan.penalty;
  const sweep=Math.max(500,n*20);
- for(let i=0;i<Math.max(30000,n*250)&&Date.now()<deadline&&out.length<16;i++){
+ for(let i=0;i<Math.max(30000,n*(n>=240?2500:250))&&Date.now()<deadline&&out.length<16;i++){
   if(i&&i%sweep===0){
    if(out.length&&random()<.60)mask=makeMask(out[Math.floor(random()*out.length)],width,height);
    else if(closest&&random()<.8)mask=closest.slice();
@@ -172,7 +204,7 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
  const report=progressReporter(width,height,onProgress);
  let {direct:layouts}=existingStructures(width,height);
  // For new dimensions, create a bank of valid structures before word filling.
- if(!layouts.length){const now=Date.now(),structureBudget=Math.min(6000,Math.max(150,Math.floor((deadline-now)*.28)));onProgress?.({width,height,phase:'structure',count:0,cells:[],active:[]});layouts=findStructures(width,height,random,Math.min(deadline,now+structureBudget));}
+ if(!layouts.length){const now=Date.now(),structureBudget=Math.min(width*height>=240?12000:6000,Math.max(150,Math.floor((deadline-now)*(width*height>=240?.25:.28))));onProgress?.({width,height,phase:'structure',count:0,cells:[],active:[]});layouts=findStructures(width,height,random,Math.min(deadline,now+structureBudget));}
  if(!layouts.length)return null;
  const maxLength=Math.max(width,height);
  // In 12×8, prefer the first theme entry that has a compatible slot.
@@ -187,7 +219,8 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
  pool.forEach((w,id)=>{w.id=id;w.clueKey=clueIdentity(w.clue);cluePeers.set(w.clueKey,(cluePeers.get(w.clueKey)||0)+1);w.quality=w.filler?(w.custom?5:/anglais|abrégé|sigle|latin|ancien|espagnol|allemand|italien/i.test(w.clue)?0:2):7;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(id)});
  const letters=pool.map(w=>[...w.word].map(ch=>1<<(ch.charCodeAt(0)-65)));
  let best=null,attempts=0,nodesTotal=0;
- const knownSeeds=(width===20&&height===10?CERTIFIED_2010:width===10&&height===20?CERTIFIED_2010.map(t=>({layout:transposeLayout(t.layout,20,10),words:t.words})):[]);
+ const seedGroups=[...LARGE_SEEDS,[20,10,CERTIFIED_2010]];
+ const knownSeeds=seedGroups.flatMap(([w,h,seeds])=>w===width&&h===height?seeds:h===width&&w===height?seeds.map(t=>({layout:transposeLayout(t.layout,w,h),words:t.words})):[]);
  const toLayout=raw=>raw.map(([dir,clue,exit,start,len])=>({dir,clue,exit,path:Array.from({length:len},(_,i)=>start+i*(dir==='h'?1:width))}));
  function build(layout,chosen){
   const cells=new Map(),placed=chosen.map(id=>pool[id]),used=new Set(placed.map(w=>w.word));let bends=0,doubles=0;
@@ -242,7 +275,9 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    }
    if(i<0){const chosen=ds.map(d=>d[0]);if(avoid.has(chosenIdentity(chosen))){repeated??=chosen;return false}result=chosen;return true}
    // Do not discard full grids from alternate layouts, even with fewer theme words.
-   const choice=ds[i].map(id=>({id,rank:(pool[id].filler?0:100)+pool[id].quality+random()*4})).sort((a,b)=>b.rank-a.rank);
+   const large=width*height>=240;
+   const support=large?links[i].map(([j,o,k])=>{const counts=new Uint32Array(26);for(const id of ds[j])counts[pool[id].word.charCodeAt(k)-65]++;return [o,counts]}):[];
+   const choice=ds[i].map(id=>({id,rank:large?(pool[id].filler?0:5)+pool[id].quality*.6+random()*3+support.reduce((v,[o,c])=>v+Math.log1p(c[pool[id].word.charCodeAt(o)-65]),0):(pool[id].filler?0:100)+pool[id].quality+random()*4})).sort((a,b)=>b.rank-a.rank);
    for(const {id} of choice){
     if(Date.now()>=stop)break;const ck=pool[id].clueKey;if(used.has(id)||usedClues.has(ck))continue;
     const next=ds.slice();next[i]=[id];const queue=[i];let ok=true;
@@ -266,10 +301,20 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    const candidate=build(toLayout(t.layout),t.ids);
    if(!best||candidate.score>best.score){best=candidate;candidate.stats.restarts=0;candidate.stats.nodes=0;onBest?.(candidate);}
  }
- let order=shuffled(layouts.map((_,i)=>i),random).sort((a,b)=>priority?Number(layouts[b].some(s=>s[4]===priority.length))-Number(layouts[a].some(s=>s[4]===priority.length)):0);
+ const scarcity=raw=>raw.reduce((v,s)=>v+Math.log1p(1000/Math.max(1,byLength.get(s[4])?.length||0))+(s[4]>8?4:0),0)/raw.length;
+ let order=shuffled(layouts.map((_,i)=>i),random).sort((a,b)=>width*height>=240?scarcity(layouts[a])-scarcity(layouts[b]):priority?Number(layouts[b].some(s=>s[4]===priority.length))-Number(layouts[a].some(s=>s[4]===priority.length)):0);
+ const related=[];
+ if(width*height>=240){
+  for(const [w,h,seeds] of seedGroups)for(const t of seeds)for(const flip of [false,true]){
+   const sw=flip?h:w,sh=flip?w:h;if(sw>width||sh>height||sw===width&&sh===height)continue;
+   const raw=flip?transposeLayout(t.layout,w,h):t.layout,bySlot=new Map();
+   raw.forEach(([d,c,e,start,len],i)=>{const id=unique.get(t.words[i])?.id;if(id!==undefined)bySlot.set(d+':'+(start%sw)+':'+Math.floor(start/sw)+':'+len,id)});
+   related.push(bySlot);
+  }
+ }
  let additional=0;
  while(Date.now()<deadline){
-  if(!best&&attempts>0&&attempts%Math.max(8,order.length*2)===0&&additional<4&&deadline-Date.now()>800){
+  if((!best||knownSeeds.length&&attempts>=8)&&attempts>0&&attempts%Math.max(8,order.length*2)===0&&additional<4&&deadline-Date.now()>800){
    additional++;const newLayouts=findStructures(width,height,random,Math.min(deadline,Date.now()+Math.min(2500,Math.floor((deadline-Date.now())*.18))),layouts);
    if(newLayouts.length){const offset=layouts.length;layouts=layouts.concat(newLayouts);order.push(...shuffled(newLayouts.map((_,i)=>i+offset),random))}
   }
@@ -282,7 +327,12 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   const warm=!!start&&attempts%3!==2&&start.ids.every(id=>id!==undefined);
   const target=warm?toLayout(start.layout):layout;
   let fixed=null;if(warm){const keep=.35+random()*.42;fixed=start.ids.map(id=>random()<keep?id:undefined)}
-  const stop=Math.min(deadline,Date.now()+(width*height>=180?Math.min(1200,Math.max(400,(deadline-Date.now())/8)):400)),chosen=solve(target,stop,!warm&&width!==height&&Math.floor(attempts/order.length)%2===0,!!priority&&Math.floor(attempts/order.length)%3!==2,fixed);attempts++;
+  else if(related.length&&attempts%3!==2){
+   const get=(map,s)=>map.get(s.dir+':'+(s.path[0]%width)+':'+Math.floor(s.path[0]/width)+':'+s.path.length);
+   const options=related.map(map=>({map,count:target.filter(s=>get(map,s)!==undefined).length})).sort((a,b)=>b.count-a.count);
+   if(options[0].count>=target.length*.2){const keep=.35+random()*.5,map=options[Math.floor(random()*Math.min(2,options.length))].map;fixed=target.map(s=>random()<keep?get(map,s):undefined)}
+  }
+  const stop=Math.min(deadline,Date.now()+(width*height>=240?Math.min(4000,Math.max(650,(deadline-Date.now())/5)):width*height>=180?Math.min(1800,Math.max(400,(deadline-Date.now())/8)):400)),chosen=solve(target,stop,!warm&&width*height<240&&width!==height&&Math.floor(attempts/order.length)%2===0,!!priority&&Math.floor(attempts/order.length)%3!==2,fixed);attempts++;
   if(chosen){let g=build(target,chosen);if(!best||g.score>best.score){best=g;g.stats.restarts=attempts;g.stats.nodes=nodesTotal;onBest?.(g);}}
   if(!allowFiller&&attempts>=layouts.length*2)break;
  }
