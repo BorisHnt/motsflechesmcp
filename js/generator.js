@@ -247,13 +247,13 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
  const n=width*height,key=p=>p%width+','+Math.floor(p/width);
  const unique=new Map();
  if(allowFiller)for(const w of baseFillers)if(w.word.length>=2&&w.word.length<=maxLength&&!unique.has(w.word))unique.set(w.word,{...w,filler:true});
- if(allowFiller)for(const w of bankFillers)if(w.word.length>=2&&w.word.length<=maxLength&&!unique.has(w.word))unique.set(w.word,{...w,filler:true});
+ if(allowFiller)for(const w of bankFillers)if(w.word.length>=2&&w.word.length<=maxLength&&(!unique.has(w.word)||w.thematic))unique.set(w.word,{...w,filler:!w.thematic});
  if(allowFiller)for(const w of customFillers)if(w.word.length>=2&&w.word.length<=maxLength)unique.set(w.word,{...w,filler:true,custom:true});
  for(const w of words)if(w.word.length>=2&&w.word.length<=maxLength)unique.set(w.word,{...w,filler:false});
  const pool=[...unique.values()], byLength=new Map(),cluePeers=new Map();
- pool.forEach((w,id)=>{w.id=id;w.clueKey=clueIdentity(w.clue);cluePeers.set(w.clueKey,(cluePeers.get(w.clueKey)||0)+1);w.quality=w.filler?(w.custom?5:/anglais|abrégé|sigle|latin|ancien|espagnol|allemand|italien/i.test(w.clue)?0:2):7;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(id)});
+ pool.forEach((w,id)=>{w.id=id;w.clueKey=clueIdentity(w.clue);cluePeers.set(w.clueKey,(cluePeers.get(w.clueKey)||0)+1);w.quality=w.filler?(Number.isInteger(w.difficulty)?8-2*w.difficulty:w.custom?5:/anglais|abrégé|sigle|latin|ancien|espagnol|allemand|italien/i.test(w.clue)?0:2):7;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(id)});
  const letters=pool.map(w=>[...w.word].map(ch=>1<<(ch.charCodeAt(0)-65)));
- let best=null,attempts=0,nodesTotal=0;
+ let best=null,bestState=null,attempts=0,nodesTotal=0;
  const seedGroups=[...LARGE_SEEDS,...EASY_SEEDS,[20,10,CERTIFIED_2010]];
  const knownSeeds=seedGroups.flatMap(([w,h,seeds])=>w===width&&h===height?(w===h?seeds.concat(seeds.map(t=>({layout:transposeLayout(t.layout,w,h),words:t.words}))):seeds):h===width&&w===height?seeds.map(t=>({layout:transposeLayout(t.layout,w,h),words:t.words})):[]);
  const toLayout=raw=>raw.map(([dir,clue,exit,start,len])=>({dir,clue,exit,path:Array.from({length:len},(_,i)=>start+i*(dir==='h'?1:width))}));
@@ -274,7 +274,7 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   const stat=topologyStats(cells,placed,width,height),theme=placed.filter(w=>!w.filler).length;
   if(cells.size!==n||stat.uncrossed!==0||stat.components!==1||stat.separationBars!==0)throw Error('La grille croisée n’est pas complète');
   const fingerprint=gridIdentity(cells,width,height),mask=shapeMask(cells,width,height),shapeFingerprint=hashString(width+'x'+height+'|'+mask),distance=shapeDistance(mask,avoidShapeMasks),mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
-  const score=1e9+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?20000000+distance*30000:0)+mixedThemes*12000+(avoid.size&&!avoid.has(fingerprint)?5000000:0)+(priority&&used.has(priority)?2000000:0)+theme*10000+(width>=12?placed.filter(w=>!w.filler&&w.word.length>=8).length*30000:0)+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
+  const score=1e9+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?900000+distance*2500:0)+mixedThemes*12000+(avoid.size&&!avoid.has(fingerprint)?250000:0)+(priority&&used.has(priority)?2000000:0)+theme*100000+(width>=12?placed.filter(w=>!w.filler&&w.word.length>=8).length*30000:0)+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
   return {cells,placed,fingerprint,shapeFingerprint,shapeMask:mask,pending:words.filter(w=>!used.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied:n,empty:0,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:100,mixedThemes,...stat,layoutMode:'crossed',strict:true}}
  }
  function solve(layout,stop,forceLong=false,forcePriority=false,warm=null){
@@ -312,7 +312,7 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    // Do not discard full grids from alternate layouts, even with fewer theme words.
    const large=width*height>=240;
    const support=large?links[i].map(([j,o,k])=>{const counts=new Uint32Array(26);for(const id of ds[j])counts[pool[id].word.charCodeAt(k)-65]++;return [o,counts]}):[];
-   const choice=ds[i].map(id=>({id,rank:large?(pool[id].filler?0:5)+pool[id].quality*.6+random()*3+support.reduce((v,[o,c])=>v+Math.log1p(c[pool[id].word.charCodeAt(o)-65]),0):(pool[id].filler?0:100)+pool[id].quality+random()*4})).sort((a,b)=>b.rank-a.rank);
+   const choice=ds[i].map(id=>({id,rank:large?(pool[id].filler?0:17)+pool[id].quality*.6+random()*3+support.reduce((v,[o,c])=>v+Math.log1p(c[pool[id].word.charCodeAt(o)-65]),0):(pool[id].filler?0:100)+pool[id].quality+random()*4})).sort((a,b)=>b.rank-a.rank);
    for(const {id} of choice){
     if(Date.now()>=stop)break;const ck=pool[id].clueKey;if(used.has(id)||usedClues.has(ck))continue;
     const next=ds.slice();next[i]=[id];const queue=[i];let ok=true;
@@ -334,7 +334,7 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
  for(const t of starters){
    if(t.ids.some(id=>id===undefined)||new Set(t.ids.map(id=>pool[id].clueKey)).size!==t.ids.length)continue;
    const candidate=build(toLayout(t.layout),t.ids);
-   if(!best||candidate.score>best.score){best=candidate;candidate.stats.restarts=0;candidate.stats.nodes=0;onBest?.(candidate);}
+   if(!best||candidate.score>best.score){best=candidate;bestState={layout:toLayout(t.layout),chosen:t.ids};candidate.stats.restarts=0;candidate.stats.nodes=0;onBest?.(candidate);}
  }
  const scarcity=raw=>raw.reduce((v,s)=>v+Math.log1p(1000/Math.max(1,byLength.get(s[4])?.length||0))+(s[4]>8?4:0),0)/raw.length;
  const shapePenalty=raw=>Number(avoidShapes.has(rawShape(raw,width,height)));
@@ -347,6 +347,32 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    raw.forEach(([d,c,e,start,len],i)=>{const id=unique.get(t.words[i])?.id;if(id!==undefined)bySlot.set(d+':'+(start%sw)+':'+Math.floor(start/sw)+':'+len,id)});
    related.push(bySlot);
   }
+ }
+ // Refine a valid fill around one unused thematic word. Keep the rest of the
+ // puzzle fixed, free its crossing neighbours (and a small repair ring), then
+ // verify the complete grid with the same exact solver.
+ function thematicRefill(state){
+  if(!state)return null;
+  const {layout,chosen}=state,used=new Set(chosen),unused=pool.filter(w=>!w.filler&&!used.has(w.id));
+  if(!unused.length)return null;
+  const choices=[];
+  for(let i=0;i<layout.length;i++)if(pool[chosen[i]].filler){
+   const current=pool[chosen[i]].word;
+   for(const w of unused)if(w.word.length===current.length){
+    let same=0;for(let j=0;j<current.length;j++)same+=Number(current[j]===w.word[j]);
+    choices.push({i,id:w.id,rank:same/current.length+random()*.32});
+   }
+  }
+  if(!choices.length)return null;
+  choices.sort((a,b)=>b.rank-a.rank);
+  const {i,id}=choices[Math.floor(random()*Math.min(12,choices.length))],paths=new Map();
+  layout.forEach((s,j)=>s.path.forEach(p=>{if(!paths.has(p))paths.set(p,[]);paths.get(p).push(j)}));
+  const free=new Set([i]),old=pool[chosen[i]].word,fresh=pool[id].word;
+  layout[i].path.forEach((p,o)=>{if(old[o]!==fresh[o])for(const j of paths.get(p))free.add(j)});
+  const ring=[...free];
+  for(const j of ring)for(const p of layout[j].path)for(const k of paths.get(p))if(pool[chosen[k]].filler&&random()<.60)free.add(k);
+  const fixed=chosen.map((v,j)=>free.has(j)?undefined:v);fixed[i]=id;
+  return {layout,fixed}
  }
  let additional=0;
  if(avoidShapes.size&&layouts.every(l=>shapePenalty(l))&&deadline-Date.now()>500){
@@ -365,16 +391,18 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   // Now and then pin part of a certified solution, leaving a random connected
   // neighbourhood free to refill. Alternate with unconstrained layout search.
   const novel=avoidShapes.size&&!shapePenalty(raw);
-  const warm=!!start&&!novel&&attempts%3!==2&&start.ids.every(id=>id!==undefined);
-  const target=warm?toLayout(start.layout):layout;
+  const warm=!!start&&!novel&&attempts%3!==2&&start.ids.filter(id=>id!==undefined).length>=start.ids.length*.55;
+  let target=warm?toLayout(start.layout):layout;
   let fixed=null;if(warm){const keep=.35+random()*.42;fixed=start.ids.map(id=>random()<keep?id:undefined)}
   else if(related.length&&attempts%3!==2){
    const get=(map,s)=>map.get(s.dir+':'+(s.path[0]%width)+':'+Math.floor(s.path[0]/width)+':'+s.path.length);
    const options=related.map(map=>({map,count:target.filter(s=>get(map,s)!==undefined).length})).sort((a,b)=>b.count-a.count);
    if(options[0].count>=target.length*.2){const close=options[0].count>=target.length*.85,keep=close?.80+random()*.16:.35+random()*.5,map=close?options[0].map:options[Math.floor(random()*Math.min(2,options.length))].map;fixed=target.map(s=>random()<keep?get(map,s):undefined)}
   }
-  const stop=Math.min(deadline,Date.now()+(width*height>=240?Math.min(4000,Math.max(650,(deadline-Date.now())/5)):width*height>=180?Math.min(1800,Math.max(400,(deadline-Date.now())/8)):400)),chosen=solve(target,stop,!warm&&width*height<240&&width!==height&&Math.floor(attempts/order.length)%2===0,!!priority&&Math.floor(attempts/order.length)%3!==2,fixed);attempts++;
-  if(chosen){let g=build(target,chosen);if(!best||g.score>best.score){best=g;g.stats.restarts=attempts;g.stats.nodes=nodesTotal;onBest?.(g);}}
+  const refine=bestState&&attempts%3===1&&(!avoidShapes.size||!avoidShapes.has(bestState&&best.shapeFingerprint))?thematicRefill(bestState):null;
+  if(refine){target=refine.layout;fixed=refine.fixed}
+  const stop=Math.min(deadline,Date.now()+(width*height>=240?Math.min(4000,Math.max(650,(deadline-Date.now())/5)):width*height>=180?Math.min(1800,Math.max(400,(deadline-Date.now())/8)):400)),chosen=solve(target,stop,!refine&&!warm&&width*height<240&&width!==height&&Math.floor(attempts/order.length)%2===0,!refine&&!!priority&&Math.floor(attempts/order.length)%3!==2,fixed);attempts++;
+  if(chosen){let g=build(target,chosen);if(!best||g.score>best.score){best=g;bestState={layout:target,chosen};g.stats.restarts=attempts;g.stats.nodes=nodesTotal;onBest?.(g);}}
   if(!allowFiller&&attempts>=layouts.length*2)break;
  }
  if(best){best.stats.restarts=attempts;best.stats.nodes=nodesTotal}
@@ -385,10 +413,10 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
   const n=width*height, started=Date.now(), deadline=started+budgetMs, key=(x,y)=>x+','+y;
   const xy=p=>[p%width,Math.floor(p/width)], index=(x,y)=>x>=0&&x<width&&y>=0&&y<height?y*width+x:-1;
   const unique=new Map(); for(const w of words)if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,{...w,filler:false});
-  if(allowFiller)for(const w of [...customFillers,...baseFillers,...bankFillers])if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&!unique.has(w.word))unique.set(w.word,{...w,filler:true});
+  if(allowFiller)for(const w of [...customFillers,...baseFillers,...bankFillers])if(w.word.length>=2&&w.word.length<=Math.max(width,height)&&(!unique.has(w.word)||w.thematic&&unique.get(w.word).filler))unique.set(w.word,{...w,filler:!w.thematic});
   const pool=[...unique.values()], byLength=new Map();
   pool.forEach((w,id)=>{w.id=id;w.clueKey=clueIdentity(w.clue);if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(w)});
-  for(const list of byLength.values())shuffled(list,random).sort((a,b)=>Number(a.filler)-Number(b.filler));
+  for(const list of byLength.values())shuffled(list,random).sort((a,b)=>Number(a.filler)-Number(b.filler)||(a.difficulty??3)-(b.difficulty??3));
   const lengths=[...byLength.keys()].sort((a,b)=>b-a), board=Array(n).fill(null), used=new Set(),usedClues=new Set(), placements=[], skipped=new Set();
   let occupied=0,crosses=0,theme=0,bends=0, doubles=0,best=null, nodes=0,restarts=0;
   function geometry(start,len,arrow){
@@ -417,7 +445,7 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
         const bend=g.arrow.symbol!=='→'&&g.arrow.symbol!=='↓';
         const near=(p)=>{const [x,y]=xy(p);return [[x-1,y],[x+1,y],[x,y-1],[x,y+1]].reduce((s,[u,v])=>s+(index(u,v)>=0&&board[index(u,v)]?1:0),0)};
         // More coverage, crossings and shared definitions; mildly favor thematic words.
-        const score=fresh*2.35+cross*12+(c?3.5:0)+(w.filler?0:3)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2-(placements.length&&!cross?9:0);
+        const score=fresh*2.35+cross*12+(c?3.5:0)+(w.filler?0:10)+(w.filler?Math.max(0,4-(w.difficulty??3))*.45:0)+(bend?0.35:0)+near(g.clue)*0.3+random()*3.2-(placements.length&&!cross?9:0);
         out.push({...g,w,score,fresh,cross,bend});if(++count>=7&&cross===0)break;
       }
     }
@@ -444,7 +472,7 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
     const placed=placements.map(g=>g.w), placedWords=new Set(placed.map(w=>w.word)), topology=topologyStats(cells,placed,width,height);
     const fingerprint=occupied===n?gridIdentity(cells,width,height):null,mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
     const shapeFingerprint=shapeIdentity(cells,width,height);
-    const score=occupied*1000000+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?400000:0)+mixedThemes*50+crosses*300+theme*40+doubles*4+bends*0.4+placements.length-topology.components*700-topology.isolatedWords*250-topology.separationBars*150+(fingerprint&&avoid.size&&!avoid.has(fingerprint)?250000:0);
+    const score=occupied*1000000+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?400000:0)+mixedThemes*50+crosses*300+theme*500+doubles*4+bends*0.4+placements.length-topology.components*700-topology.isolatedWords*250-topology.separationBars*150+(fingerprint&&avoid.size&&!avoid.has(fingerprint)?250000:0);
     if(best&&score<=best.score)return;
     best={cells,placed,fingerprint,pending:words.filter(w=>!placedWords.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied,empty:n-occupied,crossings:crosses,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:Math.round(1000*occupied/n)/10,mixedThemes,...topology,layoutMode:'dense',strict:false,restarts,nodes}};onBest?.(best);
   }
