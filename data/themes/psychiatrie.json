@@ -1,0 +1,1195 @@
+{
+  "id": "psychiatrie",
+  "label": "Psychiatrie et psychopharmacologie",
+  "group": "Santé",
+  "adult": false,
+  "sources": [
+    "https://www.who.int/fr/news-room/fact-sheets/detail/mental-disorders",
+    "https://www.psycom.org/sinformer/le-retablissement/les-medicaments/les-medicaments-psychotropes/",
+    "https://base-donnees-publique.medicaments.gouv.fr/",
+    "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/troubles-bipolaires/"
+  ],
+  "note": "Vocabulaire éducatif, sans conseil de traitement ni posologie. Les dénominations commerciales ne présument pas de la disponibilité actuelle.",
+  "rows": [
+    [
+      "PSYCHIATRIE",
+      "Spécialité médicale consacrée à la santé mentale"
+    ],
+    [
+      "PSYCHIATRE",
+      "Médecin spécialisé dans les troubles psychiques"
+    ],
+    [
+      "PSYCHOLOGIE",
+      "Discipline qui étudie le fonctionnement psychique et les comportements"
+    ],
+    [
+      "PSYCHOLOGUE",
+      "Professionnel formé en psychologie"
+    ],
+    [
+      "PSYCHOTHERAPIE",
+      "Accompagnement thérapeutique utilisant des méthodes psychologiques"
+    ],
+    [
+      "PSY",
+      "Appellation familière d'un professionnel de la santé mentale"
+    ],
+    [
+      "SANTE",
+      "État ou domaine du bien-être physique et mental"
+    ],
+    [
+      "MENTAL",
+      "Relatif au fonctionnement de l'esprit"
+    ],
+    [
+      "PSYCHISME",
+      "Ensemble des activités mentales"
+    ],
+    [
+      "CLINIQUE",
+      "Étude des signes observés chez une personne"
+    ],
+    [
+      "DIAGNOSTIC",
+      "Identification clinique d'un trouble ou d'une maladie"
+    ],
+    [
+      "SYMPTOME",
+      "Manifestation ressentie ou observée d'un problème de santé"
+    ],
+    [
+      "SIGNE",
+      "Indice clinique observable"
+    ],
+    [
+      "SYNDROME",
+      "Ensemble de signes et symptômes associés"
+    ],
+    [
+      "ANAMNESE",
+      "Recueil de l'histoire médicale et personnelle"
+    ],
+    [
+      "ENTRETIEN",
+      "Échange verbal entre patient et professionnel"
+    ],
+    [
+      "BILAN",
+      "Évaluation d'un ensemble d'informations"
+    ],
+    [
+      "EVALUATION",
+      "Appréciation méthodique d'une situation"
+    ],
+    [
+      "ECHELLE",
+      "Instrument permettant de mesurer un niveau de symptômes"
+    ],
+    [
+      "TEST",
+      "Épreuve utilisée dans certaines évaluations psychologiques"
+    ],
+    [
+      "SCORE",
+      "Résultat chiffré obtenu à une évaluation"
+    ],
+    [
+      "DSM",
+      "Manuel américain de classification des troubles mentaux"
+    ],
+    [
+      "CIM",
+      "Classification internationale des maladies"
+    ],
+    [
+      "OMS",
+      "Organisation mondiale de la santé"
+    ],
+    [
+      "COMORBIDITE",
+      "Coexistence de plusieurs troubles ou maladies"
+    ],
+    [
+      "EPISODE",
+      "Période au cours de laquelle un ensemble de symptômes se manifeste"
+    ],
+    [
+      "CRISE",
+      "Période de déstabilisation aiguë"
+    ],
+    [
+      "CHRONIQUE",
+      "Qui persiste dans le temps"
+    ],
+    [
+      "AIGU",
+      "Qui apparaît sur une période courte ou intense"
+    ],
+    [
+      "REMISSION",
+      "Atténuation ou disparition des manifestations cliniques"
+    ],
+    [
+      "RECHUTE",
+      "Réapparition d'un trouble après une amélioration"
+    ],
+    [
+      "RETABLISSEMENT",
+      "Processus personnel de reprise d'une vie satisfaisante"
+    ],
+    [
+      "PRONOSTIC",
+      "Estimation de l'évolution possible d'un état de santé"
+    ],
+    [
+      "TROUBLE",
+      "Perturbation cliniquement significative du fonctionnement"
+    ],
+    [
+      "DEPRESSION",
+      "Trouble pouvant associer humeur triste et perte d'intérêt"
+    ],
+    [
+      "DYSTHYMIE",
+      "Terme associé à une forme persistante de dépression"
+    ],
+    [
+      "ANXIETE",
+      "État d'inquiétude ou d'appréhension"
+    ],
+    [
+      "ANGOISSE",
+      "Sentiment de peur ou de détresse intense"
+    ],
+    [
+      "PANIQUE",
+      "Montée brutale d'une peur intense"
+    ],
+    [
+      "PHOBIE",
+      "Peur marquée d'une situation ou d'un objet"
+    ],
+    [
+      "AGORAPHOBIE",
+      "Peur liée à certaines situations où s'échapper ou recevoir de l'aide paraît difficile"
+    ],
+    [
+      "CLAUSTROPHOBIE",
+      "Peur intense des lieux fermés"
+    ],
+    [
+      "ACROPHOBIE",
+      "Peur excessive des hauteurs"
+    ],
+    [
+      "TAG",
+      "Sigle du trouble anxieux généralisé"
+    ],
+    [
+      "TOC",
+      "Sigle du trouble obsessionnel-compulsif"
+    ],
+    [
+      "OCD",
+      "Abréviation anglaise du trouble obsessionnel-compulsif"
+    ],
+    [
+      "OBSESSION",
+      "Pensée intrusive et récurrente difficile à écarter"
+    ],
+    [
+      "COMPULSION",
+      "Comportement ou acte mental répété selon un sentiment d'obligation"
+    ],
+    [
+      "RITUEL",
+      "Suite d'actes accomplis selon un ordre déterminé"
+    ],
+    [
+      "EVITEMENT",
+      "Stratégie consistant à ne pas affronter certaines situations"
+    ],
+    [
+      "RUMINATION",
+      "Pensées répétitives tournant autour d'un sujet"
+    ],
+    [
+      "BIPOLARITE",
+      "Trouble de l'humeur caractérisé par des épisodes de polarités différentes"
+    ],
+    [
+      "BIPOLAIRE",
+      "Qualificatif d'un trouble pouvant associer des épisodes maniaques ou hypomaniaques et dépressifs"
+    ],
+    [
+      "MANIE",
+      "Épisode d'humeur anormalement élevée ou irritable avec augmentation de l'activité"
+    ],
+    [
+      "HYPOMANIE",
+      "Épisode d'élévation de l'humeur moins sévère que la manie"
+    ],
+    [
+      "CYCLOTHYMIE",
+      "Trouble caractérisé par des fluctuations prolongées de l'humeur"
+    ],
+    [
+      "HUMEUR",
+      "Tonalité émotionnelle relativement durable"
+    ],
+    [
+      "AFFECT",
+      "Expression ou expérience d'un état émotionnel"
+    ],
+    [
+      "EMOTION",
+      "Réaction psychique et physiologique à une situation"
+    ],
+    [
+      "EUPHORIE",
+      "Sentiment d'exaltation et de bien-être intense"
+    ],
+    [
+      "IRRITABILITE",
+      "Tendance à réagir facilement par de l'agacement"
+    ],
+    [
+      "LABILITE",
+      "Variabilité rapide de l'expression émotionnelle"
+    ],
+    [
+      "ANHEDONIE",
+      "Diminution de la capacité à éprouver du plaisir"
+    ],
+    [
+      "APATHIE",
+      "Réduction de la motivation ou de l'initiative"
+    ],
+    [
+      "ABOULIE",
+      "Diminution marquée de l'élan volontaire"
+    ],
+    [
+      "ASTHENIE",
+      "Fatigue ou faiblesse inhabituelle"
+    ],
+    [
+      "FATIGUE",
+      "Sensation de diminution des ressources physiques ou mentales"
+    ],
+    [
+      "MELANCOLIE",
+      "Terme clinique ou historique lié à certaines dépressions sévères"
+    ],
+    [
+      "CULPABILITE",
+      "Sentiment d'avoir commis une faute"
+    ],
+    [
+      "HONTE",
+      "Émotion liée au sentiment d'être jugé négativement"
+    ],
+    [
+      "ESTIME",
+      "Appréciation positive de soi-même ou d'autrui"
+    ],
+    [
+      "STRESS",
+      "Réponse de l'organisme à une contrainte"
+    ],
+    [
+      "TRAUMA",
+      "Expérience ou événement vécu comme profondément éprouvant"
+    ],
+    [
+      "TRAUMATISME",
+      "Atteinte psychique ou physique consécutive à un événement"
+    ],
+    [
+      "TSPT",
+      "Sigle du trouble de stress post-traumatique"
+    ],
+    [
+      "PTSD",
+      "Abréviation anglaise du trouble de stress post-traumatique"
+    ],
+    [
+      "FLASHBACK",
+      "Impression de revivre soudainement un événement passé"
+    ],
+    [
+      "CAUCHEMAR",
+      "Rêve inquiétant associé à des émotions négatives"
+    ],
+    [
+      "HYPERVIGILANCE",
+      "État de vigilance accrue et persistante"
+    ],
+    [
+      "DISSOCIATION",
+      "Altération de l'intégration de certaines fonctions psychiques"
+    ],
+    [
+      "TDI",
+      "Sigle du trouble dissociatif de l'identité"
+    ],
+    [
+      "DEPERSONNALISATION",
+      "Impression de détachement de soi-même"
+    ],
+    [
+      "DEREALISATION",
+      "Impression que l'environnement est irréel ou distant"
+    ],
+    [
+      "AMNESIE",
+      "Altération de la mémoire"
+    ],
+    [
+      "MEMOIRE",
+      "Capacité à conserver et retrouver des informations"
+    ],
+    [
+      "ATTENTION",
+      "Capacité à orienter ses ressources cognitives"
+    ],
+    [
+      "CONCENTRATION",
+      "Maintien de l'attention sur une tâche"
+    ],
+    [
+      "IMPULSIVITE",
+      "Tendance à agir sans délibération suffisante"
+    ],
+    [
+      "HYPERACTIVITE",
+      "Niveau d'activité motrice ou comportementale élevé"
+    ],
+    [
+      "TDAH",
+      "Sigle du trouble du déficit de l'attention avec ou sans hyperactivité"
+    ],
+    [
+      "TSA",
+      "Sigle du trouble du spectre de l'autisme"
+    ],
+    [
+      "AUTISME",
+      "Condition neurodéveloppementale notamment associée à des particularités sociales et sensorielles"
+    ],
+    [
+      "AUTISTE",
+      "Personne autiste, c'est-à-dire située sur le spectre de l'autisme"
+    ],
+    [
+      "AUDHD",
+      "Terme communautaire désignant la coexistence de l'autisme et du TDAH"
+    ],
+    [
+      "NEURODIVERSITE",
+      "Diversité des fonctionnements neurologiques"
+    ],
+    [
+      "NEUROATYPIE",
+      "Terme décrivant un fonctionnement neurologique minoritaire"
+    ],
+    [
+      "STIMMING",
+      "Terme anglais désignant des comportements répétitifs d'autorégulation"
+    ],
+    [
+      "SENSORIEL",
+      "Relatif au traitement des informations des sens"
+    ],
+    [
+      "HYPERSENSIBILITE",
+      "Sensibilité accentuée à certains stimuli"
+    ],
+    [
+      "TIC",
+      "Mouvement ou production vocale répétitive difficile à contrôler"
+    ],
+    [
+      "TOURETTE",
+      "Nom associé à un syndrome caractérisé par des tics moteurs et vocaux"
+    ],
+    [
+      "DYSLEXIE",
+      "Trouble neurodéveloppemental touchant notamment la lecture"
+    ],
+    [
+      "DYSPRAXIE",
+      "Terme couramment associé à un trouble développemental de la coordination"
+    ],
+    [
+      "DYSORTHOGRAPHIE",
+      "Difficultés durables touchant l'apprentissage de l'orthographe"
+    ],
+    [
+      "DYSCALCULIE",
+      "Trouble durable lié à l'apprentissage des mathématiques"
+    ],
+    [
+      "PSYCHOSE",
+      "État pouvant comporter une altération du rapport à la réalité"
+    ],
+    [
+      "SCHIZOPHRENIE",
+      "Trouble psychique pouvant affecter perceptions, pensée et motivation"
+    ],
+    [
+      "DELIRE",
+      "Ensemble d'idées délirantes"
+    ],
+    [
+      "HALLUCINATION",
+      "Perception vécue sans stimulus externe correspondant"
+    ],
+    [
+      "PARANOIA",
+      "Méfiance marquée pouvant s'accompagner d'idées de persécution"
+    ],
+    [
+      "CATATONIE",
+      "Syndrome pouvant toucher la motricité et le comportement"
+    ],
+    [
+      "ALOGIE",
+      "Réduction de la quantité ou du contenu du discours"
+    ],
+    [
+      "BRADYPSYCHIE",
+      "Ralentissement du cours de la pensée"
+    ],
+    [
+      "ECHOLALIE",
+      "Répétition de paroles entendues"
+    ],
+    [
+      "PERSEVERATION",
+      "Répétition persistante d'une réponse ou d'une action"
+    ],
+    [
+      "TCA",
+      "Sigle des troubles des conduites alimentaires"
+    ],
+    [
+      "ANOREXIE",
+      "Diminution ou perte d'appétit"
+    ],
+    [
+      "BOULIMIE",
+      "Trouble associant des épisodes de perte de contrôle alimentaire et des comportements compensatoires"
+    ],
+    [
+      "HYPERPHAGIE",
+      "Consommation excessive d'aliments"
+    ],
+    [
+      "ORTHOREXIE",
+      "Terme décrivant une préoccupation envahissante pour l'alimentation jugée saine"
+    ],
+    [
+      "SOMMEIL",
+      "État physiologique cyclique de repos"
+    ],
+    [
+      "INSOMNIE",
+      "Difficulté à initier ou maintenir le sommeil"
+    ],
+    [
+      "HYPERSOMNIE",
+      "Somnolence excessive ou besoin de sommeil accru"
+    ],
+    [
+      "SOMNOLENCE",
+      "Tendance à s'endormir"
+    ],
+    [
+      "NARCOLEPSIE",
+      "Trouble neurologique associé à une somnolence diurne excessive"
+    ],
+    [
+      "ADDICTION",
+      "Trouble associé à une perte de contrôle malgré des conséquences"
+    ],
+    [
+      "SEVRAGE",
+      "Réduction ou arrêt d'une consommation"
+    ],
+    [
+      "CRAVING",
+      "Envie impérieuse de consommer"
+    ],
+    [
+      "DEPENDANCE",
+      "Besoin persistant lié à un produit ou comportement"
+    ],
+    [
+      "THERAPIE",
+      "Ensemble d'interventions visant une amélioration"
+    ],
+    [
+      "TCC",
+      "Sigle des thérapies cognitives et comportementales"
+    ],
+    [
+      "CBT",
+      "Abréviation anglaise des thérapies cognitives et comportementales"
+    ],
+    [
+      "TCD",
+      "Sigle de la thérapie comportementale dialectique"
+    ],
+    [
+      "DBT",
+      "Abréviation anglaise de la thérapie comportementale dialectique"
+    ],
+    [
+      "EMDR",
+      "Sigle d'une psychothérapie utilisant notamment des stimulations bilatérales"
+    ],
+    [
+      "ACT",
+      "Sigle de la thérapie d'acceptation et d'engagement"
+    ],
+    [
+      "PSYCHOEDUCATION",
+      "Information structurée sur un trouble et sa prise en charge"
+    ],
+    [
+      "PSYCHANALYSE",
+      "Approche clinique issue des travaux de Freud"
+    ],
+    [
+      "FREUD",
+      "Fondateur historique de la psychanalyse"
+    ],
+    [
+      "JUNG",
+      "Psychiatre à l'origine de la psychologie analytique"
+    ],
+    [
+      "BECK",
+      "Psychiatre associé au développement de la thérapie cognitive"
+    ],
+    [
+      "COGNITION",
+      "Ensemble des processus d'acquisition et de traitement de l'information"
+    ],
+    [
+      "COGNITIF",
+      "Relatif notamment à la pensée, la mémoire et l'attention"
+    ],
+    [
+      "COMPORTEMENT",
+      "Manière observable d'agir"
+    ],
+    [
+      "EXPOSITION",
+      "Technique thérapeutique impliquant un contact progressif avec des situations redoutées"
+    ],
+    [
+      "MEDITATION",
+      "Pratique d'entraînement de l'attention"
+    ],
+    [
+      "PLEINECONSCIENCE",
+      "Attention portée à l'expérience du moment présent"
+    ],
+    [
+      "RELAXATION",
+      "Méthodes destinées à diminuer la tension"
+    ],
+    [
+      "REMOBILISATION",
+      "Reprise progressive d'activités ou de projets"
+    ],
+    [
+      "ALLIANCE",
+      "Lien de collaboration dans une relation thérapeutique"
+    ],
+    [
+      "EMPATHIE",
+      "Capacité à comprendre le vécu d'autrui"
+    ],
+    [
+      "ECOUTE",
+      "Attention accordée à la parole d'une personne"
+    ],
+    [
+      "SOUTIEN",
+      "Accompagnement apporté dans une période difficile"
+    ],
+    [
+      "ENTOURAGE",
+      "Personnes proches d'un individu"
+    ],
+    [
+      "AIDANT",
+      "Personne qui accompagne un proche dans la vie quotidienne"
+    ],
+    [
+      "PAIR",
+      "Personne apportant un soutien à partir de son expérience vécue"
+    ],
+    [
+      "PAIRAIDANCE",
+      "Accompagnement par une personne ayant une expérience vécue comparable"
+    ],
+    [
+      "SOINS",
+      "Actions et accompagnements destinés à améliorer la santé"
+    ],
+    [
+      "CMP",
+      "Centre médico-psychologique"
+    ],
+    [
+      "CATTP",
+      "Centre d'accueil thérapeutique à temps partiel"
+    ],
+    [
+      "HDJ",
+      "Abréviation d'hôpital de jour"
+    ],
+    [
+      "CHU",
+      "Centre hospitalier universitaire"
+    ],
+    [
+      "IDE",
+      "Infirmier ou infirmière diplômé d'État"
+    ],
+    [
+      "IPA",
+      "Infirmier ou infirmière en pratique avancée"
+    ],
+    [
+      "HOPITAL",
+      "Établissement assurant des soins médicaux"
+    ],
+    [
+      "CONSULTATION",
+      "Rendez-vous consacré à une évaluation ou un suivi"
+    ],
+    [
+      "HOSPITALISATION",
+      "Admission dans un établissement de santé"
+    ],
+    [
+      "ORDONNANCE",
+      "Document sur lequel figure une prescription médicale"
+    ],
+    [
+      "PRESCRIPTION",
+      "Acte par lequel un professionnel habilité indique un traitement"
+    ],
+    [
+      "OBSERVANCE",
+      "Terme décrivant le suivi d'un traitement convenu"
+    ],
+    [
+      "ADHERENCE",
+      "Concordance entre les décisions de soin et le suivi par la personne"
+    ],
+    [
+      "MEDICAMENT",
+      "Produit de santé possédant notamment des indications thérapeutiques"
+    ],
+    [
+      "MEDOC",
+      "Médicament, en langage familier"
+    ],
+    [
+      "MOLECULE",
+      "Ensemble d'atomes liés"
+    ],
+    [
+      "DCI",
+      "Dénomination commune internationale d'une substance active"
+    ],
+    [
+      "PRINCIPEACTIF",
+      "Composant responsable de l'action d'un médicament"
+    ],
+    [
+      "GENERIQUE",
+      "Médicament équivalent à un médicament de référence selon des critères réglementaires"
+    ],
+    [
+      "EXCIPIENT",
+      "Composant d'un médicament autre que son principe actif"
+    ],
+    [
+      "PSYCHOTROPE",
+      "Substance qui agit sur le système nerveux et le psychisme"
+    ],
+    [
+      "ANTIDEPRESSEUR",
+      "Médicament appartenant à une famille utilisée notamment dans la dépression"
+    ],
+    [
+      "ANXIOLYTIQUE",
+      "Médicament destiné notamment à diminuer certains symptômes anxieux"
+    ],
+    [
+      "ANTIPSYCHOTIQUE",
+      "Famille de médicaments utilisée notamment pour certains troubles psychotiques"
+    ],
+    [
+      "NEUROLEPTIQUE",
+      "Terme historiquement utilisé pour certains antipsychotiques"
+    ],
+    [
+      "THYMOREGULATEUR",
+      "Médicament destiné à stabiliser l'humeur dans certains troubles"
+    ],
+    [
+      "HYPNOTIQUE",
+      "Médicament utilisé dans certains troubles du sommeil"
+    ],
+    [
+      "SEDATIF",
+      "Produit pouvant diminuer la vigilance ou l'agitation"
+    ],
+    [
+      "BENZODIAZEPINE",
+      "Famille pharmacologique de certains anxiolytiques et hypnotiques"
+    ],
+    [
+      "BENZO",
+      "Abréviation familière de benzodiazépine"
+    ],
+    [
+      "ISRS",
+      "Inhibiteurs sélectifs de la recapture de la sérotonine"
+    ],
+    [
+      "IRSNA",
+      "Inhibiteurs de la recapture de la sérotonine et de la noradrénaline"
+    ],
+    [
+      "IMAO",
+      "Inhibiteurs de la monoamine oxydase"
+    ],
+    [
+      "TRICYCLIQUE",
+      "Famille d'antidépresseurs nommée d'après leur structure chimique"
+    ],
+    [
+      "SERTRALINE",
+      "Antidépresseur appartenant aux ISRS et principe actif du Zoloft"
+    ],
+    [
+      "PAROXETINE",
+      "ISRS associé notamment au nom Deroxat"
+    ],
+    [
+      "FLUOXETINE",
+      "ISRS associé au nom Prozac"
+    ],
+    [
+      "CITALOPRAM",
+      "Antidépresseur de la famille des ISRS"
+    ],
+    [
+      "ESCITALOPRAM",
+      "ISRS associé au nom Seroplex"
+    ],
+    [
+      "FLUVOXAMINE",
+      "Autre molécule antidépressive de la famille des ISRS"
+    ],
+    [
+      "VENLAFAXINE",
+      "Antidépresseur de la famille des IRSNA et principe actif d'Effexor"
+    ],
+    [
+      "DULOXETINE",
+      "Antidépresseur de type IRSNA aussi appelé Cymbalta sous une marque"
+    ],
+    [
+      "MIRTAZAPINE",
+      "Antidépresseur ne faisant pas partie des ISRS"
+    ],
+    [
+      "AMITRIPTYLINE",
+      "Antidépresseur tricyclique"
+    ],
+    [
+      "CLOMIPRAMINE",
+      "Tricyclique associé au nom Anafranil"
+    ],
+    [
+      "IMIPRAMINE",
+      "Molécule antidépressive historique de la famille des tricycliques"
+    ],
+    [
+      "VORTIOXETINE",
+      "Antidépresseur à action sérotoninergique multimodale"
+    ],
+    [
+      "AGOMELATINE",
+      "Antidépresseur agissant notamment sur des récepteurs mélatoninergiques"
+    ],
+    [
+      "LITHIUM",
+      "Élément chimique dont certains sels sont utilisés comme thymorégulateurs"
+    ],
+    [
+      "LAMOTRIGINE",
+      "Antiépileptique utilisé aussi dans la prise en charge du trouble bipolaire"
+    ],
+    [
+      "CARBAMAZEPINE",
+      "Antiépileptique possédant certains usages thymorégulateurs"
+    ],
+    [
+      "VALPROATE",
+      "Sel de l'acide valproïque utilisé notamment comme antiépileptique"
+    ],
+    [
+      "DIVALPROATE",
+      "Composé lié au valproate utilisé dans certains troubles de l'humeur"
+    ],
+    [
+      "RISPERIDONE",
+      "Antipsychotique associé au nom Risperdal"
+    ],
+    [
+      "OLANZAPINE",
+      "Antipsychotique associé au nom Zyprexa"
+    ],
+    [
+      "ARIPIPRAZOLE",
+      "Antipsychotique associé au nom Abilify"
+    ],
+    [
+      "QUETIAPINE",
+      "Antipsychotique associé au nom Xeroquel"
+    ],
+    [
+      "CLOZAPINE",
+      "Antipsychotique associé au nom Leponex"
+    ],
+    [
+      "HALOPERIDOL",
+      "Antipsychotique de la famille des butyrophénones"
+    ],
+    [
+      "AMISULPRIDE",
+      "Antipsychotique apparenté au sulpiride"
+    ],
+    [
+      "SULPIRIDE",
+      "Molécule antipsychotique de la famille des benzamides"
+    ],
+    [
+      "PALIPERIDONE",
+      "Métabolite actif de la rispéridone utilisé comme antipsychotique"
+    ],
+    [
+      "CHLORPROMAZINE",
+      "Antipsychotique historique de la famille des phénothiazines"
+    ],
+    [
+      "CYAMEMAZINE",
+      "Antipsychotique de la famille des phénothiazines"
+    ],
+    [
+      "ALPRAZOLAM",
+      "Benzodiazépine associée à la marque Xanax"
+    ],
+    [
+      "DIAZEPAM",
+      "Benzodiazépine associée notamment à la marque Valium"
+    ],
+    [
+      "LORAZEPAM",
+      "Benzodiazépine associée à la marque Temesta"
+    ],
+    [
+      "OXAZEPAM",
+      "Benzodiazépine associée à la marque Seresta"
+    ],
+    [
+      "BROMAZEPAM",
+      "Benzodiazépine associée à la marque Lexomil"
+    ],
+    [
+      "CLONAZEPAM",
+      "Benzodiazépine principalement connue comme antiépileptique"
+    ],
+    [
+      "CLOBAZAM",
+      "Benzodiazépine utilisée notamment en neurologie"
+    ],
+    [
+      "HYDROXYZINE",
+      "Antihistaminique possédant aussi certains usages anxiolytiques"
+    ],
+    [
+      "BUSPIRONE",
+      "Médicament anxiolytique distinct des benzodiazépines"
+    ],
+    [
+      "ZOLPIDEM",
+      "Hypnotique apparenté pharmacologiquement aux benzodiazépines"
+    ],
+    [
+      "ZOPICLONE",
+      "Hypnotique de la famille des cyclopyrrolones"
+    ],
+    [
+      "METHYLPHENIDATE",
+      "Psychostimulant utilisé notamment dans le TDAH"
+    ],
+    [
+      "ATOMOXETINE",
+      "Médicament non stimulant utilisé dans certains traitements du TDAH"
+    ],
+    [
+      "GUANFACINE",
+      "Agoniste alpha-2A adrénergique également utilisé dans certains traitements du TDAH"
+    ],
+    [
+      "MELATONINE",
+      "Hormone impliquée dans la régulation des rythmes veille-sommeil"
+    ],
+    [
+      "PSYCHOSTIMULANT",
+      "Substance stimulant certaines activités cérébrales"
+    ],
+    [
+      "ZOLOFT",
+      "Nom de marque associé à la sertraline"
+    ],
+    [
+      "DEROXAT",
+      "Nom de marque associé à la paroxétine"
+    ],
+    [
+      "PROZAC",
+      "Nom de marque associé à la fluoxétine"
+    ],
+    [
+      "SEROPLEX",
+      "Nom de marque associé à l'escitalopram"
+    ],
+    [
+      "EFFEXOR",
+      "Nom de marque associé à la venlafaxine"
+    ],
+    [
+      "CYMBALTA",
+      "Nom de marque associé à la duloxétine"
+    ],
+    [
+      "ANAFRANIL",
+      "Nom de marque associé à la clomipramine"
+    ],
+    [
+      "ABILIFY",
+      "Nom de marque associé à l'aripiprazole"
+    ],
+    [
+      "ZYPREXA",
+      "Nom de marque associé à l'olanzapine"
+    ],
+    [
+      "RISPERDAL",
+      "Nom de marque associé à la rispéridone"
+    ],
+    [
+      "XEROQUEL",
+      "Nom de marque associé à la quétiapine"
+    ],
+    [
+      "LEPONEX",
+      "Nom de marque associé à la clozapine"
+    ],
+    [
+      "HALDOL",
+      "Nom de marque associé à l'halopéridol"
+    ],
+    [
+      "XANAX",
+      "Nom de marque associé à l'alprazolam"
+    ],
+    [
+      "VALIUM",
+      "Nom de marque associé au diazépam"
+    ],
+    [
+      "TEMESTA",
+      "Nom de marque associé au lorazépam"
+    ],
+    [
+      "SERESTA",
+      "Nom de marque associé à l'oxazépam"
+    ],
+    [
+      "LEXOMIL",
+      "Nom de marque associé au bromazépam"
+    ],
+    [
+      "ATARAX",
+      "Nom de marque associé à l'hydroxyzine"
+    ],
+    [
+      "RITALINE",
+      "Nom de marque associé au méthylphénidate"
+    ],
+    [
+      "CONCERTA",
+      "Nom de marque d'une spécialité à base de méthylphénidate"
+    ],
+    [
+      "LAMICTAL",
+      "Nom de marque associé à la lamotrigine"
+    ],
+    [
+      "TEGRETOL",
+      "Nom de marque associé à la carbamazépine"
+    ],
+    [
+      "TERALITHE",
+      "Nom de marque associé à des médicaments à base de lithium"
+    ],
+    [
+      "ANOREXIEMENTALE",
+      "Trouble des conduites alimentaires caractérisé notamment par une restriction persistante des apports"
+    ],
+    [
+      "BORDERLINE",
+      "Terme associé au trouble de la personnalité limite"
+    ],
+    [
+      "TPL",
+      "Abréviation du trouble de la personnalité limite"
+    ],
+    [
+      "BPD",
+      "Abréviation anglaise du trouble de la personnalité borderline"
+    ],
+    [
+      "PERSONNALITE",
+      "Ensemble relativement stable de façons de ressentir, penser et agir"
+    ],
+    [
+      "HYPERPHAGIEBOULIMIQUE",
+      "Trouble associant des épisodes de perte de contrôle alimentaire sans compensation régulière"
+    ],
+    [
+      "LOGORRHEE",
+      "Discours particulièrement abondant"
+    ],
+    [
+      "AKATHISIE",
+      "Impatience motrice avec difficulté à rester immobile, parfois liée à un médicament"
+    ],
+    [
+      "DYSKINESIE",
+      "Mouvements anormaux involontaires"
+    ],
+    [
+      "TREMBLEMENT",
+      "Mouvement oscillatoire involontaire"
+    ],
+    [
+      "EFFETINDESIRABLE",
+      "Réaction nocive ou non recherchée associée à un médicament"
+    ],
+    [
+      "ECT",
+      "Sigle de l'électroconvulsivothérapie"
+    ],
+    [
+      "TMS",
+      "Sigle anglais de la stimulation magnétique transcrânienne"
+    ],
+    [
+      "SYNAPSE",
+      "Zone de communication entre des cellules nerveuses"
+    ],
+    [
+      "NEURONE",
+      "Cellule permettant la transmission de signaux nerveux"
+    ],
+    [
+      "CORTEX",
+      "Couche externe du cerveau"
+    ],
+    [
+      "AMYGDALE",
+      "Structure cérébrale impliquée notamment dans le traitement des émotions"
+    ],
+    [
+      "HIPPOCAMPE",
+      "Structure cérébrale jouant un rôle dans certaines formes de mémoire"
+    ],
+    [
+      "DOPAMINE",
+      "Neurotransmetteur impliqué notamment dans la motivation et le mouvement"
+    ],
+    [
+      "SEROTONINE",
+      "Neurotransmetteur impliqué entre autres dans l'humeur et le sommeil"
+    ],
+    [
+      "NORADRENALINE",
+      "Neurotransmetteur notamment associé à la vigilance"
+    ],
+    [
+      "ADRENALINE",
+      "Hormone et neurotransmetteur impliqués dans la réponse au stress"
+    ],
+    [
+      "GABA",
+      "Sigle de l'acide gamma-aminobutyrique, neurotransmetteur inhibiteur"
+    ],
+    [
+      "GLUTAMATE",
+      "Principal neurotransmetteur excitateur dans le cerveau"
+    ],
+    [
+      "CORTISOL",
+      "Hormone stéroïdienne impliquée dans la réponse au stress"
+    ],
+    [
+      "ACETYLCHOLINE",
+      "Neurotransmetteur notamment impliqué dans l'attention et la mémoire"
+    ],
+    [
+      "NMDA",
+      "Sigle désignant un type de récepteur du glutamate"
+    ],
+    [
+      "AMPA",
+      "Sigle désignant une autre famille de récepteurs du glutamate"
+    ],
+    [
+      "BDNF",
+      "Facteur neurotrophique dérivé du cerveau, sigle anglais"
+    ],
+    [
+      "BUPROPION",
+      "Molécule utilisée notamment dans certaines prises en charge de la dépression"
+    ],
+    [
+      "VALPROMIDE",
+      "Dérivé de l'acide valproïque utilisé notamment comme thymorégulateur"
+    ],
+    [
+      "DEPAKINE",
+      "Nom de marque associé au valproate de sodium"
+    ],
+    [
+      "DEPAMIDE",
+      "Nom de marque associé au valpromide"
+    ]
+  ]
+}

@@ -1,0 +1,902 @@
+{
+  "id": "drogues",
+  "label": "Drogues et substances psychoactives",
+  "group": "Thèmes +18",
+  "adult": true,
+  "sources": [
+    "https://www.drogues-info-service.fr/Tout-savoir-sur-les-drogues/Le-dico-des-drogues",
+    "https://www.drogues-info-service.fr/Tout-savoir-sur-les-drogues/Les-drogues-et-leur-consommation/Qu-est-ce-qu-une-drogue",
+    "https://www.ofdt.fr/glossaire/hallucinogene"
+  ],
+  "note": "Vocabulaire de prévention et de toxicologie. Définitions originales, sans instructions de consommation.",
+  "rows": [
+    [
+      "DROGUE",
+      "Substance susceptible de modifier le fonctionnement psychique"
+    ],
+    [
+      "PSYCHOACTIF",
+      "Qui agit sur les perceptions, l'humeur ou la vigilance"
+    ],
+    [
+      "STUPEFIANT",
+      "Substance classée dans une catégorie juridique réglementée"
+    ],
+    [
+      "ADDICTION",
+      "Perte de contrôle sur un comportement malgré ses conséquences"
+    ],
+    [
+      "DEPENDANCE",
+      "Besoin persistant d'une substance ou d'un comportement"
+    ],
+    [
+      "TOLERANCE",
+      "Diminution de la réponse à une substance après des usages répétés"
+    ],
+    [
+      "SEVRAGE",
+      "Période d'arrêt ou de réduction d'une consommation"
+    ],
+    [
+      "MANQUE",
+      "Symptômes liés à l'interruption d'un produit chez une personne dépendante"
+    ],
+    [
+      "CRAVING",
+      "Envie impérieuse de consommer"
+    ],
+    [
+      "RECHUTE",
+      "Reprise d'une consommation après une période d'amélioration"
+    ],
+    [
+      "REMISSION",
+      "Diminution durable des manifestations d'un trouble"
+    ],
+    [
+      "ABSTINENCE",
+      "Fait de ne pas consommer un produit"
+    ],
+    [
+      "SURDOSE",
+      "Exposition excessive à une substance toxique"
+    ],
+    [
+      "OVERDOSE",
+      "Surdose, en anglais"
+    ],
+    [
+      "TOXICITE",
+      "Capacité d'une substance à provoquer un dommage"
+    ],
+    [
+      "TOXIQUE",
+      "Susceptible de nuire à l'organisme"
+    ],
+    [
+      "INTOXICATION",
+      "Perturbation de l'organisme due à une substance"
+    ],
+    [
+      "POISON",
+      "Substance capable de provoquer des atteintes graves"
+    ],
+    [
+      "RISQUE",
+      "Possibilité qu'un dommage survienne"
+    ],
+    [
+      "DANGER",
+      "Situation pouvant causer un dommage"
+    ],
+    [
+      "PREVENTION",
+      "Actions destinées à limiter l'apparition de problèmes de santé"
+    ],
+    [
+      "DEPISTAGE",
+      "Recherche d'une substance ou d'un problème de santé"
+    ],
+    [
+      "ANALYSE",
+      "Examen d'un échantillon ou de données"
+    ],
+    [
+      "TEST",
+      "Épreuve de détection ou d'évaluation"
+    ],
+    [
+      "URINE",
+      "Liquide biologique utilisé dans certains dépistages"
+    ],
+    [
+      "SANG",
+      "Milieu biologique parfois analysé en toxicologie"
+    ],
+    [
+      "SALIVE",
+      "Liquide buccal utilisé dans certains tests"
+    ],
+    [
+      "CHEVEUX",
+      "Éléments parfois analysés en toxicologie"
+    ],
+    [
+      "TOXICOLOGIE",
+      "Étude des effets nocifs des substances"
+    ],
+    [
+      "ADDICTOLOGIE",
+      "Discipline consacrée aux conduites addictives"
+    ],
+    [
+      "PHARMACOLOGIE",
+      "Étude de l'action des substances sur l'organisme"
+    ],
+    [
+      "MOLECULE",
+      "Ensemble d'atomes liés"
+    ],
+    [
+      "PRINCIPEACTIF",
+      "Constituant responsable d'un effet pharmacologique"
+    ],
+    [
+      "METABOLITE",
+      "Produit issu de la transformation d'une substance par l'organisme"
+    ],
+    [
+      "METABOLISME",
+      "Ensemble des transformations chimiques dans l'organisme"
+    ],
+    [
+      "RECEPTEUR",
+      "Structure cellulaire reconnaissant un signal chimique"
+    ],
+    [
+      "AGONISTE",
+      "Substance activant un récepteur"
+    ],
+    [
+      "ANTAGONISTE",
+      "Substance bloquant l'action d'un agoniste sur un récepteur"
+    ],
+    [
+      "INHIBITEUR",
+      "Substance diminuant l'activité d'une cible biologique"
+    ],
+    [
+      "DOPE",
+      "Terme familier anglais associé aux drogues"
+    ],
+    [
+      "DOPAGE",
+      "Recours à des pratiques ou substances interdites pour améliorer une performance sportive"
+    ],
+    [
+      "DOPANT",
+      "Produit associé à une pratique de dopage"
+    ],
+    [
+      "STIMULANT",
+      "Substance augmentant certaines activités nerveuses"
+    ],
+    [
+      "DEPRESSEUR",
+      "Substance ralentissant certaines fonctions du système nerveux"
+    ],
+    [
+      "SEDATIF",
+      "Produit diminuant l'agitation ou la vigilance"
+    ],
+    [
+      "HYPNOTIQUE",
+      "Médicament favorisant le sommeil"
+    ],
+    [
+      "ANALGESIQUE",
+      "Produit agissant contre la douleur"
+    ],
+    [
+      "ANTALGIQUE",
+      "Médicament utilisé contre la douleur"
+    ],
+    [
+      "ANESTHESIQUE",
+      "Substance réduisant ou supprimant la sensibilité lors d'un acte médical"
+    ],
+    [
+      "HALLUCINOGENE",
+      "Substance pouvant provoquer des modifications importantes de la perception"
+    ],
+    [
+      "PSYCHEDELIQUE",
+      "Famille de substances modifiant profondément certaines perceptions et pensées"
+    ],
+    [
+      "DISSOCIATIF",
+      "Substance pouvant modifier le sentiment de soi ou de son environnement"
+    ],
+    [
+      "ENTACTOGENE",
+      "Terme pharmacologique notamment associé à la MDMA"
+    ],
+    [
+      "NARCOTIQUE",
+      "Terme ancien employé pour certains produits stupéfiants"
+    ],
+    [
+      "OPIACE",
+      "Substance appartenant à la famille des alcaloïdes de l'opium"
+    ],
+    [
+      "OPIOIDE",
+      "Substance agissant sur les récepteurs opioïdes"
+    ],
+    [
+      "CANNABINOIDE",
+      "Composé agissant sur le système cannabinoïde"
+    ],
+    [
+      "AMPHETAMINE",
+      "Molécule stimulante du système nerveux"
+    ],
+    [
+      "AMPHETAMINES",
+      "Famille de stimulants apparentés à une molécule de référence"
+    ],
+    [
+      "CATHINONE",
+      "Stimulant naturellement présent dans le khat"
+    ],
+    [
+      "CATHINONES",
+      "Famille de composés apparentés à la cathinone"
+    ],
+    [
+      "NPS",
+      "Sigle désignant les nouvelles substances psychoactives"
+    ],
+    [
+      "SPA",
+      "Abréviation de substances psychoactives"
+    ],
+    [
+      "CANNABIS",
+      "Plante contenant notamment le THC et le cannabidiol"
+    ],
+    [
+      "CHANVRE",
+      "Nom commun d'une plante du genre Cannabis"
+    ],
+    [
+      "THC",
+      "Sigle du principal cannabinoïde intoxicant du cannabis"
+    ],
+    [
+      "CBD",
+      "Sigle du cannabidiol"
+    ],
+    [
+      "CBN",
+      "Sigle du cannabinol"
+    ],
+    [
+      "CBG",
+      "Sigle du cannabigérol"
+    ],
+    [
+      "RESINE",
+      "Matière végétale, notamment associée à certaines formes de cannabis"
+    ],
+    [
+      "HASCHISCH",
+      "Nom d'une forme résineuse du cannabis"
+    ],
+    [
+      "HASH",
+      "Abréviation familière de haschisch"
+    ],
+    [
+      "SHIT",
+      "Appellation familière de la résine de cannabis"
+    ],
+    [
+      "BEUH",
+      "Nom familier du cannabis sous forme végétale"
+    ],
+    [
+      "WEED",
+      "Terme anglais familier pour le cannabis"
+    ],
+    [
+      "HERBE",
+      "Nom familier français du cannabis séché"
+    ],
+    [
+      "GANJA",
+      "Appellation du cannabis issue notamment de l'anglais jamaïcain"
+    ],
+    [
+      "MARIJUANA",
+      "Autre nom du cannabis"
+    ],
+    [
+      "JOINT",
+      "Nom d'une cigarette contenant du cannabis"
+    ],
+    [
+      "COCA",
+      "Plante dont provient la cocaïne"
+    ],
+    [
+      "COCAINE",
+      "Substance stimulante dérivée de la feuille de coca"
+    ],
+    [
+      "COKE",
+      "Nom familier de la cocaïne"
+    ],
+    [
+      "CRACK",
+      "Forme de cocaïne associée à un risque élevé de dépendance"
+    ],
+    [
+      "MDMA",
+      "Sigle désignant une substance de la famille des amphétamines"
+    ],
+    [
+      "ECSTASY",
+      "Nom usuel associé aux comprimés vendus comme contenant de la MDMA"
+    ],
+    [
+      "MOLLY",
+      "Appellation de rue associée à la MDMA, sans garantie de composition"
+    ],
+    [
+      "MDA",
+      "Molécule stimulante et hallucinogène apparentée à la MDMA"
+    ],
+    [
+      "METHAMPHETAMINE",
+      "Stimulant de synthèse apparenté à l'amphétamine"
+    ],
+    [
+      "METH",
+      "Abréviation familière de méthamphétamine"
+    ],
+    [
+      "SPEED",
+      "Appellation de rue associée aux amphétamines"
+    ],
+    [
+      "ICE",
+      "Appellation de rue liée à la méthamphétamine cristalline"
+    ],
+    [
+      "KHAT",
+      "Plante contenant notamment de la cathinone"
+    ],
+    [
+      "LSD",
+      "Sigle d'une substance psychédélique dérivée de l'acide lysergique"
+    ],
+    [
+      "ACIDE",
+      "Appellation familière du LSD"
+    ],
+    [
+      "PSILOCYBINE",
+      "Composé psychédélique présent dans certains champignons"
+    ],
+    [
+      "PSILOCINE",
+      "Composé psychédélique issu notamment du métabolisme de la psilocybine"
+    ],
+    [
+      "MESCALINE",
+      "Substance psychédélique présente dans certains cactus"
+    ],
+    [
+      "DMT",
+      "Sigle d'une tryptamine psychédélique"
+    ],
+    [
+      "PEYOTL",
+      "Cactus associé à la présence de mescaline"
+    ],
+    [
+      "IBOGAINE",
+      "Alcaloïde psychoactif de l'iboga"
+    ],
+    [
+      "IBOGA",
+      "Plante contenant plusieurs alcaloïdes psychoactifs"
+    ],
+    [
+      "DATURA",
+      "Plante toxique pouvant provoquer un délire"
+    ],
+    [
+      "KETAMINE",
+      "Anesthésique possédant des propriétés dissociatives"
+    ],
+    [
+      "KETA",
+      "Abréviation familière de kétamine"
+    ],
+    [
+      "PCP",
+      "Sigle de la phencyclidine, substance dissociative"
+    ],
+    [
+      "DXM",
+      "Abréviation du dextrométhorphane"
+    ],
+    [
+      "GHB",
+      "Sigle d'une substance pouvant entraîner une dépression du système nerveux"
+    ],
+    [
+      "GBL",
+      "Substance chimique liée au GHB et associée à des risques d'intoxication"
+    ],
+    [
+      "POPPERS",
+      "Nom collectif de certains nitrites volatils"
+    ],
+    [
+      "NITRITE",
+      "Famille chimique comprenant certains composés des poppers"
+    ],
+    [
+      "PROTOXYDE",
+      "Premier mot du nom du gaz N₂O"
+    ],
+    [
+      "AZOTE",
+      "Élément chimique entrant dans la composition du protoxyde d'azote"
+    ],
+    [
+      "SOLVANT",
+      "Liquide capable de dissoudre d'autres substances"
+    ],
+    [
+      "AEROSOL",
+      "Suspension de fines particules ou gouttelettes dans un gaz"
+    ],
+    [
+      "OPIUM",
+      "Substance naturelle provenant du pavot"
+    ],
+    [
+      "PAVOT",
+      "Plante dont provient l'opium"
+    ],
+    [
+      "HEROINE",
+      "Opioïde dérivé de la morphine"
+    ],
+    [
+      "MORPHINE",
+      "Alcaloïde opioïde utilisé contre certaines douleurs"
+    ],
+    [
+      "CODEINE",
+      "Opioïde présent dans certains médicaments antalgiques"
+    ],
+    [
+      "FENTANYL",
+      "Opioïde de synthèse utilisé notamment en anesthésie et contre la douleur"
+    ],
+    [
+      "TRAMADOL",
+      "Médicament antalgique de la famille des opioïdes"
+    ],
+    [
+      "OXYCODONE",
+      "Substance active d'un médicament antalgique opioïde"
+    ],
+    [
+      "METHADONE",
+      "Opioïde utilisé notamment dans la prise en charge d'une dépendance"
+    ],
+    [
+      "BUPRENORPHINE",
+      "Molécule utilisée entre autres en traitement de la dépendance aux opioïdes"
+    ],
+    [
+      "NALOXONE",
+      "Antagoniste des opioïdes utilisé en médecine d'urgence"
+    ],
+    [
+      "NALTREXONE",
+      "Antagoniste de récepteurs opioïdes utilisé dans certaines prises en charge addictologiques"
+    ],
+    [
+      "BENZODIAZEPINE",
+      "Famille de médicaments notamment anxiolytiques"
+    ],
+    [
+      "BENZO",
+      "Abréviation familière de benzodiazépine"
+    ],
+    [
+      "BARBITURIQUE",
+      "Famille de médicaments dépresseurs du système nerveux"
+    ],
+    [
+      "ALCOOL",
+      "Substance psychoactive présente dans de nombreuses boissons"
+    ],
+    [
+      "ETHANOL",
+      "Nom chimique de l'alcool contenu dans les boissons alcoolisées"
+    ],
+    [
+      "BIERE",
+      "Boisson alcoolisée issue notamment de céréales fermentées"
+    ],
+    [
+      "VIN",
+      "Boisson alcoolisée issue du raisin"
+    ],
+    [
+      "RHUM",
+      "Alcool issu de matières premières de la canne à sucre"
+    ],
+    [
+      "VODKA",
+      "Boisson spiritueuse"
+    ],
+    [
+      "WHISKY",
+      "Spiritueux obtenu à partir de céréales"
+    ],
+    [
+      "PASTIS",
+      "Boisson alcoolisée aromatisée à l'anis"
+    ],
+    [
+      "CIDRE",
+      "Boisson obtenue à partir de jus de pomme fermenté"
+    ],
+    [
+      "IVRESSE",
+      "État résultant notamment de la consommation d'alcool"
+    ],
+    [
+      "ETHYLOTEST",
+      "Dispositif permettant d'estimer la présence d'alcool dans l'air expiré"
+    ],
+    [
+      "TABAC",
+      "Plante dont les produits contiennent de la nicotine"
+    ],
+    [
+      "NICOTINE",
+      "Substance psychoactive responsable de la dépendance au tabac"
+    ],
+    [
+      "CIGARETTE",
+      "Petit rouleau de tabac entouré de papier"
+    ],
+    [
+      "CIGARE",
+      "Rouleau de feuilles de tabac"
+    ],
+    [
+      "VAPE",
+      "Appellation familière du vapotage"
+    ],
+    [
+      "VAPOTAGE",
+      "Usage d'une cigarette électronique"
+    ],
+    [
+      "CAFEINE",
+      "Stimulant présent notamment dans le café"
+    ],
+    [
+      "CAFE",
+      "Boisson contenant généralement de la caféine"
+    ],
+    [
+      "THE",
+      "Boisson obtenue par infusion de feuilles de théier"
+    ],
+    [
+      "GUARANA",
+      "Plante dont les graines contiennent de la caféine"
+    ],
+    [
+      "TAURINE",
+      "Composé naturellement présent dans l'organisme et ajouté à certaines boissons énergisantes"
+    ],
+    [
+      "ENDOCANNABINOIDE",
+      "Composé produit par l'organisme et lié au système cannabinoïde"
+    ],
+    [
+      "DOPAMINE",
+      "Neurotransmetteur impliqué notamment dans la motivation"
+    ],
+    [
+      "SEROTONINE",
+      "Neurotransmetteur impliqué dans diverses fonctions"
+    ],
+    [
+      "GABA",
+      "Sigle d'un neurotransmetteur inhibiteur important du cerveau"
+    ],
+    [
+      "SYNAPSE",
+      "Zone de communication entre cellules nerveuses"
+    ],
+    [
+      "NEURONE",
+      "Cellule spécialisée dans la transmission de signaux nerveux"
+    ],
+    [
+      "CERVEAU",
+      "Organe central du système nerveux"
+    ],
+    [
+      "RECOMPENSE",
+      "Système impliqué dans la motivation et le renforcement des comportements"
+    ],
+    [
+      "RENFORCEMENT",
+      "Processus par lequel un comportement devient plus probable"
+    ],
+    [
+      "ENVIE",
+      "Désir de faire ou d'obtenir quelque chose"
+    ],
+    [
+      "USAGE",
+      "Action d'utiliser ou de consommer un produit"
+    ],
+    [
+      "MESUSAGE",
+      "Utilisation d'un produit en dehors de son emploi prévu"
+    ],
+    [
+      "POLYCONSOMMATION",
+      "Consommation de plusieurs substances"
+    ],
+    [
+      "MELANGE",
+      "Association de plusieurs produits"
+    ],
+    [
+      "INTERACTION",
+      "Modification de l'effet d'une substance par une autre"
+    ],
+    [
+      "ORDONNANCE",
+      "Document médical définissant une prescription"
+    ],
+    [
+      "MEDICAMENT",
+      "Produit utilisé notamment pour prévenir ou traiter des maladies"
+    ],
+    [
+      "PHARMACIE",
+      "Lieu spécialisé dans la délivrance de médicaments"
+    ],
+    [
+      "DOSE",
+      "Quantité d'une substance"
+    ],
+    [
+      "DOSAGE",
+      "Mesure de la quantité d'un composé"
+    ],
+    [
+      "PURETE",
+      "Proportion d'une substance donnée dans un échantillon"
+    ],
+    [
+      "ADULTERATION",
+      "Ajout non déclaré d'autres substances à un produit"
+    ],
+    [
+      "COUPE",
+      "Terme employé pour la présence d'autres substances dans un produit"
+    ],
+    [
+      "CONTAMINATION",
+      "Présence indésirable d'un composé ou d'un agent"
+    ],
+    [
+      "TRAFIC",
+      "Commerce illicite de substances réglementées"
+    ],
+    [
+      "DEAL",
+      "Appellation familière de la vente illicite de drogues"
+    ],
+    [
+      "DEALER",
+      "Personne qui vend illégalement des drogues"
+    ],
+    [
+      "PROHIBITION",
+      "Interdiction d'une activité ou d'un produit"
+    ],
+    [
+      "LOI",
+      "Règle juridique applicable à une population"
+    ],
+    [
+      "LEGAL",
+      "Conforme à la loi"
+    ],
+    [
+      "ILLICITE",
+      "Interdit par la loi"
+    ],
+    [
+      "CONTROLE",
+      "Action de vérifier la conformité ou la présence d'un produit"
+    ],
+    [
+      "SOINS",
+      "Accompagnement destiné à améliorer la santé"
+    ],
+    [
+      "AIDE",
+      "Soutien apporté à une personne"
+    ],
+    [
+      "PAUSE",
+      "Interruption temporaire d'une activité"
+    ],
+    [
+      "CSAPA",
+      "Centre spécialisé de soins, d'accompagnement et de prévention en addictologie"
+    ],
+    [
+      "CAARUD",
+      "Centre d'accueil et d'accompagnement à la réduction des risques pour les usagers de drogues"
+    ],
+    [
+      "RDR",
+      "Sigle de réduction des risques"
+    ],
+    [
+      "PAIR",
+      "Personne apportant parfois un soutien fondé sur une expérience partagée"
+    ],
+    [
+      "ECOUTE",
+      "Attention accordée à ce que dit une personne"
+    ],
+    [
+      "SOUTIEN",
+      "Accompagnement humain ou matériel"
+    ],
+    [
+      "SUIVI",
+      "Accompagnement dans la durée"
+    ],
+    [
+      "REPOS",
+      "Temps de récupération"
+    ],
+    [
+      "URGENCE",
+      "Situation de santé nécessitant une réponse rapide"
+    ],
+    [
+      "SAMU",
+      "Service d'aide médicale urgente"
+    ],
+    [
+      "CHU",
+      "Centre hospitalier universitaire"
+    ],
+    [
+      "MALAISE",
+      "Sensation anormale de faiblesse ou d'inconfort"
+    ],
+    [
+      "COMA",
+      "État d'inconscience profonde"
+    ],
+    [
+      "HYPERTHERMIE",
+      "Élévation anormale de la température corporelle"
+    ],
+    [
+      "HYPOXIE",
+      "Apport insuffisant d'oxygène aux tissus"
+    ],
+    [
+      "TACHYCARDIE",
+      "Accélération anormale du rythme cardiaque"
+    ],
+    [
+      "ANXIETE",
+      "État d'appréhension ou d'inquiétude"
+    ],
+    [
+      "PANIQUE",
+      "Peur soudaine et intense"
+    ],
+    [
+      "PARANOIA",
+      "Méfiance excessive pouvant s'accompagner d'idées persécutoires"
+    ],
+    [
+      "HALLUCINATION",
+      "Perception vécue sans stimulus externe correspondant"
+    ],
+    [
+      "DELIRE",
+      "Ensemble d'idées ou convictions délirantes"
+    ],
+    [
+      "INSOMNIE",
+      "Difficulté persistante à dormir"
+    ],
+    [
+      "FATIGUE",
+      "Sensation de manque d'énergie"
+    ],
+    [
+      "NAUSEE",
+      "Sensation de vouloir vomir"
+    ],
+    [
+      "VERTIGE",
+      "Sensation trompeuse de mouvement ou de rotation"
+    ],
+    [
+      "TREMBLEMENT",
+      "Mouvement involontaire oscillant"
+    ],
+    [
+      "SUEUR",
+      "Liquide produit par les glandes sudoripares"
+    ],
+    [
+      "MIGRAINE",
+      "Trouble neurologique provoquant notamment des céphalées"
+    ],
+    [
+      "CEPHALEE",
+      "Douleur ressentie au niveau de la tête"
+    ],
+    [
+      "PALPITATION",
+      "Perception inhabituelle des battements du cœur"
+    ],
+    [
+      "AMNESIE",
+      "Altération de la mémoire"
+    ],
+    [
+      "BADTRIP",
+      "Appellation familière d'une expérience psychique pénible liée à une substance"
+    ],
+    [
+      "TRIP",
+      "Terme familier désignant une expérience psychédélique"
+    ],
+    [
+      "FLASHBACK",
+      "Réapparition d'une expérience perceptive ou mnésique passée"
+    ],
+    [
+      "DESCENTE",
+      "Terme familier décrivant la période de diminution des effets d'un produit"
+    ],
+    [
+      "SOBRIETE",
+      "État de lucidité sans intoxication alcoolique ou démarche de modération"
+    ]
+  ]
+}
