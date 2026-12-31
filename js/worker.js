@@ -1,4 +1,4 @@
-import {generate} from './generator.js?v=4.7';
+import {generate} from './generator.js?v=4.8';
 self.onmessage=e=>{
  try{
   const [words,width,height,options]=e.data;
