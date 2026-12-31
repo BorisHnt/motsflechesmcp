@@ -1,3 +1,4 @@
+import {EASY_SEEDS} from "./certified-easy.js?v=4.4";
 import {LARGE_SEEDS} from "./certified-large.js?v=4.3";
 // Fixed-board constraint search. Each answer has a direction and a clue exit.
 const ARROWS = [
@@ -42,6 +43,19 @@ function seededRandom(seed){
 function gridIdentity(cells,width,height){
  const records=[];for(const [clue,c] of cells)if(c.type==='clue')for(const i of c.items)records.push([clue,i.dir,i.exit,i.start,i.word].join(':'));
  return hashString(width+'x'+height+'|'+records.sort().join('|'));
+}
+// The mask fingerprint ignores the letters and definitions. Distinct word
+// fills of the same mask must not count as distinct shapes.
+function shapeMask(cells,width,height){
+ let shape='';for(let y=0;y<height;y++)for(let x=0;x<width;x++){const c=cells.get(x+','+y);shape+=c?.type==='clue'?'C':c?.type==='letter'?'L':'_'}
+ return shape
+}
+function shapeIdentity(cells,width,height){return hashString(width+'x'+height+'|'+shapeMask(cells,width,height))}
+function rawMask(raw,width,height){return Array.from(makeMask(raw,width,height),v=>v?'C':'L').join('')}
+function rawShape(raw,width,height){return hashString(width+'x'+height+'|'+rawMask(raw,width,height))}
+function shapeDistance(shape,prior){
+ const masks=prior.filter(p=>typeof p==='string'&&p.length===shape.length);
+ return masks.length?Math.min(...masks.map(p=>{let count=0;for(let i=0;i<shape.length;i++)count+=Number(p[i]!==shape[i]);return count})):0
 }
 function shuffled(array,random){for(let i=array.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[array[i],array[j]]=[array[j],array[i]]}return array}
 function progressReporter(width,height,onProgress){
@@ -120,7 +134,7 @@ function fitIndices(source,target,random){
  return a.sort((a,b)=>a-b)
 }
 function existingStructures(width,height){
- const groups=[...LARGE_SEEDS.map(([w,h,seeds])=>[w,h,seeds.map(t=>t.layout)]),[20,10,CROSS_LAYOUTS_2010],[10,10,CROSS_LAYOUTS_10],[16,16,CROSS_LAYOUTS_16],[16,12,CROSS_LAYOUTS_1612],[12,8,CROSS_LAYOUTS_128],[15,10,CROSS_LAYOUTS_1510]];
+ const groups=[...[...LARGE_SEEDS,...EASY_SEEDS].map(([w,h,seeds])=>[w,h,seeds.map(t=>t.layout)]),[20,10,CROSS_LAYOUTS_2010],[10,10,CROSS_LAYOUTS_10],[16,16,CROSS_LAYOUTS_16],[16,12,CROSS_LAYOUTS_1612],[12,8,CROSS_LAYOUTS_128],[15,10,CROSS_LAYOUTS_1510]];
  const direct=[];for(const [w,h,ls] of groups){if(w===width&&h===height)direct.push(...ls);else if(h===width&&w===height)direct.push(...ls.map(l=>transposeLayout(l,w,h)))}
  return {groups,direct};
 }
@@ -143,6 +157,27 @@ function findStructures(width,height,random,deadline,existing=[]){
  function consider(mask,scan){
   const k=Array.from(mask).join('');if(seen.has(k))return false;
   const l=matchLayout(mask,width,height,maxRun,scan);if(!l)return false;seen.add(k);out.push(l);return true
+ }
+ // Local mask mutations around a known valid structure. Small actual
+ // changes preserve most crossing slots, so a warm refill can solve a
+ // different shape even when a completely fresh large mask is expensive.
+ if(existing.length&&n>=100){
+  const localStop=Math.min(deadline,Date.now()+Math.max(80,Math.floor((deadline-Date.now())*.55)));
+  const baseMasks=existing.map(raw=>makeMask(raw,width,height));
+  for(let turn=0;turn<baseMasks.length&&Date.now()<localStop&&out.length<10;turn++){
+   const mask=baseMasks[turn].slice(),positions=shuffled(Array.from({length:n},(_,i)=>i),random);
+   for(const p of positions){
+    if(Date.now()>=localStop||out.length>=10)break;
+    mask[p]^=1;let scan=maskSlots(mask,width,height,maxRun);
+    if(!scan.penalty)consider(mask,scan);
+    // Adjacent flips, including swaps of a definition and a letter.
+    for(const q of [p>=width?p-width:-1,p<n-width?p+width:-1,p%width?p-1:-1,p%width<width-1?p+1:-1]){
+     if(q<0||out.length>=10)continue;mask[q]^=1;scan=maskSlots(mask,width,height,maxRun);if(!scan.penalty)consider(mask,scan);mask[q]^=1;
+    }
+    mask[p]^=1;
+   }
+  }
+  if(out.length>=2)return out;
  }
  // Geometric extension preserves the interior of a certified-sized mask.
  // Repair only the added strip and its seam, rather than re-randomising the whole board.
@@ -200,7 +235,7 @@ function findStructures(width,height,random,deadline,existing=[]){
 
 // Clues are unique independently of case, accents, punctuation and whitespace.
 function clueIdentity(text){return String(text).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').replace(/[^a-z0-9]/g,'')}
-function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],baseFillers=[],bankFillers=[],deadline,random=Math.random,avoid=new Set(),onProgress,onBest,preferFirst=true}={}){
+function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],baseFillers=[],bankFillers=[],deadline,random=Math.random,avoid=new Set(),avoidShapes=new Set(),avoidShapeMasks=[],onProgress,onBest,preferFirst=true}={}){
  const report=progressReporter(width,height,onProgress);
  let {direct:layouts}=existingStructures(width,height);
  // For new dimensions, create a bank of valid structures before word filling.
@@ -219,8 +254,8 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
  pool.forEach((w,id)=>{w.id=id;w.clueKey=clueIdentity(w.clue);cluePeers.set(w.clueKey,(cluePeers.get(w.clueKey)||0)+1);w.quality=w.filler?(w.custom?5:/anglais|abrégé|sigle|latin|ancien|espagnol|allemand|italien/i.test(w.clue)?0:2):7;if(!byLength.has(w.word.length))byLength.set(w.word.length,[]);byLength.get(w.word.length).push(id)});
  const letters=pool.map(w=>[...w.word].map(ch=>1<<(ch.charCodeAt(0)-65)));
  let best=null,attempts=0,nodesTotal=0;
- const seedGroups=[...LARGE_SEEDS,[20,10,CERTIFIED_2010]];
- const knownSeeds=seedGroups.flatMap(([w,h,seeds])=>w===width&&h===height?seeds:h===width&&w===height?seeds.map(t=>({layout:transposeLayout(t.layout,w,h),words:t.words})):[]);
+ const seedGroups=[...LARGE_SEEDS,...EASY_SEEDS,[20,10,CERTIFIED_2010]];
+ const knownSeeds=seedGroups.flatMap(([w,h,seeds])=>w===width&&h===height?(w===h?seeds.concat(seeds.map(t=>({layout:transposeLayout(t.layout,w,h),words:t.words}))):seeds):h===width&&w===height?seeds.map(t=>({layout:transposeLayout(t.layout,w,h),words:t.words})):[]);
  const toLayout=raw=>raw.map(([dir,clue,exit,start,len])=>({dir,clue,exit,path:Array.from({length:len},(_,i)=>start+i*(dir==='h'?1:width))}));
  function build(layout,chosen){
   const cells=new Map(),placed=chosen.map(id=>pool[id]),used=new Set(placed.map(w=>w.word));let bends=0,doubles=0;
@@ -238,9 +273,9 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   });
   const stat=topologyStats(cells,placed,width,height),theme=placed.filter(w=>!w.filler).length;
   if(cells.size!==n||stat.uncrossed!==0||stat.components!==1||stat.separationBars!==0)throw Error('La grille croisée n’est pas complète');
-  const fingerprint=gridIdentity(cells,width,height),mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
-  const score=1e9+mixedThemes*12000+(avoid.size&&!avoid.has(fingerprint)?5000000:0)+(priority&&used.has(priority)?2000000:0)+theme*10000+(width>=12?placed.filter(w=>!w.filler&&w.word.length>=8).length*30000:0)+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
-  return {cells,placed,fingerprint,pending:words.filter(w=>!used.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied:n,empty:0,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:100,mixedThemes,...stat,layoutMode:'crossed',strict:true}}
+  const fingerprint=gridIdentity(cells,width,height),mask=shapeMask(cells,width,height),shapeFingerprint=hashString(width+'x'+height+'|'+mask),distance=shapeDistance(mask,avoidShapeMasks),mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
+  const score=1e9+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?20000000+distance*30000:0)+mixedThemes*12000+(avoid.size&&!avoid.has(fingerprint)?5000000:0)+(priority&&used.has(priority)?2000000:0)+theme*10000+(width>=12?placed.filter(w=>!w.filler&&w.word.length>=8).length*30000:0)+stat.letters*18+placed.reduce((s,w)=>s+w.quality,0);
+  return {cells,placed,fingerprint,shapeFingerprint,shapeMask:mask,pending:words.filter(w=>!used.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied:n,empty:0,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:100,mixedThemes,...stat,layoutMode:'crossed',strict:true}}
  }
  function solve(layout,stop,forceLong=false,forcePriority=false,warm=null){
   const size=layout.length,links=Array.from({length:size},()=>[]),cells=new Map();
@@ -302,19 +337,24 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
    if(!best||candidate.score>best.score){best=candidate;candidate.stats.restarts=0;candidate.stats.nodes=0;onBest?.(candidate);}
  }
  const scarcity=raw=>raw.reduce((v,s)=>v+Math.log1p(1000/Math.max(1,byLength.get(s[4])?.length||0))+(s[4]>8?4:0),0)/raw.length;
- let order=shuffled(layouts.map((_,i)=>i),random).sort((a,b)=>width*height>=240?scarcity(layouts[a])-scarcity(layouts[b]):priority?Number(layouts[b].some(s=>s[4]===priority.length))-Number(layouts[a].some(s=>s[4]===priority.length)):0);
+ const shapePenalty=raw=>Number(avoidShapes.has(rawShape(raw,width,height)));
+ let order=shuffled(layouts.map((_,i)=>i),random).sort((a,b)=>shapePenalty(layouts[a])-shapePenalty(layouts[b])||(avoidShapeMasks.length?shapeDistance(rawMask(layouts[b],width,height),avoidShapeMasks)-shapeDistance(rawMask(layouts[a],width,height),avoidShapeMasks):0)||(width*height>=240?scarcity(layouts[a])-scarcity(layouts[b]):priority?Number(layouts[b].some(s=>s[4]===priority.length))-Number(layouts[a].some(s=>s[4]===priority.length)):0));
  const related=[];
  if(width*height>=240){
   for(const [w,h,seeds] of seedGroups)for(const t of seeds)for(const flip of [false,true]){
-   const sw=flip?h:w,sh=flip?w:h;if(sw>width||sh>height||sw===width&&sh===height)continue;
+   const sw=flip?h:w,sh=flip?w:h;if(sw>width||sh>height)continue;
    const raw=flip?transposeLayout(t.layout,w,h):t.layout,bySlot=new Map();
    raw.forEach(([d,c,e,start,len],i)=>{const id=unique.get(t.words[i])?.id;if(id!==undefined)bySlot.set(d+':'+(start%sw)+':'+Math.floor(start/sw)+':'+len,id)});
    related.push(bySlot);
   }
  }
  let additional=0;
+ if(avoidShapes.size&&layouts.every(l=>shapePenalty(l))&&deadline-Date.now()>500){
+  const found=findStructures(width,height,random,Math.min(deadline,Date.now()+Math.min(3500,Math.floor((deadline-Date.now())*.25))),layouts);
+  if(found.length){const offset=layouts.length;layouts.push(...found);order=[...shuffled(found.map((_,i)=>i+offset),random),...order]}
+ }
  while(Date.now()<deadline){
-  if((!best||knownSeeds.length&&attempts>=8)&&attempts>0&&attempts%Math.max(8,order.length*2)===0&&additional<4&&deadline-Date.now()>800){
+  if((!best||avoidShapes.has(best.shapeFingerprint)||knownSeeds.length&&attempts>=8)&&attempts>0&&attempts%Math.max(8,order.length*2)===0&&additional<4&&deadline-Date.now()>800){
    additional++;const newLayouts=findStructures(width,height,random,Math.min(deadline,Date.now()+Math.min(2500,Math.floor((deadline-Date.now())*.18))),layouts);
    if(newLayouts.length){const offset=layouts.length;layouts=layouts.concat(newLayouts);order.push(...shuffled(newLayouts.map((_,i)=>i+offset),random))}
   }
@@ -324,13 +364,14 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
   const start=starters.length?starters[attempts%starters.length]:null;
   // Now and then pin part of a certified solution, leaving a random connected
   // neighbourhood free to refill. Alternate with unconstrained layout search.
-  const warm=!!start&&attempts%3!==2&&start.ids.every(id=>id!==undefined);
+  const novel=avoidShapes.size&&!shapePenalty(raw);
+  const warm=!!start&&!novel&&attempts%3!==2&&start.ids.every(id=>id!==undefined);
   const target=warm?toLayout(start.layout):layout;
   let fixed=null;if(warm){const keep=.35+random()*.42;fixed=start.ids.map(id=>random()<keep?id:undefined)}
   else if(related.length&&attempts%3!==2){
    const get=(map,s)=>map.get(s.dir+':'+(s.path[0]%width)+':'+Math.floor(s.path[0]/width)+':'+s.path.length);
    const options=related.map(map=>({map,count:target.filter(s=>get(map,s)!==undefined).length})).sort((a,b)=>b.count-a.count);
-   if(options[0].count>=target.length*.2){const keep=.35+random()*.5,map=options[Math.floor(random()*Math.min(2,options.length))].map;fixed=target.map(s=>random()<keep?get(map,s):undefined)}
+   if(options[0].count>=target.length*.2){const close=options[0].count>=target.length*.85,keep=close?.80+random()*.16:.35+random()*.5,map=close?options[0].map:options[Math.floor(random()*Math.min(2,options.length))].map;fixed=target.map(s=>random()<keep?get(map,s):undefined)}
   }
   const stop=Math.min(deadline,Date.now()+(width*height>=240?Math.min(4000,Math.max(650,(deadline-Date.now())/5)):width*height>=180?Math.min(1800,Math.max(400,(deadline-Date.now())/8)):400)),chosen=solve(target,stop,!warm&&width*height<240&&width!==height&&Math.floor(attempts/order.length)%2===0,!!priority&&Math.floor(attempts/order.length)%3!==2,fixed);attempts++;
   if(chosen){let g=build(target,chosen);if(!best||g.score>best.score){best=g;g.stats.restarts=attempts;g.stats.nodes=nodesTotal;onBest?.(g);}}
@@ -339,7 +380,7 @@ function generateCrossed(words,width,height,{allowFiller=true, customFillers=[],
  if(best){best.stats.restarts=attempts;best.stats.nodes=nodesTotal}
  return best;
 }
-function generateDense(words,width,height,{allowFiller=true,customFillers=[],baseFillers=[],bankFillers=[],budgetMs=2500,random=Math.random,avoid=new Set(),onProgress,onBest}={}){
+function generateDense(words,width,height,{allowFiller=true,customFillers=[],baseFillers=[],bankFillers=[],budgetMs=2500,random=Math.random,avoid=new Set(),avoidShapes=new Set(),onProgress,onBest}={}){
   const report=progressReporter(width,height,onProgress);
   const n=width*height, started=Date.now(), deadline=started+budgetMs, key=(x,y)=>x+','+y;
   const xy=p=>[p%width,Math.floor(p/width)], index=(x,y)=>x>=0&&x<width&&y>=0&&y<height?y*width+x:-1;
@@ -402,7 +443,8 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
     const cells=new Map();board.forEach((v,p)=>{if(v)cells.set(key(...xy(p)),v)});
     const placed=placements.map(g=>g.w), placedWords=new Set(placed.map(w=>w.word)), topology=topologyStats(cells,placed,width,height);
     const fingerprint=occupied===n?gridIdentity(cells,width,height):null,mixedThemes=new Set(placed.filter(w=>!w.filler&&w.mixTheme).map(w=>w.mixTheme)).size;
-    const score=occupied*1000000+mixedThemes*50+crosses*300+theme*40+doubles*4+bends*0.4+placements.length-topology.components*700-topology.isolatedWords*250-topology.separationBars*150+(fingerprint&&avoid.size&&!avoid.has(fingerprint)?250000:0);
+    const shapeFingerprint=shapeIdentity(cells,width,height);
+    const score=occupied*1000000+(avoidShapes.size&&!avoidShapes.has(shapeFingerprint)?400000:0)+mixedThemes*50+crosses*300+theme*40+doubles*4+bends*0.4+placements.length-topology.components*700-topology.isolatedWords*250-topology.separationBars*150+(fingerprint&&avoid.size&&!avoid.has(fingerprint)?250000:0);
     if(best&&score<=best.score)return;
     best={cells,placed,fingerprint,pending:words.filter(w=>!placedWords.has(w.word)),width,height,minX:0,minY:0,maxX:width-1,maxY:height-1,score,stats:{occupied,empty:n-occupied,crossings:crosses,theme,fillers:placed.length-theme,bentArrows:bends,doubleClues:doubles,coverage:Math.round(1000*occupied/n)/10,mixedThemes,...topology,layoutMode:'dense',strict:false,restarts,nodes}};onBest?.(best);
   }
@@ -444,15 +486,15 @@ function generateDense(words,width,height,{allowFiller=true,customFillers=[],bas
   best.stats.restarts=restarts;best.stats.nodes=nodes;best.stats.elapsedMs=Date.now()-started;return best;
 }
 
-function generate(words,width,height,{allowFiller=true,customFillers=[],baseFillers=[],bankFillers=[],budgetMs=5000,seed=null,avoidFingerprints=[],random=null,onProgress,onBest,preferFirst=true,strictOnly=false}={}){
+function generate(words,width,height,{allowFiller=true,customFillers=[],baseFillers=[],bankFillers=[],budgetMs=5000,seed=null,avoidFingerprints=[],avoidShapeFingerprints=[],avoidShapeMasks=[],random=null,onProgress,onBest,preferFirst=true,strictOnly=false}={}){
  const started=Date.now();random??=seed===null?Math.random:seededRandom(seed);
- const avoid=new Set(avoidFingerprints),finish=g=>{g.stats.duplicateClues=g.placed.length-new Set(g.placed.map(w=>clueIdentity(w.clue))).size;if(g.stats.duplicateClues)throw Error("Définition répétée");g.seed=seed;g.fingerprint??=gridIdentity(g.cells,width,height);g.repeated=avoid.has(g.fingerprint);return g};
+ const avoid=new Set(avoidFingerprints),avoidShapes=new Set(avoidShapeFingerprints),finish=g=>{g.stats.duplicateClues=g.placed.length-new Set(g.placed.map(w=>clueIdentity(w.clue))).size;if(g.stats.duplicateClues)throw Error("Définition répétée");g.seed=seed;g.fingerprint??=gridIdentity(g.cells,width,height);g.repeated=avoid.has(g.fingerprint);g.shapeMask??=shapeMask(g.cells,width,height);g.shapeFingerprint??=shapeIdentity(g.cells,width,height);g.shapeDistance=shapeDistance(g.shapeMask,avoidShapeMasks);g.repeatedShape=avoidShapes.has(g.shapeFingerprint);return g};
  const publish=g=>onBest?.(finish(g));
- const crossed=generateCrossed(words,width,height,{allowFiller,customFillers,baseFillers,deadline:started+Math.max(100,budgetMs-(strictOnly?0:allowFiller?Math.max(700,Math.floor(budgetMs*.20)):Math.floor(budgetMs*.7))),random,bankFillers,avoid,onProgress,onBest:publish,preferFirst});
+ const crossed=generateCrossed(words,width,height,{allowFiller,customFillers,baseFillers,deadline:started+Math.max(100,budgetMs-(strictOnly?0:allowFiller?Math.max(700,Math.floor(budgetMs*.20)):Math.floor(budgetMs*.7))),random,bankFillers,avoid,avoidShapes,avoidShapeMasks,onProgress,onBest:publish,preferFirst});
  if(crossed){crossed.stats.elapsedMs=Date.now()-started;return finish(crossed);}
  if(strictOnly)throw Error('Aucune grille sans séparateur trouvée dans le temps imparti. Essaie une autre taille ou autorise plus de compléments.');
- const result=generateDense(words,width,height,{allowFiller,customFillers,baseFillers,budgetMs:Math.max(100,budgetMs-(Date.now()-started)),random,bankFillers,avoid,onProgress,onBest:publish});
+ const result=generateDense(words,width,height,{allowFiller,customFillers,baseFillers,budgetMs:Math.max(100,budgetMs-(Date.now()-started)),random,bankFillers,avoid,avoidShapes,onProgress,onBest:publish});
  result.stats.elapsedMs=Date.now()-started;return finish(result);
 }
-export { generate, clueIdentity, seededRandom, gridIdentity, ARROWS, CROSS_LAYOUTS_10, CROSS_LAYOUTS_16, CROSS_LAYOUTS_1612, CROSS_LAYOUTS_128, CROSS_LAYOUTS_1510, findStructures, matchLayout, existingStructures };
+export { generate, shapeIdentity, clueIdentity, seededRandom, gridIdentity, ARROWS, CROSS_LAYOUTS_10, CROSS_LAYOUTS_16, CROSS_LAYOUTS_1612, CROSS_LAYOUTS_128, CROSS_LAYOUTS_1510, findStructures, matchLayout, existingStructures };
 

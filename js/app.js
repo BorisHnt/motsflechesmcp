@@ -1,3 +1,4 @@
+import {createDifficulty,forceSummary,difficultyLabels} from './difficulty.js?v=4.4';
 import {createPlayer} from './play.js?v=4.2';
 import {createGridView} from './grid-view.js?v=4.2';
 const $=s=>document.querySelector(s),data=$('#data'),grid=$('#grid'),status=$('#status');let show=false,lastGrid=null;
@@ -10,13 +11,16 @@ const json=async path=>{
   return response.json();
 };
 const validRow=r=>Array.isArray(r)&&r.length===2&&typeof r[0]==='string'&&/^[A-Z]{2,40}$/.test(r[0])&&typeof r[1]==='string'&&r[1].trim().length>0;
-let themes,baseFillers;
+let themes,baseFillers,easyRows,rateDifficulty;
 try{
   $('#status').textContent='Chargement des corpus…';
-  const [ids,reserves]=await Promise.all([json('themes/index.json'),Promise.all(['2','3','4','5','longs'].map(n=>json('complements/'+n+'.json')))]);
+  const [ids,reserves,easy]=await Promise.all([json('themes/index.json'),Promise.all(['2','3','4','5','longs'].map(n=>json('complements/'+n+'.json'))),json('complements/faciles.json')]);
   if(!Array.isArray(ids)||!ids.length||new Set(ids).size!==ids.length||ids.some(id=>typeof id!=='string'||!/^[a-z0-9_-]+$/.test(id)))throw Error('Index des thèmes invalide');
   themes=await Promise.all(ids.map(async id=>{const t=await json('themes/'+id+'.json');if(t.id!==id||typeof t.label!=='string'||typeof t.group!=='string'||!Array.isArray(t.rows)||!t.rows.every(validRow))throw Error('Corpus invalide : '+id);return t}));
   if(reserves.some(rows=>!Array.isArray(rows)||!rows.every(validRow)))throw Error('Réserve de compléments invalide');
+  if(!Array.isArray(easy)||!easy.every(r=>Array.isArray(r)&&r.length===3&&validRow(r.slice(0,2))&&[0,1].includes(r[2])))throw Error('Corpus facile invalide');
+  easyRows=easy;rateDifficulty=createDifficulty(easyRows);
+  // Do not change clues in existing themes or normal mode: easy overrides are used only with a force ceiling.
   baseFillers=reserves.flat().map(([word,clue])=>({word,clue,filler:true}));
   $('#status').textContent='Prêt · '+themes.length+' thèmes · '+baseFillers.length+' mots de complément.';
   for(const id of ['theme-select','adult-toggle','generate'])$('#'+id).disabled=false;
@@ -75,7 +79,7 @@ $('#adult-toggle').onclick=()=>{
   refreshAdultUI();savePreferences();
 };
 function clearDisplayed(){lastGrid=null;lastSignature=null;show=false;play.clearGrid();saveGridSession();grid.replaceChildren();view.clear();$('#print-document').replaceChildren();$('#metrics').replaceChildren();$('#unplaced').textContent='';$('#solution').disabled=true;$('#print').disabled=true}
-themeSelect.addEventListener('change',()=>{refreshMixPanel();if(themeSelect.value==='mix'){mixChanged();return}const t=themes.find(t=>t.id===themeSelect.value);if(!t){savePreferences();return}data.value=t.rows.map(row=>row.map(csvCell).join(';')).join('\n');clearDisplayed();status.textContent=t.label+' · '+t.rows.length+' mots prêts à être placés.';savePreferences()});
+themeSelect.addEventListener('change',()=>{if(themeSelect.value==='culture-facile')$('#difficulty').value='0';refreshMixPanel();if(themeSelect.value==='mix'){mixChanged();return}const t=themes.find(t=>t.id===themeSelect.value);if(!t){savePreferences();return}data.value=t.rows.map(row=>row.map(csvCell).join(';')).join('\n');clearDisplayed();status.textContent=t.label+' · '+t.rows.length+' mots prêts à être placés.';savePreferences()});
 data.addEventListener('input',()=>{themeSelect.value='';lastSignature=null;savePreferences()});
 function parse(text){let sep=text.split('\n')[0].includes(';')?';':',';let rows=[],row=[],field='',q=false;for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(q&&text[i+1]==='"'){field+='"';i++}else q=!q}else if(c===sep&&!q){row.push(field);field=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(field);if(row.some(x=>x.trim()))rows.push(row);row=[];field=''}else field+=c}row.push(field);if(row.some(x=>x.trim()))rows.push(row);return rows}
 function entries(source=data){let rows=parse(source.value);if(rows[0]&&/^(mot|word)$/i.test(rows[0][0].trim()))rows.shift();return rows.map((r,i)=>({word:(r[0]||'').trim().toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\-']/g,''),clue:(r[1]||'').trim(),line:i+1})).filter(x=>x.word&&x.clue&&/^[A-Z]+$/.test(x.word))}
@@ -86,32 +90,32 @@ function readTab(key){try{return JSON.parse(sessionStorage.getItem(key)||'null')
 function writeTab(key,value){try{sessionStorage.setItem(key,JSON.stringify(value));return true}catch{return false}}
 function removeTab(key){try{sessionStorage.removeItem(key)}catch{}}
 function recentHistory(){return readTab(historyKey)||[]}
-function recordGrid(key,g){if(!g.fingerprint)return;const history=recentHistory().filter(r=>r.key!==key||r.fingerprint!==g.fingerprint);history.push({key,fingerprint:g.fingerprint});writeTab(historyKey,history.slice(-120))}
+function recordGrid(key,g){if(!g.fingerprint)return;const history=recentHistory().filter(r=>r.key!==key||r.fingerprint!==g.fingerprint);history.push({key,fingerprint:g.fingerprint,shapeFingerprint:g.shapeFingerprint,shapeMask:g.shapeMask});writeTab(historyKey,history.slice(-120))}
 function saveGridSession(){
   if(!lastGrid){removeTab(gridSessionKey);return}
   writeTab(gridSessionKey,{grid:{...lastGrid,cells:[...lastGrid.cells]},signature:lastSignature,show,playEntries:play.serialise()});
 }
 function savePreferences(){
   const count=$('#custom-count');if(count)count.textContent=entries($('#custom-fillers')).length+' mot(s) de complément personnalisé(s).';
-  refreshMixPanel();const prefs={theme:themeSelect.value,showAdult,mixThemes:[...selectedMix],seed:seedInput.value,autoSeed:autoSeed.checked,strictOnly:$('#strict-only').checked,data:data.value,customFillers:$('#custom-fillers').value,cols:$('#cols').value,rows:$('#rows').value,fillers:$('#fillers').checked,time:$('#search-time').value};
+  refreshMixPanel();const prefs={theme:themeSelect.value,showAdult,mixThemes:[...selectedMix],seed:seedInput.value,autoSeed:autoSeed.checked,strictOnly:$('#strict-only').checked,data:data.value,customFillers:$('#custom-fillers').value,cols:$('#cols').value,rows:$('#rows').value,fillers:$('#fillers').checked,time:$('#search-time').value,difficulty:$('#difficulty').value};
   writeTab(prefsKey,prefs);try{localStorage.setItem(prefsKey,JSON.stringify(prefs))}catch{}
 }
-try{const saved=readTab(prefsKey)||JSON.parse(localStorage.getItem(prefsKey)||'null');if(saved){showAdult=saved.showAdult===true;refreshAdultUI();data.value=saved.data||'';themeSelect.value=adultIds.has(saved.theme)&&!showAdult?'':saved.theme||'';seedInput.value=saved.seed||freshSeed();if(Array.isArray(saved.mixThemes))selectedMix=new Set(saved.mixThemes.filter(id=>mixBoxes.has(id)&&(showAdult||!adultIds.has(id))));if(themeSelect.value==='mix')applyMix(seedInput.value);else{const t=themes.find(t=>t.id===themeSelect.value);if(t)data.value=t.rows.map(row=>row.map(csvCell).join(';')).join('\n')}autoSeed.checked=saved.autoSeed!==false;$('#strict-only').checked=saved.strictOnly!==false;$('#custom-fillers').value=saved.customFillers||'';$('#cols').value=saved.cols||10;$('#rows').value=saved.rows||10;$('#fillers').checked=saved.fillers!==false;$('#search-time').value=saved.seed?(saved.time||15000):15000;if(!$('#search-time').value)$('#search-time').value='15000';if(entries().length)status.textContent=entries().length+' mots restaurés.'}}catch{}
+try{const saved=readTab(prefsKey)||JSON.parse(localStorage.getItem(prefsKey)||'null');if(saved){showAdult=saved.showAdult===true;refreshAdultUI();data.value=saved.data||'';themeSelect.value=adultIds.has(saved.theme)&&!showAdult?'':saved.theme||'';seedInput.value=saved.seed||freshSeed();if(Array.isArray(saved.mixThemes))selectedMix=new Set(saved.mixThemes.filter(id=>mixBoxes.has(id)&&(showAdult||!adultIds.has(id))));if(themeSelect.value==='mix')applyMix(seedInput.value);else{const t=themes.find(t=>t.id===themeSelect.value);if(t)data.value=t.rows.map(row=>row.map(csvCell).join(';')).join('\n')}autoSeed.checked=saved.autoSeed!==false;$('#strict-only').checked=saved.strictOnly!==false;$('#custom-fillers').value=saved.customFillers||'';$('#cols').value=saved.cols||10;$('#rows').value=saved.rows||10;$('#fillers').checked=saved.fillers!==false;$('#search-time').value=saved.seed?(saved.time||15000):15000;if(!$('#search-time').value)$('#search-time').value='15000';$('#difficulty').value=['auto','0','1','2','3','4'].includes(saved.difficulty)?saved.difficulty:themeSelect.value==='culture-facile'?'0':'auto';if(entries().length)status.textContent=entries().length+' mots restaurés.'}}catch{}
 refreshAdultUI();refreshMixPanel();
-for(const sel of ['#data','#custom-fillers','#cols','#rows','#fillers','#search-time','#seed','#auto-seed','#strict-only']){
+for(const sel of ['#data','#custom-fillers','#cols','#rows','#fillers','#search-time','#seed','#auto-seed','#strict-only','#difficulty']){
   $(sel).addEventListener('change',savePreferences);$(sel).addEventListener('input',savePreferences);
 }
 
 let stopCurrent=null,progressStarted=0;
 function runGenerator(words,width,height,options){
   return new Promise((resolve,reject)=>{
-    let worker;try{worker=new Worker(new URL('./worker.js?v=4.3',import.meta.url),{type:'module'})}catch(err){reject(err);return}
+    let worker;try{worker=new Worker(new URL('./worker.js?v=4.4',import.meta.url),{type:'module'})}catch(err){reject(err);return}
     let best=null,finished=false;
     const cleanup=()=>{if(finished)return;finished=true;clearTimeout(timer);worker.terminate();stopCurrent=null};
     const stop=()=>{cleanup();if(best&&best.placed.length){best.stopped=true;best.stats.elapsedMs=Date.now()-progressStarted;resolve(best)}else reject(Error('Recherche arrêtée, aucune proposition disponible.'))};
     stopCurrent=stop;
     const timer=setTimeout(()=>{if(best&&best.placed.length)stop();else{cleanup();reject(Error('Temps de recherche dépassé.'))}},options.budgetMs+5000);
-    worker.onmessage=e=>{const m=e.data;if(m.type==='progress'){if(!best?.stats.strict)renderProgress(m.progress);return}if(m.type==='best'){if(!best||m.grid.score>best.score){best=m.grid;if(best.stats.strict){const cells=[...best.cells].map(([pos,c])=>[pos,c.type==='clue'?{type:'clue',items:c.items.map(({text,dir,exit,start,length})=>({text,dir,exit,start,length}))}:{type:'letter'}]);renderProgress({width:best.width,height:best.height,phase:'best',count:best.placed.length,cells,active:[]});$('#stop').textContent='Jouer maintenant';}}return}cleanup();m.type==='done'?resolve(m.grid):reject(Error(m.error))};
+    worker.onmessage=e=>{const m=e.data;if(m.type==='progress'){if(!best?.stats.strict)renderProgress(m.progress);return}if(m.type==='best'){if(!best||m.grid.score>best.score){best=m.grid;if(best.stats.strict){const cells=[...best.cells].map(([pos,c])=>[pos,c.type==='clue'?{type:'clue',items:c.items.map(({text,dir,exit,start,length})=>({text,dir,exit,start,length}))}:{type:'letter'}]);renderProgress({width:best.width,height:best.height,phase:best.repeatedShape?'best-repeat':'best',count:best.placed.length,cells,active:[]});$('#stop').textContent='Jouer maintenant';}}return}cleanup();m.type==='done'?resolve(m.grid):reject(Error(m.error))};
     worker.onerror=e=>{cleanup();reject(Error(e.message||'Erreur du générateur'))};
     worker.postMessage([words,width,height,options]);
   });
@@ -127,10 +131,10 @@ function renderProgress(p){
   }
   for(const {item,anchor} of links){const first=nodes.get(item.start);if(first)first.append(makeArrow(item,anchor))}
   grid.replaceChildren(fragment);view.preview();fitClues();
-  $('#progress-label').textContent=p.phase==='best'?'Grille complète trouvée · '+p.count+' mots · optimisation en cours (Jouer maintenant pour conserver cette grille)':(p.phase==='structure'?'Recherche de structures sans séparateurs':p.phase==='crossed'?'Recherche sans séparateurs':'Remplissage et optimisation')+' · '+p.count+' mots en place dans cet essai';
+  $('#progress-label').textContent=p.phase==='best-repeat'?'Grille complète sur une forme déjà jouée · recherche d’une forme différente':p.phase==='best'?'Grille complète trouvée · '+p.count+' mots · optimisation en cours (Jouer maintenant pour conserver cette grille)':(p.phase==='structure'?'Recherche de structures sans séparateurs':p.phase==='crossed'?'Recherche sans séparateurs':'Remplissage et optimisation')+' · '+p.count+' mots en place dans cet essai';
 }
 function generationControls(active){
-  for(const sel of ['#theme-select','#adult-toggle','#seed','#auto-seed','#cols','#rows','#fillers','#strict-only','#search-time','#generate','#file','#data','#custom-fillers'])$(sel).disabled=active;
+  for(const sel of ['#theme-select','#adult-toggle','#seed','#auto-seed','#cols','#rows','#fillers','#strict-only','#search-time','#difficulty','#generate','#file','#data','#custom-fillers'])$(sel).disabled=active;
   for(const el of mixPanel.querySelectorAll('input,button'))el.disabled=active;
   $('#stop').hidden=!active;$('#stop').textContent='Arrêter';$('#progress-area').hidden=!active;
   $('#generate').textContent=active?'Recherche…':'Générer';
@@ -143,31 +147,41 @@ async function generateGrid({allowFiller=$('#fillers').checked,strictOnly=$('#st
   const seed=seedInput.value.trim(),theme=themeSelect.value;
   if(theme==='mix')applyMix(seed);
   let words=entries(),width=Number($('#cols').value),height=Number($('#rows').value);
+  const difficulty=$('#difficulty').value,cap=difficulty==='auto'?null:Number(difficulty);
+  const allowed=w=>cap===null||rateDifficulty(w)<=cap;
+  words=words.filter(allowed);
   if(theme==='mix')for(const w of words)w.mixTheme=mixedOrigins.get(w.word);
-  if(!words.length)throw Error('Ajoute au moins un mot et sa définition.');
+  if(!words.length)throw Error(cap!==null?'Aucun mot du thème ne correspond à cette force. Choisis Culture générale facile ou augmente la force.':'Ajoute au moins un mot et sa définition.');
   if(!Number.isInteger(width)||!Number.isInteger(height)||width<3||height<3||width>30||height>30)throw Error('Choisis des dimensions entre 3 et 30 cases.');
-  if(words.length>300)throw Error('Limite actuelle : 300 mots du thème.');const customFillers=entries($('#custom-fillers'));if(customFillers.length>1000)throw Error('Limite actuelle : 1 000 compléments personnalisés.');
+  if(words.length>300)throw Error('Limite actuelle : 300 mots du thème.');const customFillers=entries($('#custom-fillers')).filter(allowed);if(customFillers.length>1000)throw Error('Limite actuelle : 1 000 compléments personnalisés.');
   if(!allowFiller&&!words.some(w=>w.word.length>=2&&w.word.length<=Math.max(width,height)))throw Error('Aucun mot ne tient dans ces dimensions.');
   if(typeof allowFiller!=='boolean'||!Number.isInteger(budgetMs)||budgetMs<1000||budgetMs>120000)throw Error('Options de génération invalides.');
-  const historyGroup=JSON.stringify({theme,words:theme==='mix'?[...selectedMix].sort():words.map(x=>x.word),width,height});
-  const avoidFingerprints=autoSeed.checked?recentHistory().filter(r=>r.key===historyGroup).map(r=>r.fingerprint):[];
-  let signature=JSON.stringify({words,width,height,allowFiller,strictOnly,customFillers,seed,budgetMs,engine:14});
+  const forcedBase=cap===null?baseFillers:[...new Map([...baseFillers.filter(allowed),...easyRows.filter(r=>r[2]<=cap).map(([word,clue])=>({word,clue,filler:true}))].map(w=>[w.word,w])).values()];
+  const historyGroup=JSON.stringify({theme,words:theme==='mix'?[...selectedMix].sort():words.map(x=>x.word),width,height,difficulty});
+  const prior=autoSeed.checked?recentHistory().filter(r=>r.key===historyGroup):[];
+  const avoidFingerprints=prior.map(r=>r.fingerprint),avoidShapeFingerprints=prior.map(r=>r.shapeFingerprint).filter(Boolean),avoidShapeMasks=prior.slice(-6).map(r=>r.shapeMask).filter(Boolean);
+  // Include the visible previous shape, including saved v4.3 grids without a shape hash.
+  if(autoSeed.checked&&lastGrid?.width===width&&lastGrid?.height===height){let mask='';for(let y=0;y<height;y++)for(let x=0;x<width;x++){const c=lastGrid.cells.get(x+','+y);mask+=c?.type==='clue'?'C':c?.type==='letter'?'L':'_'}let h=2166136261;for(const c of width+'x'+height+'|'+mask){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}avoidShapeFingerprints.push((h>>>0).toString(16).padStart(8,'0'));avoidShapeMasks.push(mask)}
+  let signature=JSON.stringify({words,width,height,allowFiller,strictOnly,customFillers,seed,budgetMs,engine:15,difficulty});
   const previous=lastGrid,previousShow=show;
   savePreferences();generating=true;generationControls(true);progressStarted=Date.now();status.textContent='Recherche de la meilleure grille…';$('#metrics').replaceChildren();$('#unplaced').textContent='';
   $('#print-document').replaceChildren();$('#progress-bar').value=0;$('#progress-label').textContent='Préparation de la recherche…';
   grid.classList.remove('solution');grid.querySelectorAll('.answer').forEach(el=>el.style.visibility='hidden');
   const clock=setInterval(()=>{$('#progress-bar').value=Math.min(100,(Date.now()-progressStarted)*100/budgetMs)},150);
   try{
-    const g=await runGenerator(words,width,height,{allowFiller,customFillers,baseFillers,bankFillers:bankFor(theme),budgetMs,seed,avoidFingerprints,preferFirst:!theme,strictOnly});
-    g.theme=theme;g.mixThemes=theme==='mix'?[...selectedMix]:[];
+    const g=await runGenerator(words,width,height,{allowFiller,customFillers,baseFillers:forcedBase,bankFillers:bankFor(theme).filter(allowed),budgetMs,seed,avoidFingerprints,avoidShapeFingerprints,avoidShapeMasks,preferFirst:!theme,strictOnly});
+    if(cap!==null&&g.placed.some(w=>rateDifficulty(w)>cap))throw Error('La grille dépasse la force maximale demandée.');
+    g.theme=theme;g.difficultyCap=cap;g.mixThemes=theme==='mix'?[...selectedMix]:[];
     if(lastGrid&&lastSignature===signature&&lastGrid.score>g.score&&!g.stopped){render(lastGrid);status.textContent+=' · Meilleur essai précédent conservé';}
     else {lastSignature=signature;render(g)}
     recordGrid(historyGroup,lastGrid);
     if(g.stopped)status.textContent+=' · Recherche arrêtée, meilleur essai disponible';
     if(lastGrid.repeated)status.textContent+=' · Aucune variante différente trouvée dans le temps imparti';
+    else if(lastGrid.repeatedShape)status.textContent+=' · Nouvelle liste de mots, mais aucune nouvelle forme valide trouvée dans le temps imparti';
     return lastGrid;
   }catch(err){
     if(previous){render(previous);setSolution(previousShow);if(strictOnly&&!previous.stats.strict)throw Error(err.message+' Ancienne grille conservée : elle peut comporter des séparateurs.')}else{grid.replaceChildren();view.clear();$('#print-document').replaceChildren()}
+    if(cap!==null&&!previous)throw Error(err.message+' Force maximale '+cap+' maintenue : augmente-la, réduis la taille ou désactive « Sans séparateurs ».');
     throw err;
   }finally{clearInterval(clock);generating=false;generationControls(false);preparePrint()}
 }
@@ -286,6 +300,12 @@ function render(g,restoredEntries){
   $('#solution').textContent='Afficher le corrigé';$('#solution').disabled=false;$('#print').disabled=false;
   const st=g.stats;status.textContent=cols+' × '+g.height+' cases · '+st.coverage+' % de remplissage · '+st.empty+' case(s) noire(s) · '+st.crossingCoverage+' % de lettres croisées'+(st.strict?' · grille intégralement croisée':' · grille partiellement croisée');
   const metrics=$('#metrics');metrics.replaceChildren();for(const [t,className] of [[g.placed.length+' mots',''],[st.theme+' du thème',''],[st.fillers+' de complément',''],[st.crossings+'/'+st.letters+' lettres croisées',st.uncrossed===0?'crossing-good':'crossing-warn'],[st.components+' ensemble(s)',st.components===1?'crossing-good':'crossing-warn'],[st.separationBars+' séparateur(s)',st.separationBars===0?'crossing-good':'crossing-warn'],[st.bentArrows+' flèches coudées',''],[st.doubleClues+' cases doubles',''],[st.restarts+' recherches','']]){const el=document.createElement('span');el.textContent=t;if(className)el.className=className;metrics.append(el)}
+  const force=forceSummary(g.placed,rateDifficulty),badge=document.createElement('span');
+  badge.textContent='Force estimée : '+force.force+' · '+difficultyLabels[force.force];
+  badge.title=force.counts.map((n,i)=>'Force '+i+' : '+n+' mot(s)').join(' · ')+' · moyenne '+force.mean+' / 4 (estimation)';
+  metrics.append(badge);
+  if(g.shapeFingerprint){const shapeBadge=document.createElement('span');shapeBadge.textContent='Forme : '+g.shapeFingerprint;shapeBadge.title='Empreinte de la disposition des cases, indépendante des mots';metrics.append(shapeBadge)}
+  if(g.difficultyCap!=null){const capBadge=document.createElement('span');capBadge.textContent='Plafond demandé : '+g.difficultyCap;metrics.append(capBadge)}
   if(g.seed){const badge=document.createElement('span');badge.textContent='Seed : '+g.seed;metrics.append(badge)}
   updateUnplaced();
   saveGridSession();

@@ -1,0 +1,1131 @@
+{
+  "id": "culture-facile",
+  "label": "Culture générale facile",
+  "group": "Culture générale",
+  "rows": [
+    [
+      "CHAT",
+      "Animal qui miaule"
+    ],
+    [
+      "CHIEN",
+      "Animal qui aboie"
+    ],
+    [
+      "LAPIN",
+      "Animal aux longues oreilles qui aime les carottes"
+    ],
+    [
+      "CHEVAL",
+      "Animal que l'on monte à l'équitation"
+    ],
+    [
+      "VACHE",
+      "Animal de ferme qui donne du lait"
+    ],
+    [
+      "COCHON",
+      "Animal à groin rose"
+    ],
+    [
+      "MOUTON",
+      "Animal à laine"
+    ],
+    [
+      "CHEVRE",
+      "Animal qui bêle et grimpe aux rochers"
+    ],
+    [
+      "POULE",
+      "Animal de basse-cour qui pond des œufs"
+    ],
+    [
+      "COQ",
+      "Mâle de la poule"
+    ],
+    [
+      "CANARD",
+      "Oiseau qui cancane"
+    ],
+    [
+      "OIE",
+      "Grand oiseau de basse-cour"
+    ],
+    [
+      "PIGEON",
+      "Oiseau gris que l'on voit souvent en ville"
+    ],
+    [
+      "AIGLE",
+      "Grand rapace qui vole très haut"
+    ],
+    [
+      "HIBOU",
+      "Oiseau nocturne avec des aigrettes"
+    ],
+    [
+      "PANDA",
+      "Animal noir et blanc qui mange du bambou"
+    ],
+    [
+      "LION",
+      "Le roi des animaux"
+    ],
+    [
+      "TIGRE",
+      "Grand félin à rayures"
+    ],
+    [
+      "ZEBRE",
+      "Animal rayé noir et blanc"
+    ],
+    [
+      "GIRAFE",
+      "Animal au très long cou"
+    ],
+    [
+      "ELEPHANT",
+      "Animal à trompe"
+    ],
+    [
+      "SINGE",
+      "Animal qui grimpe et ressemble à l'homme"
+    ],
+    [
+      "OURS",
+      "Grand animal qui aime le miel"
+    ],
+    [
+      "LOUP",
+      "Animal qui hurle la nuit"
+    ],
+    [
+      "RENARD",
+      "Animal roux et rusé"
+    ],
+    [
+      "CERF",
+      "Animal de forêt qui porte des bois"
+    ],
+    [
+      "BICHE",
+      "Femelle du cerf"
+    ],
+    [
+      "SOURIS",
+      "Petit rongeur que le chat chasse"
+    ],
+    [
+      "RAT",
+      "Rongeur à longue queue"
+    ],
+    [
+      "HERISSON",
+      "Petit animal couvert de piquants"
+    ],
+    [
+      "ECUREUIL",
+      "Rongeur qui mange des noisettes"
+    ],
+    [
+      "TORTUE",
+      "Animal qui porte une carapace"
+    ],
+    [
+      "SERPENT",
+      "Reptile sans pattes"
+    ],
+    [
+      "CROCODILE",
+      "Grand reptile aux dents pointues"
+    ],
+    [
+      "GRENOUILLE",
+      "Animal qui coasse près des mares"
+    ],
+    [
+      "ABEILLE",
+      "Insecte qui produit du miel"
+    ],
+    [
+      "FOURMI",
+      "Petit insecte qui vit en colonie"
+    ],
+    [
+      "MOUCHE",
+      "Insecte volant qui se pose sur les aliments"
+    ],
+    [
+      "PAPILLON",
+      "Insecte aux ailes colorées"
+    ],
+    [
+      "ARAIGNEE",
+      "Animal qui tisse une toile"
+    ],
+    [
+      "REQUIN",
+      "Poisson redouté pour ses dents"
+    ],
+    [
+      "DAUPHIN",
+      "Mammifère marin qui saute hors de l'eau"
+    ],
+    [
+      "BALEINE",
+      "Très grand mammifère marin"
+    ],
+    [
+      "POISSON",
+      "Animal aquatique à nageoires"
+    ],
+    [
+      "CRABE",
+      "Animal marin à deux pinces"
+    ],
+    [
+      "ESCARGOT",
+      "Animal lent qui porte une coquille"
+    ],
+    [
+      "POMME",
+      "Fruit rouge, jaune ou vert"
+    ],
+    [
+      "POIRE",
+      "Fruit à forme de goutte"
+    ],
+    [
+      "BANANE",
+      "Fruit jaune et courbé"
+    ],
+    [
+      "ORANGE",
+      "Agrume dont on fait du jus le matin"
+    ],
+    [
+      "CITRON",
+      "Agrume jaune et acide"
+    ],
+    [
+      "FRAISE",
+      "Petit fruit rouge à graines sur la peau"
+    ],
+    [
+      "CERISE",
+      "Petit fruit rouge à noyau que l'on mange par deux"
+    ],
+    [
+      "RAISIN",
+      "Fruit en grappes"
+    ],
+    [
+      "PECHE",
+      "Fruit à peau duveteuse"
+    ],
+    [
+      "MELON",
+      "Fruit rond à chair orange"
+    ],
+    [
+      "KIWI",
+      "Petit fruit brun à chair verte"
+    ],
+    [
+      "ANANAS",
+      "Fruit tropical à feuilles pointues sur le dessus"
+    ],
+    [
+      "MANGUE",
+      "Fruit exotique à chair orange"
+    ],
+    [
+      "TOMATE",
+      "Fruit rouge que l'on met dans la salade"
+    ],
+    [
+      "CAROTTE",
+      "Légume orange que l'on râpe"
+    ],
+    [
+      "SALADE",
+      "Légume à feuilles vertes que l'on mange cru"
+    ],
+    [
+      "OIGNON",
+      "Légume qui fait pleurer quand on le coupe"
+    ],
+    [
+      "AIL",
+      "Petit bulbe qui parfume les plats"
+    ],
+    [
+      "POIREAU",
+      "Long légume vert et blanc"
+    ],
+    [
+      "PATATE",
+      "Pomme de terre, familièrement"
+    ],
+    [
+      "RIZ",
+      "Petit grain blanc que l'on cuit dans l'eau"
+    ],
+    [
+      "PATES",
+      "Aliment en forme de spaghetti ou de coquillettes"
+    ],
+    [
+      "PAIN",
+      "Aliment fait avec de la farine et de l'eau"
+    ],
+    [
+      "FARINE",
+      "Poudre blanche utilisée pour faire du pain"
+    ],
+    [
+      "FROMAGE",
+      "Aliment fait à partir du lait"
+    ],
+    [
+      "BEURRE",
+      "Matière grasse que l'on tartine"
+    ],
+    [
+      "LAIT",
+      "Boisson blanche produite par la vache"
+    ],
+    [
+      "OEUF",
+      "Ce que pond la poule"
+    ],
+    [
+      "JAMBON",
+      "Viande de porc souvent servie en tranches"
+    ],
+    [
+      "POULET",
+      "Volaille que l'on peut rôtir"
+    ],
+    [
+      "STEAK",
+      "Tranche de viande à cuire à la poêle"
+    ],
+    [
+      "SOUPE",
+      "Plat liquide servi dans un bol"
+    ],
+    [
+      "PIZZA",
+      "Plat rond italien garni de fromage et tomate"
+    ],
+    [
+      "CREPE",
+      "Galette fine servie à la Chandeleur"
+    ],
+    [
+      "GATEAU",
+      "Dessert que l'on mange aux anniversaires"
+    ],
+    [
+      "GLACE",
+      "Dessert froid en boules"
+    ],
+    [
+      "YAOURT",
+      "Produit laitier que l'on mange à la cuillère"
+    ],
+    [
+      "MIEL",
+      "Produit sucré fabriqué par les abeilles"
+    ],
+    [
+      "SUCRE",
+      "Ce qui donne un goût sucré au café"
+    ],
+    [
+      "SEL",
+      "Condiment blanc qui assaisonne les plats"
+    ],
+    [
+      "POIVRE",
+      "Épice noire ou blanche en grains"
+    ],
+    [
+      "EAU",
+      "Boisson indispensable à la vie"
+    ],
+    [
+      "CAFE",
+      "Boisson chaude que l'on boit souvent le matin"
+    ],
+    [
+      "THE",
+      "Boisson préparée en laissant infuser des feuilles"
+    ],
+    [
+      "JUS",
+      "Boisson obtenue en pressant un fruit"
+    ],
+    [
+      "BOL",
+      "Récipient rond pour les céréales"
+    ],
+    [
+      "TASSE",
+      "Récipient à anse pour le café"
+    ],
+    [
+      "VERRE",
+      "Récipient transparent dans lequel on boit"
+    ],
+    [
+      "ASSIETTE",
+      "Plat individuel dans lequel on mange"
+    ],
+    [
+      "CUILLERE",
+      "Ustensile pour manger la soupe"
+    ],
+    [
+      "FOURCHETTE",
+      "Ustensile à dents pour manger"
+    ],
+    [
+      "COUTEAU",
+      "Ustensile pour couper"
+    ],
+    [
+      "POELE",
+      "Ustensile pour faire cuire des œufs"
+    ],
+    [
+      "FOUR",
+      "Appareil qui permet de cuire un gâteau"
+    ],
+    [
+      "FRIGO",
+      "Réfrigérateur, familièrement"
+    ],
+    [
+      "TABLE",
+      "Meuble sur lequel on prend ses repas"
+    ],
+    [
+      "CHAISE",
+      "Meuble à dossier sur lequel on s'assoit"
+    ],
+    [
+      "LIT",
+      "Meuble dans lequel on dort"
+    ],
+    [
+      "OREILLER",
+      "Coussin sous la tête pour dormir"
+    ],
+    [
+      "DRAP",
+      "Pièce de tissu qui couvre le matelas"
+    ],
+    [
+      "CANAPE",
+      "Siège confortable pour plusieurs personnes"
+    ],
+    [
+      "TAPIS",
+      "Tissu posé sur le sol"
+    ],
+    [
+      "PORTE",
+      "Ouverture qui permet d'entrer dans une pièce"
+    ],
+    [
+      "FENETRE",
+      "Ouverture vitrée qui laisse entrer la lumière"
+    ],
+    [
+      "MUR",
+      "Séparation verticale entre deux pièces"
+    ],
+    [
+      "TOIT",
+      "Partie supérieure d'une maison"
+    ],
+    [
+      "SOL",
+      "Surface sur laquelle on marche"
+    ],
+    [
+      "CLE",
+      "Petit objet qui permet d'ouvrir une serrure"
+    ],
+    [
+      "LAMPE",
+      "Objet qui éclaire une pièce"
+    ],
+    [
+      "MIROIR",
+      "Objet dans lequel on voit son reflet"
+    ],
+    [
+      "SAVON",
+      "Produit pour se laver les mains"
+    ],
+    [
+      "BROSSE",
+      "Objet à poils pour se coiffer"
+    ],
+    [
+      "PEIGNE",
+      "Objet à dents pour démêler les cheveux"
+    ],
+    [
+      "SERVIETTE",
+      "Tissu pour se sécher après la douche"
+    ],
+    [
+      "DOUCHE",
+      "Installation pour se laver debout"
+    ],
+    [
+      "BAIN",
+      "Moment où l'on se lave dans une baignoire"
+    ],
+    [
+      "EPONGE",
+      "Objet qui absorbe l'eau pour nettoyer"
+    ],
+    [
+      "BALAI",
+      "Objet pour enlever la poussière du sol"
+    ],
+    [
+      "POUBELLE",
+      "Récipient pour les déchets"
+    ],
+    [
+      "MONTRE",
+      "Objet porté au poignet pour lire l'heure"
+    ],
+    [
+      "LUNETTES",
+      "Objet que l'on porte devant les yeux pour mieux voir"
+    ],
+    [
+      "CHAUSSURE",
+      "Objet que l'on met à son pied"
+    ],
+    [
+      "PANTALON",
+      "Vêtement à deux jambes"
+    ],
+    [
+      "CHEMISE",
+      "Vêtement à col et boutons"
+    ],
+    [
+      "ROBE",
+      "Vêtement d'un seul tenant qui couvre le corps"
+    ],
+    [
+      "JUPE",
+      "Vêtement porté autour de la taille"
+    ],
+    [
+      "MANTEAU",
+      "Vêtement chaud que l'on porte dehors"
+    ],
+    [
+      "GANT",
+      "Vêtement qui protège une main"
+    ],
+    [
+      "BONNET",
+      "Vêtement qui tient la tête au chaud"
+    ],
+    [
+      "ECHARPE",
+      "Long tissu porté autour du cou"
+    ],
+    [
+      "SAC",
+      "Objet pour transporter ses affaires"
+    ],
+    [
+      "LIVRE",
+      "Objet à pages que l'on lit"
+    ],
+    [
+      "CAHIER",
+      "Pages reliées pour écrire"
+    ],
+    [
+      "STYLO",
+      "Objet pour écrire à l'encre"
+    ],
+    [
+      "CRAYON",
+      "Objet pour écrire ou dessiner que l'on taille"
+    ],
+    [
+      "GOMME",
+      "Objet pour effacer le crayon"
+    ],
+    [
+      "REGLE",
+      "Objet droit pour tracer des lignes"
+    ],
+    [
+      "CISEAUX",
+      "Objet à deux lames pour découper"
+    ],
+    [
+      "PAPIER",
+      "Matière sur laquelle on peut écrire"
+    ],
+    [
+      "PHOTO",
+      "Image prise avec un appareil"
+    ],
+    [
+      "RADIO",
+      "Appareil pour écouter des stations"
+    ],
+    [
+      "TELE",
+      "Télévision, familièrement"
+    ],
+    [
+      "FILM",
+      "Histoire que l'on regarde au cinéma"
+    ],
+    [
+      "GUITARE",
+      "Instrument à six cordes que l'on gratte"
+    ],
+    [
+      "PIANO",
+      "Instrument de musique à touches"
+    ],
+    [
+      "VIOLON",
+      "Instrument à quatre cordes joué avec un archet"
+    ],
+    [
+      "FLUTE",
+      "Instrument dans lequel on souffle"
+    ],
+    [
+      "CHANT",
+      "Action de chanter"
+    ],
+    [
+      "DANSE",
+      "Mouvement du corps sur de la musique"
+    ],
+    [
+      "MUSIQUE",
+      "Art des sons"
+    ],
+    [
+      "DESSIN",
+      "Image faite au crayon"
+    ],
+    [
+      "PEINTURE",
+      "Art de représenter avec des couleurs"
+    ],
+    [
+      "CINEMA",
+      "Lieu où l'on regarde des films"
+    ],
+    [
+      "THEATRE",
+      "Lieu de spectacles avec des comédiens"
+    ],
+    [
+      "MUSEE",
+      "Lieu où sont exposées des œuvres"
+    ],
+    [
+      "ECOLE",
+      "Lieu où les enfants apprennent"
+    ],
+    [
+      "CLASSE",
+      "Salle où les élèves suivent le cours"
+    ],
+    [
+      "PROF",
+      "Enseignant, familièrement"
+    ],
+    [
+      "ELEVE",
+      "Personne qui apprend à l'école"
+    ],
+    [
+      "AMI",
+      "Personne que l'on apprécie beaucoup"
+    ],
+    [
+      "PERE",
+      "Papa"
+    ],
+    [
+      "MERE",
+      "Maman"
+    ],
+    [
+      "FRERE",
+      "Garçon ayant les mêmes parents"
+    ],
+    [
+      "SOEUR",
+      "Fille ayant les mêmes parents"
+    ],
+    [
+      "BEBE",
+      "Très jeune enfant"
+    ],
+    [
+      "ENFANT",
+      "Personne qui n'est pas encore adulte"
+    ],
+    [
+      "MAISON",
+      "Bâtiment où l'on habite"
+    ],
+    [
+      "IMMEUBLE",
+      "Bâtiment avec plusieurs appartements"
+    ],
+    [
+      "HOTEL",
+      "Lieu où l'on peut payer pour dormir"
+    ],
+    [
+      "RUE",
+      "Voie de circulation bordée de bâtiments"
+    ],
+    [
+      "ROUTE",
+      "Voie sur laquelle roulent les voitures"
+    ],
+    [
+      "PONT",
+      "Construction pour franchir un obstacle"
+    ],
+    [
+      "GARE",
+      "Lieu où l'on prend le train"
+    ],
+    [
+      "TRAIN",
+      "Transport sur des rails avec plusieurs wagons"
+    ],
+    [
+      "TRAM",
+      "Transport urbain sur rails"
+    ],
+    [
+      "METRO",
+      "Transport urbain souvent souterrain"
+    ],
+    [
+      "BUS",
+      "Transport collectif routier"
+    ],
+    [
+      "VELO",
+      "Véhicule à deux roues avec des pédales"
+    ],
+    [
+      "AUTO",
+      "Voiture, en abrégé"
+    ],
+    [
+      "AVION",
+      "Véhicule qui vole avec des ailes"
+    ],
+    [
+      "BATEAU",
+      "Véhicule qui flotte sur l'eau"
+    ],
+    [
+      "TAXI",
+      "Voiture avec chauffeur que l'on paie"
+    ],
+    [
+      "PLAGE",
+      "Bord de mer couvert de sable ou de galets"
+    ],
+    [
+      "MER",
+      "Grande étendue d'eau salée"
+    ],
+    [
+      "LAC",
+      "Étendue d'eau entourée de terre"
+    ],
+    [
+      "RIVIERE",
+      "Cours d'eau qui se jette dans un autre"
+    ],
+    [
+      "FLEUVE",
+      "Cours d'eau qui se jette dans la mer"
+    ],
+    [
+      "ILE",
+      "Terre entourée d'eau"
+    ],
+    [
+      "MONTAGNE",
+      "Très haut relief naturel"
+    ],
+    [
+      "COLLINE",
+      "Petit relief arrondi"
+    ],
+    [
+      "FORET",
+      "Grand ensemble d'arbres"
+    ],
+    [
+      "ARBRE",
+      "Plante avec un tronc et des branches"
+    ],
+    [
+      "FLEUR",
+      "Partie colorée d'une plante"
+    ],
+    [
+      "ROSE",
+      "Fleur souvent offerte avec des épines"
+    ],
+    [
+      "HERBE",
+      "Plante verte qui couvre les pelouses"
+    ],
+    [
+      "FEUILLE",
+      "Partie verte d'un arbre"
+    ],
+    [
+      "NEIGE",
+      "Flocons blancs qui tombent en hiver"
+    ],
+    [
+      "PLUIE",
+      "Gouttes d'eau qui tombent du ciel"
+    ],
+    [
+      "VENT",
+      "Air en mouvement"
+    ],
+    [
+      "NUAGE",
+      "Masse blanche ou grise dans le ciel"
+    ],
+    [
+      "SOLEIL",
+      "Étoile qui éclaire la Terre"
+    ],
+    [
+      "LUNE",
+      "Satellite naturel de la Terre"
+    ],
+    [
+      "ETOILE",
+      "Point lumineux dans le ciel nocturne"
+    ],
+    [
+      "CIEL",
+      "Étendue au-dessus de nos têtes"
+    ],
+    [
+      "SABLE",
+      "Petits grains sur la plage"
+    ],
+    [
+      "PIERRE",
+      "Petit morceau de roche"
+    ],
+    [
+      "FEU",
+      "Flammes qui chauffent"
+    ],
+    [
+      "TERRE",
+      "Planète où nous vivons"
+    ],
+    [
+      "PRINTEMPS",
+      "Saison où les fleurs repoussent"
+    ],
+    [
+      "ETE",
+      "Saison la plus chaude"
+    ],
+    [
+      "AUTOMNE",
+      "Saison où les feuilles tombent"
+    ],
+    [
+      "HIVER",
+      "Saison la plus froide"
+    ],
+    [
+      "MATIN",
+      "Début de la journée"
+    ],
+    [
+      "MIDI",
+      "Milieu de la journée, à douze heures"
+    ],
+    [
+      "SOIR",
+      "Moment de la journée avant la nuit"
+    ],
+    [
+      "NUIT",
+      "Moment où le soleil est couché"
+    ],
+    [
+      "JOUR",
+      "Période de vingt-quatre heures"
+    ],
+    [
+      "SEMAINE",
+      "Sept jours"
+    ],
+    [
+      "MOIS",
+      "Janvier ou février, par exemple"
+    ],
+    [
+      "ANNEE",
+      "Douze mois"
+    ],
+    [
+      "HEURE",
+      "Soixante minutes"
+    ],
+    [
+      "MINUTE",
+      "Soixante secondes"
+    ],
+    [
+      "NOEL",
+      "Fête célébrée le 25 décembre"
+    ],
+    [
+      "LUNDI",
+      "Premier jour de la semaine"
+    ],
+    [
+      "MARDI",
+      "Jour après lundi"
+    ],
+    [
+      "MERCREDI",
+      "Jour entre mardi et jeudi"
+    ],
+    [
+      "JEUDI",
+      "Jour avant vendredi"
+    ],
+    [
+      "VENDREDI",
+      "Jour avant le week-end"
+    ],
+    [
+      "SAMEDI",
+      "Premier jour du week-end"
+    ],
+    [
+      "DIMANCHE",
+      "Dernier jour de la semaine"
+    ],
+    [
+      "PARIS",
+      "Capitale de la France"
+    ],
+    [
+      "FRANCE",
+      "Pays dont la capitale est Paris"
+    ],
+    [
+      "ITALIE",
+      "Pays européen en forme de botte"
+    ],
+    [
+      "ESPAGNE",
+      "Pays dont la capitale est Madrid"
+    ],
+    [
+      "ROME",
+      "Capitale de l'Italie"
+    ],
+    [
+      "LONDRES",
+      "Capitale du Royaume-Uni"
+    ],
+    [
+      "MADRID",
+      "Capitale de l'Espagne"
+    ],
+    [
+      "EUROPE",
+      "Continent où se trouve la France"
+    ],
+    [
+      "AFRIQUE",
+      "Continent où se trouve le Sénégal"
+    ],
+    [
+      "ASIE",
+      "Continent où se trouve la Chine"
+    ],
+    [
+      "CHINE",
+      "Pays dont la capitale est Pékin"
+    ],
+    [
+      "JAPON",
+      "Pays dont la capitale est Tokyo"
+    ],
+    [
+      "TOKYO",
+      "Capitale du Japon"
+    ],
+    [
+      "MARSEILLE",
+      "Ville du Vieux-Port"
+    ],
+    [
+      "LYON",
+      "Ville située au confluent du Rhône et de la Saône"
+    ],
+    [
+      "NICE",
+      "Ville de la promenade des Anglais"
+    ],
+    [
+      "SEINE",
+      "Fleuve qui traverse Paris"
+    ],
+    [
+      "ROUGE",
+      "Couleur du sang"
+    ],
+    [
+      "BLEU",
+      "Couleur du ciel par beau temps"
+    ],
+    [
+      "VERT",
+      "Couleur de l'herbe"
+    ],
+    [
+      "JAUNE",
+      "Couleur du citron"
+    ],
+    [
+      "BLANC",
+      "Couleur de la neige"
+    ],
+    [
+      "NOIR",
+      "Couleur du charbon"
+    ],
+    [
+      "GRIS",
+      "Couleur d'un ciel couvert"
+    ],
+    [
+      "VIOLET",
+      "Couleur entre le bleu et le rouge"
+    ],
+    [
+      "MAIN",
+      "Extrémité du bras avec cinq doigts"
+    ],
+    [
+      "PIED",
+      "Partie du corps sur laquelle on marche"
+    ],
+    [
+      "BRAS",
+      "Membre entre l'épaule et la main"
+    ],
+    [
+      "JAMBE",
+      "Membre qui sert à marcher"
+    ],
+    [
+      "TETE",
+      "Partie du corps qui porte le visage"
+    ],
+    [
+      "OEIL",
+      "Organe qui permet de voir"
+    ],
+    [
+      "NEZ",
+      "Partie du visage qui permet de sentir"
+    ],
+    [
+      "BOUCHE",
+      "Partie du visage par laquelle on mange"
+    ],
+    [
+      "DENT",
+      "Petit élément dur qui sert à mâcher"
+    ],
+    [
+      "OREILLE",
+      "Organe qui permet d'entendre"
+    ],
+    [
+      "COEUR",
+      "Organe qui pompe le sang"
+    ],
+    [
+      "OS",
+      "Partie dure du squelette"
+    ],
+    [
+      "PEAU",
+      "Enveloppe extérieure du corps"
+    ],
+    [
+      "SANG",
+      "Liquide rouge qui circule dans le corps"
+    ],
+    [
+      "FOOT",
+      "Football, familièrement"
+    ],
+    [
+      "TENNIS",
+      "Sport de raquette avec un filet"
+    ],
+    [
+      "VELODROME",
+      "Piste pour les courses cyclistes"
+    ],
+    [
+      "BALLON",
+      "Objet rond avec lequel on joue au football"
+    ],
+    [
+      "BUT",
+      "Cage dans laquelle on doit envoyer le ballon"
+    ],
+    [
+      "SPORT",
+      "Activité physique pratiquée pour se dépenser"
+    ]
+  ]
+}

@@ -1,0 +1,5132 @@
+[
+  [
+    "AH",
+    "Cri de surprise",
+    0
+  ],
+  [
+    "AI",
+    "J'... un vélo",
+    0
+  ],
+  [
+    "AN",
+    "Une période de douze mois",
+    0
+  ],
+  [
+    "AS",
+    "Tu ... de la chance",
+    0
+  ],
+  [
+    "AU",
+    "Je vais ... cinéma",
+    0
+  ],
+  [
+    "BU",
+    "Avalé une boisson",
+    0
+  ],
+  [
+    "CA",
+    "Cela, en langage familier",
+    1
+  ],
+  [
+    "CE",
+    "... matin, il fait beau",
+    0
+  ],
+  [
+    "CI",
+    "Opposé de là dans « celui-ci »",
+    1
+  ],
+  [
+    "DE",
+    "Un verre ... lait",
+    0
+  ],
+  [
+    "DO",
+    "Note avant ré",
+    0
+  ],
+  [
+    "DU",
+    "Un morceau ... gâteau",
+    0
+  ],
+  [
+    "EH",
+    "Petit cri pour appeler quelqu'un",
+    1
+  ],
+  [
+    "EN",
+    "Je voyage ... train",
+    0
+  ],
+  [
+    "ES",
+    "Tu ... en retard",
+    0
+  ],
+  [
+    "ET",
+    "Mot qui relie deux choses",
+    0
+  ],
+  [
+    "EU",
+    "J'ai ... une idée",
+    0
+  ],
+  [
+    "EX",
+    "Ancien amoureux ou ancienne amoureuse",
+    0
+  ],
+  [
+    "FA",
+    "Note après mi",
+    0
+  ],
+  [
+    "FI",
+    "Petit cri de mépris",
+    1
+  ],
+  [
+    "HE",
+    "Cri pour attirer l'attention",
+    0
+  ],
+  [
+    "HO",
+    "Interjection pour faire arrêter",
+    1
+  ],
+  [
+    "IL",
+    "Pronom qui remplace un garçon",
+    0
+  ],
+  [
+    "JE",
+    "Pronom pour parler de soi",
+    0
+  ],
+  [
+    "LA",
+    "Article féminin dans « la table »",
+    0
+  ],
+  [
+    "LE",
+    "Article masculin dans « le chat »",
+    0
+  ],
+  [
+    "LU",
+    "Ce que j'ai fait d'un livre",
+    0
+  ],
+  [
+    "MA",
+    "Mon mot au féminin",
+    0
+  ],
+  [
+    "ME",
+    "Il ... regarde",
+    0
+  ],
+  [
+    "MI",
+    "Note entre ré et fa",
+    0
+  ],
+  [
+    "NE",
+    "Mot de la négation avant « pas »",
+    0
+  ],
+  [
+    "NI",
+    "Pas l'un ... l'autre",
+    0
+  ],
+  [
+    "NU",
+    "Sans vêtements",
+    0
+  ],
+  [
+    "OH",
+    "Cri d'étonnement",
+    0
+  ],
+  [
+    "ON",
+    "Pronom dans « on y va »",
+    0
+  ],
+  [
+    "OR",
+    "Métal précieux jaune",
+    0
+  ],
+  [
+    "OS",
+    "Partie dure du squelette",
+    0
+  ],
+  [
+    "OU",
+    "L'un ... l'autre",
+    0
+  ],
+  [
+    "PU",
+    "Eu la possibilité",
+    0
+  ],
+  [
+    "RE",
+    "Note entre do et mi",
+    0
+  ],
+  [
+    "RI",
+    "Il a ... à la blague",
+    0
+  ],
+  [
+    "SA",
+    "Son au féminin dans « sa maison »",
+    0
+  ],
+  [
+    "SE",
+    "Il ... lave",
+    0
+  ],
+  [
+    "SI",
+    "Note après la",
+    0
+  ],
+  [
+    "SU",
+    "Connu, participe passé de savoir",
+    0
+  ],
+  [
+    "TA",
+    "Ton au féminin dans « ta veste »",
+    0
+  ],
+  [
+    "TE",
+    "Je ... parle",
+    0
+  ],
+  [
+    "TU",
+    "Pronom employé pour s'adresser à un ami",
+    0
+  ],
+  [
+    "UN",
+    "Nombre avant deux",
+    0
+  ],
+  [
+    "VA",
+    "Il ... à l'école",
+    0
+  ],
+  [
+    "VU",
+    "Aperçu avec les yeux",
+    0
+  ],
+  [
+    "AB",
+    "Groupe sanguin qui comporte A et B",
+    1
+  ],
+  [
+    "KO",
+    "Hors combat à la boxe",
+    1
+  ],
+  [
+    "CM",
+    "Centimètre en abrégé",
+    1
+  ],
+  [
+    "KM",
+    "Kilomètre en abrégé",
+    1
+  ],
+  [
+    "MM",
+    "Millimètre en abrégé",
+    1
+  ],
+  [
+    "KG",
+    "Kilogramme en abrégé",
+    1
+  ],
+  [
+    "TV",
+    "Abréviation de télévision",
+    1
+  ],
+  [
+    "WC",
+    "Toilettes, en deux lettres",
+    1
+  ],
+  [
+    "OK",
+    "D'accord",
+    0
+  ],
+  [
+    "ADO",
+    "Jeune entre enfant et adulte",
+    0
+  ],
+  [
+    "AGE",
+    "Nombre d'années vécues",
+    0
+  ],
+  [
+    "AIE",
+    "Cri quand on se fait mal",
+    0
+  ],
+  [
+    "AIR",
+    "Ce que l'on respire",
+    0
+  ],
+  [
+    "AMI",
+    "Personne que l'on apprécie beaucoup",
+    0
+  ],
+  [
+    "ANE",
+    "Animal aux grandes oreilles qui brait",
+    0
+  ],
+  [
+    "ANS",
+    "Années",
+    0
+  ],
+  [
+    "ARC",
+    "Objet qui sert à lancer une flèche",
+    0
+  ],
+  [
+    "ART",
+    "Peinture, musique ou sculpture",
+    0
+  ],
+  [
+    "AUX",
+    "On pense ... vacances",
+    0
+  ],
+  [
+    "AXE",
+    "Ligne centrale",
+    0
+  ],
+  [
+    "BAC",
+    "Examen de fin du lycée, en abrégé",
+    0
+  ],
+  [
+    "BAH",
+    "Petit mot d'indifférence",
+    0
+  ],
+  [
+    "BAL",
+    "Fête où l'on danse",
+    0
+  ],
+  [
+    "BAR",
+    "Lieu où l'on commande un verre",
+    0
+  ],
+  [
+    "BAS",
+    "Contraire de haut",
+    0
+  ],
+  [
+    "BEC",
+    "Bouche d'un oiseau",
+    0
+  ],
+  [
+    "BEL",
+    "Beau devant un nom masculin commençant par une voyelle",
+    1
+  ],
+  [
+    "BIO",
+    "Issu de l'agriculture biologique",
+    1
+  ],
+  [
+    "BIS",
+    "Encore une fois",
+    0
+  ],
+  [
+    "BLE",
+    "Céréale qui sert à faire la farine",
+    0
+  ],
+  [
+    "BOL",
+    "Récipient rond pour les céréales",
+    0
+  ],
+  [
+    "BON",
+    "Contraire de mauvais",
+    0
+  ],
+  [
+    "BOF",
+    "Petit mot pour dire qu'on n'est pas convaincu",
+    0
+  ],
+  [
+    "BOA",
+    "Grand serpent qui s'enroule",
+    1
+  ],
+  [
+    "BUG",
+    "Erreur dans un programme",
+    1
+  ],
+  [
+    "BUS",
+    "Transport collectif routier",
+    0
+  ],
+  [
+    "BUT",
+    "Cage dans laquelle on doit envoyer le ballon",
+    0
+  ],
+  [
+    "CAP",
+    "Direction suivie par un bateau",
+    0
+  ],
+  [
+    "CAR",
+    "Synonyme de parce que",
+    0
+  ],
+  [
+    "CAS",
+    "Situation ou exemple particulier",
+    0
+  ],
+  [
+    "CES",
+    "... enfants jouent dehors",
+    0
+  ],
+  [
+    "CIL",
+    "Petit poil au bord de la paupière",
+    0
+  ],
+  [
+    "CLE",
+    "Petit objet qui permet d'ouvrir une serrure",
+    0
+  ],
+  [
+    "COU",
+    "Partie du corps entre tête et épaules",
+    0
+  ],
+  [
+    "CRI",
+    "Son fort de la voix",
+    0
+  ],
+  [
+    "CRU",
+    "Pas cuit",
+    0
+  ],
+  [
+    "CUL",
+    "Fesses, familièrement",
+    0
+  ],
+  [
+    "DES",
+    "... pommes dans un panier",
+    0
+  ],
+  [
+    "DIX",
+    "Nombre après neuf",
+    0
+  ],
+  [
+    "DOS",
+    "Partie arrière du tronc",
+    0
+  ],
+  [
+    "DUR",
+    "Contraire de mou",
+    0
+  ],
+  [
+    "EAU",
+    "Boisson indispensable à la vie",
+    0
+  ],
+  [
+    "ECO",
+    "Économie, en abrégé",
+    1
+  ],
+  [
+    "ELU",
+    "Choisi par un vote",
+    1
+  ],
+  [
+    "EMU",
+    "Touché par une émotion",
+    1
+  ],
+  [
+    "EST",
+    "Direction où le soleil se lève",
+    0
+  ],
+  [
+    "ETE",
+    "Saison la plus chaude",
+    0
+  ],
+  [
+    "EUX",
+    "Pronom masculin pluriel après « avec »",
+    0
+  ],
+  [
+    "FAC",
+    "Université, familièrement",
+    1
+  ],
+  [
+    "FAN",
+    "Admirateur passionné",
+    1
+  ],
+  [
+    "FER",
+    "Métal utilisé notamment dans l'acier",
+    0
+  ],
+  [
+    "FEU",
+    "Flammes qui chauffent",
+    0
+  ],
+  [
+    "FIL",
+    "Fibre fine qui sert à coudre",
+    0
+  ],
+  [
+    "FIN",
+    "Contraire de début",
+    0
+  ],
+  [
+    "FOI",
+    "Croyance religieuse",
+    0
+  ],
+  [
+    "FOU",
+    "Qui a perdu la raison, familièrement",
+    0
+  ],
+  [
+    "GAG",
+    "Blague visuelle",
+    1
+  ],
+  [
+    "GAZ",
+    "État de la matière comme la vapeur",
+    0
+  ],
+  [
+    "GEL",
+    "Eau qui se solidifie à cause du froid",
+    0
+  ],
+  [
+    "HOP",
+    "Petit cri pour se donner de l'élan",
+    0
+  ],
+  [
+    "ICI",
+    "À cet endroit",
+    0
+  ],
+  [
+    "ILE",
+    "Terre entourée d'eau",
+    0
+  ],
+  [
+    "ILS",
+    "Pronom masculin pluriel",
+    0
+  ],
+  [
+    "JET",
+    "Projection d'un liquide",
+    0
+  ],
+  [
+    "JEU",
+    "Activité pour s'amuser",
+    0
+  ],
+  [
+    "JUS",
+    "Boisson obtenue en pressant un fruit",
+    0
+  ],
+  [
+    "KIT",
+    "Ensemble de pièces à assembler",
+    1
+  ],
+  [
+    "LAC",
+    "Étendue d'eau entourée de terre",
+    0
+  ],
+  [
+    "LAS",
+    "Fatigué ou découragé",
+    1
+  ],
+  [
+    "LES",
+    "Article pluriel dans « les amis »",
+    0
+  ],
+  [
+    "LIE",
+    "Attache ou relie",
+    1
+  ],
+  [
+    "LIS",
+    "Je ... un roman",
+    0
+  ],
+  [
+    "LIT",
+    "Meuble dans lequel on dort",
+    0
+  ],
+  [
+    "LOI",
+    "Règle votée par le Parlement",
+    0
+  ],
+  [
+    "LOT",
+    "Ensemble de plusieurs choses",
+    0
+  ],
+  [
+    "LUE",
+    "Ce qu'on a fait d'une lettre, au féminin",
+    1
+  ],
+  [
+    "LUI",
+    "À cette personne masculine",
+    1
+  ],
+  [
+    "MAI",
+    "Cinquième mois de l'année",
+    0
+  ],
+  [
+    "MAL",
+    "Contraire de bien",
+    0
+  ],
+  [
+    "MER",
+    "Grande étendue d'eau salée",
+    0
+  ],
+  [
+    "MES",
+    "Mes affaires, au pluriel de « ma »",
+    0
+  ],
+  [
+    "MET",
+    "Il ... son manteau",
+    0
+  ],
+  [
+    "MIE",
+    "Partie molle à l'intérieur du pain",
+    0
+  ],
+  [
+    "MIS",
+    "Placé quelque part",
+    0
+  ],
+  [
+    "MOT",
+    "Suite de lettres qui a un sens",
+    0
+  ],
+  [
+    "MOU",
+    "Contraire de dur",
+    0
+  ],
+  [
+    "MUE",
+    "Changement de peau d'un serpent",
+    1
+  ],
+  [
+    "MUR",
+    "Séparation verticale entre deux pièces",
+    0
+  ],
+  [
+    "NEE",
+    "Venue au monde, au féminin",
+    0
+  ],
+  [
+    "NET",
+    "Propre et bien défini",
+    0
+  ],
+  [
+    "NEZ",
+    "Partie du visage qui permet de sentir",
+    0
+  ],
+  [
+    "NID",
+    "Maison d'un oiseau",
+    0
+  ],
+  [
+    "NOM",
+    "Mot qui désigne une personne ou une chose",
+    0
+  ],
+  [
+    "NON",
+    "Contraire de oui",
+    0
+  ],
+  [
+    "NOS",
+    "Ce qui nous appartient au pluriel",
+    0
+  ],
+  [
+    "NUE",
+    "Sans vêtements, au féminin",
+    1
+  ],
+  [
+    "NUL",
+    "Qui vaut zéro",
+    1
+  ],
+  [
+    "OIE",
+    "Grand oiseau de basse-cour",
+    0
+  ],
+  [
+    "OUI",
+    "Contraire de non",
+    0
+  ],
+  [
+    "PAN",
+    "Bruit d'un coup de feu",
+    0
+  ],
+  [
+    "PAR",
+    "Je passe ... la porte",
+    0
+  ],
+  [
+    "PAS",
+    "Mouvement que l'on fait en marchant",
+    0
+  ],
+  [
+    "PEU",
+    "Contraire de beaucoup",
+    0
+  ],
+  [
+    "PIE",
+    "Oiseau noir et blanc",
+    1
+  ],
+  [
+    "PIN",
+    "Arbre qui porte des pommes de pin",
+    0
+  ],
+  [
+    "PLI",
+    "Marque laissée quand on plie un tissu",
+    1
+  ],
+  [
+    "POT",
+    "Récipient pour une plante",
+    0
+  ],
+  [
+    "PRE",
+    "Terrain couvert d'herbe",
+    1
+  ],
+  [
+    "PRO",
+    "Professionnel, familièrement",
+    1
+  ],
+  [
+    "PUB",
+    "Publicité, familièrement",
+    1
+  ],
+  [
+    "PUR",
+    "Sans mélange",
+    1
+  ],
+  [
+    "RAS",
+    "Au niveau du bord",
+    1
+  ],
+  [
+    "RAT",
+    "Rongeur à longue queue",
+    0
+  ],
+  [
+    "RIZ",
+    "Petit grain blanc que l'on cuit dans l'eau",
+    0
+  ],
+  [
+    "ROC",
+    "Grosse pierre",
+    0
+  ],
+  [
+    "ROI",
+    "Monarque masculin",
+    0
+  ],
+  [
+    "ROT",
+    "Air expulsé par la bouche après avoir mangé",
+    1
+  ],
+  [
+    "RUE",
+    "Voie de circulation bordée de bâtiments",
+    0
+  ],
+  [
+    "SAC",
+    "Objet pour transporter ses affaires",
+    0
+  ],
+  [
+    "SEL",
+    "Condiment blanc qui assaisonne les plats",
+    0
+  ],
+  [
+    "SES",
+    "À lui ou à elle, au pluriel",
+    0
+  ],
+  [
+    "SIX",
+    "Nombre avant sept",
+    0
+  ],
+  [
+    "SKI",
+    "Sport de glisse sur la neige",
+    0
+  ],
+  [
+    "SOL",
+    "Surface sur laquelle on marche",
+    0
+  ],
+  [
+    "SON",
+    "Ce que l'on entend",
+    0
+  ],
+  [
+    "SOT",
+    "Personne peu intelligente",
+    1
+  ],
+  [
+    "SOU",
+    "Ancienne petite pièce de monnaie",
+    1
+  ],
+  [
+    "SPA",
+    "Lieu de soins et de détente",
+    1
+  ],
+  [
+    "SUD",
+    "Direction opposée au nord",
+    0
+  ],
+  [
+    "SUR",
+    "Au-dessus de quelque chose",
+    0
+  ],
+  [
+    "TAS",
+    "Ensemble de choses empilées",
+    0
+  ],
+  [
+    "TEL",
+    "De ce genre",
+    0
+  ],
+  [
+    "TES",
+    "Les affaires qui t'appartiennent",
+    0
+  ],
+  [
+    "THE",
+    "Boisson préparée en laissant infuser des feuilles",
+    0
+  ],
+  [
+    "TIC",
+    "Geste involontaire répété",
+    0
+  ],
+  [
+    "TIR",
+    "Action de lancer ou de tirer",
+    0
+  ],
+  [
+    "TOI",
+    "Pronom pour désigner la personne à qui on parle",
+    0
+  ],
+  [
+    "TON",
+    "Le tien, devant un nom masculin",
+    0
+  ],
+  [
+    "TOP",
+    "Très bien, familièrement",
+    0
+  ],
+  [
+    "TOT",
+    "Avant l'heure habituelle",
+    0
+  ],
+  [
+    "TRI",
+    "Action de séparer selon des catégories",
+    1
+  ],
+  [
+    "TUE",
+    "Donne la mort",
+    1
+  ],
+  [
+    "UNI",
+    "Sans motifs, comme un tissu",
+    0
+  ],
+  [
+    "UNS",
+    "Les ... et les autres",
+    0
+  ],
+  [
+    "VAN",
+    "Véhicule pour transporter des chevaux",
+    1
+  ],
+  [
+    "VER",
+    "Petit animal allongé du sol",
+    0
+  ],
+  [
+    "VIE",
+    "Contraire de mort",
+    0
+  ],
+  [
+    "VIF",
+    "Rapide et plein d'énergie",
+    0
+  ],
+  [
+    "VIN",
+    "Boisson fermentée issue du raisin",
+    0
+  ],
+  [
+    "VOL",
+    "Déplacement d'un avion dans les airs",
+    0
+  ],
+  [
+    "VOS",
+    "Ce qui vous appartient au pluriel",
+    0
+  ],
+  [
+    "VUE",
+    "Sens qui permet de voir",
+    0
+  ],
+  [
+    "VUS",
+    "Aperçus, au masculin pluriel",
+    0
+  ],
+  [
+    "WEB",
+    "Réseau de pages sur Internet",
+    1
+  ],
+  [
+    "ZOO",
+    "Parc où l'on peut voir des animaux",
+    0
+  ],
+  [
+    "CHAT",
+    "Animal qui miaule",
+    0
+  ],
+  [
+    "CHIEN",
+    "Animal qui aboie",
+    0
+  ],
+  [
+    "LAPIN",
+    "Animal aux longues oreilles qui aime les carottes",
+    0
+  ],
+  [
+    "CHEVAL",
+    "Animal que l'on monte à l'équitation",
+    0
+  ],
+  [
+    "VACHE",
+    "Animal de ferme qui donne du lait",
+    0
+  ],
+  [
+    "COCHON",
+    "Animal à groin rose",
+    0
+  ],
+  [
+    "MOUTON",
+    "Animal à laine",
+    0
+  ],
+  [
+    "CHEVRE",
+    "Animal qui bêle et grimpe aux rochers",
+    0
+  ],
+  [
+    "POULE",
+    "Animal de basse-cour qui pond des œufs",
+    0
+  ],
+  [
+    "COQ",
+    "Mâle de la poule",
+    0
+  ],
+  [
+    "CANARD",
+    "Oiseau qui cancane",
+    0
+  ],
+  [
+    "PIGEON",
+    "Oiseau gris que l'on voit souvent en ville",
+    0
+  ],
+  [
+    "AIGLE",
+    "Grand rapace qui vole très haut",
+    0
+  ],
+  [
+    "HIBOU",
+    "Oiseau nocturne avec des aigrettes",
+    0
+  ],
+  [
+    "PANDA",
+    "Animal noir et blanc qui mange du bambou",
+    0
+  ],
+  [
+    "LION",
+    "Le roi des animaux",
+    0
+  ],
+  [
+    "TIGRE",
+    "Grand félin à rayures",
+    0
+  ],
+  [
+    "ZEBRE",
+    "Animal rayé noir et blanc",
+    0
+  ],
+  [
+    "GIRAFE",
+    "Animal au très long cou",
+    0
+  ],
+  [
+    "ELEPHANT",
+    "Animal à trompe",
+    0
+  ],
+  [
+    "SINGE",
+    "Animal qui grimpe et ressemble à l'homme",
+    0
+  ],
+  [
+    "OURS",
+    "Grand animal qui aime le miel",
+    0
+  ],
+  [
+    "LOUP",
+    "Animal qui hurle la nuit",
+    0
+  ],
+  [
+    "RENARD",
+    "Animal roux et rusé",
+    0
+  ],
+  [
+    "CERF",
+    "Animal de forêt qui porte des bois",
+    0
+  ],
+  [
+    "BICHE",
+    "Femelle du cerf",
+    0
+  ],
+  [
+    "SOURIS",
+    "Petit rongeur que le chat chasse",
+    0
+  ],
+  [
+    "HERISSON",
+    "Petit animal couvert de piquants",
+    0
+  ],
+  [
+    "ECUREUIL",
+    "Rongeur qui mange des noisettes",
+    0
+  ],
+  [
+    "TORTUE",
+    "Animal qui porte une carapace",
+    0
+  ],
+  [
+    "SERPENT",
+    "Reptile sans pattes",
+    0
+  ],
+  [
+    "CROCODILE",
+    "Grand reptile aux dents pointues",
+    0
+  ],
+  [
+    "GRENOUILLE",
+    "Animal qui coasse près des mares",
+    0
+  ],
+  [
+    "ABEILLE",
+    "Insecte qui produit du miel",
+    0
+  ],
+  [
+    "FOURMI",
+    "Petit insecte qui vit en colonie",
+    0
+  ],
+  [
+    "MOUCHE",
+    "Insecte volant qui se pose sur les aliments",
+    0
+  ],
+  [
+    "PAPILLON",
+    "Insecte aux ailes colorées",
+    0
+  ],
+  [
+    "ARAIGNEE",
+    "Animal qui tisse une toile",
+    0
+  ],
+  [
+    "REQUIN",
+    "Poisson redouté pour ses dents",
+    0
+  ],
+  [
+    "DAUPHIN",
+    "Mammifère marin qui saute hors de l'eau",
+    0
+  ],
+  [
+    "BALEINE",
+    "Très grand mammifère marin",
+    0
+  ],
+  [
+    "POISSON",
+    "Animal aquatique à nageoires",
+    0
+  ],
+  [
+    "CRABE",
+    "Animal marin à deux pinces",
+    0
+  ],
+  [
+    "ESCARGOT",
+    "Animal lent qui porte une coquille",
+    0
+  ],
+  [
+    "POMME",
+    "Fruit rouge, jaune ou vert",
+    0
+  ],
+  [
+    "POIRE",
+    "Fruit à forme de goutte",
+    0
+  ],
+  [
+    "BANANE",
+    "Fruit jaune et courbé",
+    0
+  ],
+  [
+    "ORANGE",
+    "Agrume dont on fait du jus le matin",
+    0
+  ],
+  [
+    "CITRON",
+    "Agrume jaune et acide",
+    0
+  ],
+  [
+    "FRAISE",
+    "Petit fruit rouge à graines sur la peau",
+    0
+  ],
+  [
+    "CERISE",
+    "Petit fruit rouge à noyau que l'on mange par deux",
+    0
+  ],
+  [
+    "RAISIN",
+    "Fruit en grappes",
+    0
+  ],
+  [
+    "PECHE",
+    "Fruit à peau duveteuse",
+    0
+  ],
+  [
+    "MELON",
+    "Fruit rond à chair orange",
+    0
+  ],
+  [
+    "KIWI",
+    "Petit fruit brun à chair verte",
+    0
+  ],
+  [
+    "ANANAS",
+    "Fruit tropical à feuilles pointues sur le dessus",
+    0
+  ],
+  [
+    "MANGUE",
+    "Fruit exotique à chair orange",
+    0
+  ],
+  [
+    "TOMATE",
+    "Fruit rouge que l'on met dans la salade",
+    0
+  ],
+  [
+    "CAROTTE",
+    "Légume orange que l'on râpe",
+    0
+  ],
+  [
+    "SALADE",
+    "Légume à feuilles vertes que l'on mange cru",
+    0
+  ],
+  [
+    "OIGNON",
+    "Légume qui fait pleurer quand on le coupe",
+    0
+  ],
+  [
+    "AIL",
+    "Petit bulbe qui parfume les plats",
+    0
+  ],
+  [
+    "POIREAU",
+    "Long légume vert et blanc",
+    0
+  ],
+  [
+    "PATATE",
+    "Pomme de terre, familièrement",
+    0
+  ],
+  [
+    "PATES",
+    "Aliment en forme de spaghetti ou de coquillettes",
+    0
+  ],
+  [
+    "PAIN",
+    "Aliment fait avec de la farine et de l'eau",
+    0
+  ],
+  [
+    "FARINE",
+    "Poudre blanche utilisée pour faire du pain",
+    0
+  ],
+  [
+    "FROMAGE",
+    "Aliment fait à partir du lait",
+    0
+  ],
+  [
+    "BEURRE",
+    "Matière grasse que l'on tartine",
+    0
+  ],
+  [
+    "LAIT",
+    "Boisson blanche produite par la vache",
+    0
+  ],
+  [
+    "OEUF",
+    "Ce que pond la poule",
+    0
+  ],
+  [
+    "JAMBON",
+    "Viande de porc souvent servie en tranches",
+    0
+  ],
+  [
+    "POULET",
+    "Volaille que l'on peut rôtir",
+    0
+  ],
+  [
+    "STEAK",
+    "Tranche de viande à cuire à la poêle",
+    0
+  ],
+  [
+    "SOUPE",
+    "Plat liquide servi dans un bol",
+    0
+  ],
+  [
+    "PIZZA",
+    "Plat rond italien garni de fromage et tomate",
+    0
+  ],
+  [
+    "CREPE",
+    "Galette fine servie à la Chandeleur",
+    0
+  ],
+  [
+    "GATEAU",
+    "Dessert que l'on mange aux anniversaires",
+    0
+  ],
+  [
+    "GLACE",
+    "Dessert froid en boules",
+    0
+  ],
+  [
+    "YAOURT",
+    "Produit laitier que l'on mange à la cuillère",
+    0
+  ],
+  [
+    "MIEL",
+    "Produit sucré fabriqué par les abeilles",
+    0
+  ],
+  [
+    "SUCRE",
+    "Ce qui donne un goût sucré au café",
+    0
+  ],
+  [
+    "POIVRE",
+    "Épice noire ou blanche en grains",
+    0
+  ],
+  [
+    "CAFE",
+    "Boisson chaude que l'on boit souvent le matin",
+    0
+  ],
+  [
+    "TASSE",
+    "Récipient à anse pour le café",
+    0
+  ],
+  [
+    "VERRE",
+    "Récipient transparent dans lequel on boit",
+    0
+  ],
+  [
+    "ASSIETTE",
+    "Plat individuel dans lequel on mange",
+    0
+  ],
+  [
+    "CUILLERE",
+    "Ustensile pour manger la soupe",
+    0
+  ],
+  [
+    "FOURCHETTE",
+    "Ustensile à dents pour manger",
+    0
+  ],
+  [
+    "COUTEAU",
+    "Ustensile pour couper",
+    0
+  ],
+  [
+    "POELE",
+    "Ustensile pour faire cuire des œufs",
+    0
+  ],
+  [
+    "FOUR",
+    "Appareil qui permet de cuire un gâteau",
+    0
+  ],
+  [
+    "FRIGO",
+    "Réfrigérateur, familièrement",
+    0
+  ],
+  [
+    "TABLE",
+    "Meuble sur lequel on prend ses repas",
+    0
+  ],
+  [
+    "CHAISE",
+    "Meuble à dossier sur lequel on s'assoit",
+    0
+  ],
+  [
+    "OREILLER",
+    "Coussin sous la tête pour dormir",
+    0
+  ],
+  [
+    "DRAP",
+    "Pièce de tissu qui couvre le matelas",
+    0
+  ],
+  [
+    "CANAPE",
+    "Siège confortable pour plusieurs personnes",
+    0
+  ],
+  [
+    "TAPIS",
+    "Tissu posé sur le sol",
+    0
+  ],
+  [
+    "PORTE",
+    "Ouverture qui permet d'entrer dans une pièce",
+    0
+  ],
+  [
+    "FENETRE",
+    "Ouverture vitrée qui laisse entrer la lumière",
+    0
+  ],
+  [
+    "TOIT",
+    "Partie supérieure d'une maison",
+    0
+  ],
+  [
+    "LAMPE",
+    "Objet qui éclaire une pièce",
+    0
+  ],
+  [
+    "MIROIR",
+    "Objet dans lequel on voit son reflet",
+    0
+  ],
+  [
+    "SAVON",
+    "Produit pour se laver les mains",
+    0
+  ],
+  [
+    "BROSSE",
+    "Objet à poils pour se coiffer",
+    0
+  ],
+  [
+    "PEIGNE",
+    "Objet à dents pour démêler les cheveux",
+    0
+  ],
+  [
+    "SERVIETTE",
+    "Tissu pour se sécher après la douche",
+    0
+  ],
+  [
+    "DOUCHE",
+    "Installation pour se laver debout",
+    0
+  ],
+  [
+    "BAIN",
+    "Moment où l'on se lave dans une baignoire",
+    0
+  ],
+  [
+    "EPONGE",
+    "Objet qui absorbe l'eau pour nettoyer",
+    0
+  ],
+  [
+    "BALAI",
+    "Objet pour enlever la poussière du sol",
+    0
+  ],
+  [
+    "POUBELLE",
+    "Récipient pour les déchets",
+    0
+  ],
+  [
+    "MONTRE",
+    "Objet porté au poignet pour lire l'heure",
+    0
+  ],
+  [
+    "LUNETTES",
+    "Objet que l'on porte devant les yeux pour mieux voir",
+    0
+  ],
+  [
+    "CHAUSSURE",
+    "Objet que l'on met à son pied",
+    0
+  ],
+  [
+    "PANTALON",
+    "Vêtement à deux jambes",
+    0
+  ],
+  [
+    "CHEMISE",
+    "Vêtement à col et boutons",
+    0
+  ],
+  [
+    "ROBE",
+    "Vêtement d'un seul tenant qui couvre le corps",
+    0
+  ],
+  [
+    "JUPE",
+    "Vêtement porté autour de la taille",
+    0
+  ],
+  [
+    "MANTEAU",
+    "Vêtement chaud que l'on porte dehors",
+    0
+  ],
+  [
+    "GANT",
+    "Vêtement qui protège une main",
+    0
+  ],
+  [
+    "BONNET",
+    "Vêtement qui tient la tête au chaud",
+    0
+  ],
+  [
+    "ECHARPE",
+    "Long tissu porté autour du cou",
+    0
+  ],
+  [
+    "LIVRE",
+    "Objet à pages que l'on lit",
+    0
+  ],
+  [
+    "CAHIER",
+    "Pages reliées pour écrire",
+    0
+  ],
+  [
+    "STYLO",
+    "Objet pour écrire à l'encre",
+    0
+  ],
+  [
+    "CRAYON",
+    "Objet pour écrire ou dessiner que l'on taille",
+    0
+  ],
+  [
+    "GOMME",
+    "Objet pour effacer le crayon",
+    0
+  ],
+  [
+    "REGLE",
+    "Objet droit pour tracer des lignes",
+    0
+  ],
+  [
+    "CISEAUX",
+    "Objet à deux lames pour découper",
+    0
+  ],
+  [
+    "PAPIER",
+    "Matière sur laquelle on peut écrire",
+    0
+  ],
+  [
+    "PHOTO",
+    "Image prise avec un appareil",
+    0
+  ],
+  [
+    "RADIO",
+    "Appareil pour écouter des stations",
+    0
+  ],
+  [
+    "TELE",
+    "Télévision, familièrement",
+    0
+  ],
+  [
+    "FILM",
+    "Histoire que l'on regarde au cinéma",
+    0
+  ],
+  [
+    "GUITARE",
+    "Instrument à six cordes que l'on gratte",
+    0
+  ],
+  [
+    "PIANO",
+    "Instrument de musique à touches",
+    0
+  ],
+  [
+    "VIOLON",
+    "Instrument à quatre cordes joué avec un archet",
+    0
+  ],
+  [
+    "FLUTE",
+    "Instrument dans lequel on souffle",
+    0
+  ],
+  [
+    "CHANT",
+    "Action de chanter",
+    0
+  ],
+  [
+    "DANSE",
+    "Mouvement du corps sur de la musique",
+    0
+  ],
+  [
+    "MUSIQUE",
+    "Art des sons",
+    0
+  ],
+  [
+    "DESSIN",
+    "Image faite au crayon",
+    0
+  ],
+  [
+    "PEINTURE",
+    "Art de représenter avec des couleurs",
+    0
+  ],
+  [
+    "CINEMA",
+    "Lieu où l'on regarde des films",
+    0
+  ],
+  [
+    "THEATRE",
+    "Lieu de spectacles avec des comédiens",
+    0
+  ],
+  [
+    "MUSEE",
+    "Lieu où sont exposées des œuvres",
+    0
+  ],
+  [
+    "ECOLE",
+    "Lieu où les enfants apprennent",
+    0
+  ],
+  [
+    "CLASSE",
+    "Salle où les élèves suivent le cours",
+    0
+  ],
+  [
+    "PROF",
+    "Enseignant, familièrement",
+    0
+  ],
+  [
+    "ELEVE",
+    "Personne qui apprend à l'école",
+    0
+  ],
+  [
+    "PERE",
+    "Papa",
+    0
+  ],
+  [
+    "MERE",
+    "Maman",
+    0
+  ],
+  [
+    "FRERE",
+    "Garçon ayant les mêmes parents",
+    0
+  ],
+  [
+    "SOEUR",
+    "Fille ayant les mêmes parents",
+    0
+  ],
+  [
+    "BEBE",
+    "Très jeune enfant",
+    0
+  ],
+  [
+    "ENFANT",
+    "Personne qui n'est pas encore adulte",
+    0
+  ],
+  [
+    "MAISON",
+    "Bâtiment où l'on habite",
+    0
+  ],
+  [
+    "IMMEUBLE",
+    "Bâtiment avec plusieurs appartements",
+    0
+  ],
+  [
+    "HOTEL",
+    "Lieu où l'on peut payer pour dormir",
+    0
+  ],
+  [
+    "ROUTE",
+    "Voie sur laquelle roulent les voitures",
+    0
+  ],
+  [
+    "PONT",
+    "Construction pour franchir un obstacle",
+    0
+  ],
+  [
+    "GARE",
+    "Lieu où l'on prend le train",
+    0
+  ],
+  [
+    "TRAIN",
+    "Transport sur des rails avec plusieurs wagons",
+    0
+  ],
+  [
+    "TRAM",
+    "Transport urbain sur rails",
+    0
+  ],
+  [
+    "METRO",
+    "Transport urbain souvent souterrain",
+    0
+  ],
+  [
+    "VELO",
+    "Véhicule à deux roues avec des pédales",
+    0
+  ],
+  [
+    "AUTO",
+    "Voiture, en abrégé",
+    0
+  ],
+  [
+    "AVION",
+    "Véhicule qui vole avec des ailes",
+    0
+  ],
+  [
+    "BATEAU",
+    "Véhicule qui flotte sur l'eau",
+    0
+  ],
+  [
+    "TAXI",
+    "Voiture avec chauffeur que l'on paie",
+    0
+  ],
+  [
+    "PLAGE",
+    "Bord de mer couvert de sable ou de galets",
+    0
+  ],
+  [
+    "RIVIERE",
+    "Cours d'eau qui se jette dans un autre",
+    0
+  ],
+  [
+    "FLEUVE",
+    "Cours d'eau qui se jette dans la mer",
+    0
+  ],
+  [
+    "MONTAGNE",
+    "Très haut relief naturel",
+    0
+  ],
+  [
+    "COLLINE",
+    "Petit relief arrondi",
+    0
+  ],
+  [
+    "FORET",
+    "Grand ensemble d'arbres",
+    0
+  ],
+  [
+    "ARBRE",
+    "Plante avec un tronc et des branches",
+    0
+  ],
+  [
+    "FLEUR",
+    "Partie colorée d'une plante",
+    0
+  ],
+  [
+    "ROSE",
+    "Fleur souvent offerte avec des épines",
+    0
+  ],
+  [
+    "HERBE",
+    "Plante verte qui couvre les pelouses",
+    0
+  ],
+  [
+    "FEUILLE",
+    "Partie verte d'un arbre",
+    0
+  ],
+  [
+    "NEIGE",
+    "Flocons blancs qui tombent en hiver",
+    0
+  ],
+  [
+    "PLUIE",
+    "Gouttes d'eau qui tombent du ciel",
+    0
+  ],
+  [
+    "VENT",
+    "Air en mouvement",
+    0
+  ],
+  [
+    "NUAGE",
+    "Masse blanche ou grise dans le ciel",
+    0
+  ],
+  [
+    "SOLEIL",
+    "Étoile qui éclaire la Terre",
+    0
+  ],
+  [
+    "LUNE",
+    "Satellite naturel de la Terre",
+    0
+  ],
+  [
+    "ETOILE",
+    "Point lumineux dans le ciel nocturne",
+    0
+  ],
+  [
+    "CIEL",
+    "Étendue au-dessus de nos têtes",
+    0
+  ],
+  [
+    "SABLE",
+    "Petits grains sur la plage",
+    0
+  ],
+  [
+    "PIERRE",
+    "Petit morceau de roche",
+    0
+  ],
+  [
+    "TERRE",
+    "Planète où nous vivons",
+    0
+  ],
+  [
+    "PRINTEMPS",
+    "Saison où les fleurs repoussent",
+    0
+  ],
+  [
+    "AUTOMNE",
+    "Saison où les feuilles tombent",
+    0
+  ],
+  [
+    "HIVER",
+    "Saison la plus froide",
+    0
+  ],
+  [
+    "MATIN",
+    "Début de la journée",
+    0
+  ],
+  [
+    "MIDI",
+    "Milieu de la journée, à douze heures",
+    0
+  ],
+  [
+    "SOIR",
+    "Moment de la journée avant la nuit",
+    0
+  ],
+  [
+    "NUIT",
+    "Moment où le soleil est couché",
+    0
+  ],
+  [
+    "JOUR",
+    "Période de vingt-quatre heures",
+    0
+  ],
+  [
+    "SEMAINE",
+    "Sept jours",
+    0
+  ],
+  [
+    "MOIS",
+    "Janvier ou février, par exemple",
+    0
+  ],
+  [
+    "ANNEE",
+    "Douze mois",
+    0
+  ],
+  [
+    "HEURE",
+    "Soixante minutes",
+    0
+  ],
+  [
+    "MINUTE",
+    "Soixante secondes",
+    0
+  ],
+  [
+    "NOEL",
+    "Fête célébrée le 25 décembre",
+    0
+  ],
+  [
+    "LUNDI",
+    "Premier jour de la semaine",
+    0
+  ],
+  [
+    "MARDI",
+    "Jour après lundi",
+    0
+  ],
+  [
+    "MERCREDI",
+    "Jour entre mardi et jeudi",
+    0
+  ],
+  [
+    "JEUDI",
+    "Jour avant vendredi",
+    0
+  ],
+  [
+    "VENDREDI",
+    "Jour avant le week-end",
+    0
+  ],
+  [
+    "SAMEDI",
+    "Premier jour du week-end",
+    0
+  ],
+  [
+    "DIMANCHE",
+    "Dernier jour de la semaine",
+    0
+  ],
+  [
+    "PARIS",
+    "Capitale de la France",
+    0
+  ],
+  [
+    "FRANCE",
+    "Pays dont la capitale est Paris",
+    0
+  ],
+  [
+    "ITALIE",
+    "Pays européen en forme de botte",
+    0
+  ],
+  [
+    "ESPAGNE",
+    "Pays dont la capitale est Madrid",
+    0
+  ],
+  [
+    "ROME",
+    "Capitale de l'Italie",
+    0
+  ],
+  [
+    "LONDRES",
+    "Capitale du Royaume-Uni",
+    0
+  ],
+  [
+    "MADRID",
+    "Capitale de l'Espagne",
+    0
+  ],
+  [
+    "EUROPE",
+    "Continent où se trouve la France",
+    0
+  ],
+  [
+    "AFRIQUE",
+    "Continent où se trouve le Sénégal",
+    0
+  ],
+  [
+    "ASIE",
+    "Continent où se trouve la Chine",
+    0
+  ],
+  [
+    "CHINE",
+    "Pays dont la capitale est Pékin",
+    0
+  ],
+  [
+    "JAPON",
+    "Pays dont la capitale est Tokyo",
+    0
+  ],
+  [
+    "TOKYO",
+    "Capitale du Japon",
+    0
+  ],
+  [
+    "MARSEILLE",
+    "Ville du Vieux-Port",
+    0
+  ],
+  [
+    "LYON",
+    "Ville située au confluent du Rhône et de la Saône",
+    0
+  ],
+  [
+    "NICE",
+    "Ville de la promenade des Anglais",
+    0
+  ],
+  [
+    "SEINE",
+    "Fleuve qui traverse Paris",
+    0
+  ],
+  [
+    "ROUGE",
+    "Couleur du sang",
+    0
+  ],
+  [
+    "BLEU",
+    "Couleur du ciel par beau temps",
+    0
+  ],
+  [
+    "VERT",
+    "Couleur de l'herbe",
+    0
+  ],
+  [
+    "JAUNE",
+    "Couleur du citron",
+    0
+  ],
+  [
+    "BLANC",
+    "Couleur de la neige",
+    0
+  ],
+  [
+    "NOIR",
+    "Couleur du charbon",
+    0
+  ],
+  [
+    "GRIS",
+    "Couleur d'un ciel couvert",
+    0
+  ],
+  [
+    "VIOLET",
+    "Couleur entre le bleu et le rouge",
+    0
+  ],
+  [
+    "MAIN",
+    "Extrémité du bras avec cinq doigts",
+    0
+  ],
+  [
+    "PIED",
+    "Partie du corps sur laquelle on marche",
+    0
+  ],
+  [
+    "BRAS",
+    "Membre entre l'épaule et la main",
+    0
+  ],
+  [
+    "JAMBE",
+    "Membre qui sert à marcher",
+    0
+  ],
+  [
+    "TETE",
+    "Partie du corps qui porte le visage",
+    0
+  ],
+  [
+    "OEIL",
+    "Organe qui permet de voir",
+    0
+  ],
+  [
+    "BOUCHE",
+    "Partie du visage par laquelle on mange",
+    0
+  ],
+  [
+    "DENT",
+    "Petit élément dur qui sert à mâcher",
+    0
+  ],
+  [
+    "OREILLE",
+    "Organe qui permet d'entendre",
+    0
+  ],
+  [
+    "COEUR",
+    "Organe qui pompe le sang",
+    0
+  ],
+  [
+    "PEAU",
+    "Enveloppe extérieure du corps",
+    0
+  ],
+  [
+    "SANG",
+    "Liquide rouge qui circule dans le corps",
+    0
+  ],
+  [
+    "FOOT",
+    "Football, familièrement",
+    0
+  ],
+  [
+    "TENNIS",
+    "Sport de raquette avec un filet",
+    0
+  ],
+  [
+    "VELODROME",
+    "Piste pour les courses cyclistes",
+    0
+  ],
+  [
+    "BALLON",
+    "Objet rond avec lequel on joue au football",
+    0
+  ],
+  [
+    "SPORT",
+    "Activité physique pratiquée pour se dépenser",
+    0
+  ],
+  [
+    "ABRI",
+    "Lieu où l'on se protège de la pluie",
+    0
+  ],
+  [
+    "ADOS",
+    "Jeunes qui ne sont plus enfants",
+    0
+  ],
+  [
+    "AIDE",
+    "Soutien que l'on apporte à quelqu'un",
+    0
+  ],
+  [
+    "AILE",
+    "Partie du corps qui permet à un oiseau de voler",
+    0
+  ],
+  [
+    "AIME",
+    "Apprécie beaucoup",
+    0
+  ],
+  [
+    "AINE",
+    "Le plus âgé des frères et sœurs",
+    1
+  ],
+  [
+    "AMER",
+    "Goût du café sans sucre, par exemple",
+    0
+  ],
+  [
+    "AMIE",
+    "Copine proche",
+    0
+  ],
+  [
+    "AMIS",
+    "Copains proches",
+    0
+  ],
+  [
+    "ANGE",
+    "Personnage représenté avec des ailes dans les églises",
+    0
+  ],
+  [
+    "AOUT",
+    "Mois qui suit juillet",
+    0
+  ],
+  [
+    "ARME",
+    "Objet servant à se défendre ou attaquer",
+    0
+  ],
+  [
+    "AUBE",
+    "Moment où le soleil commence à se lever",
+    1
+  ],
+  [
+    "AVEC",
+    "Contraire de sans",
+    0
+  ],
+  [
+    "AVIS",
+    "Ce que l'on pense de quelque chose",
+    0
+  ],
+  [
+    "AXES",
+    "Lignes centrales",
+    1
+  ],
+  [
+    "BACS",
+    "Récipients ou examens du lycée",
+    0
+  ],
+  [
+    "BALS",
+    "Fêtes dansantes",
+    0
+  ],
+  [
+    "BANC",
+    "Long siège pour plusieurs personnes",
+    0
+  ],
+  [
+    "BAVE",
+    "Salive qui coule de la bouche",
+    1
+  ],
+  [
+    "BEAU",
+    "Contraire de laid",
+    0
+  ],
+  [
+    "BECS",
+    "Bouches d'oiseaux",
+    0
+  ],
+  [
+    "BIEN",
+    "Contraire de mal",
+    0
+  ],
+  [
+    "BILE",
+    "Liquide produit par le foie",
+    1
+  ],
+  [
+    "BLOC",
+    "Gros morceau compact",
+    0
+  ],
+  [
+    "BOIS",
+    "Matière dont sont faits les arbres",
+    0
+  ],
+  [
+    "BOND",
+    "Saut brusque",
+    0
+  ],
+  [
+    "BORD",
+    "Limite d'une surface",
+    0
+  ],
+  [
+    "BOSS",
+    "Chef, familièrement",
+    1
+  ],
+  [
+    "BOUC",
+    "Mâle de la chèvre",
+    0
+  ],
+  [
+    "BOUE",
+    "Terre mélangée à de l'eau",
+    0
+  ],
+  [
+    "BOUT",
+    "Extrémité d'un objet",
+    0
+  ],
+  [
+    "BREF",
+    "Pas long",
+    1
+  ],
+  [
+    "BRIN",
+    "Petit morceau d'herbe",
+    1
+  ],
+  [
+    "BRIS",
+    "Action de casser",
+    1
+  ],
+  [
+    "BRUN",
+    "Couleur marron",
+    0
+  ],
+  [
+    "CAGE",
+    "Enclos à barreaux pour animal",
+    0
+  ],
+  [
+    "CAKE",
+    "Gâteau de forme allongée",
+    0
+  ],
+  [
+    "CALE",
+    "Pièce qui retient un objet en place",
+    1
+  ],
+  [
+    "CAMP",
+    "Lieu de séjour sous des tentes",
+    0
+  ],
+  [
+    "CANE",
+    "Femelle du canard",
+    1
+  ],
+  [
+    "CAPE",
+    "Vêtement sans manches sur les épaules",
+    1
+  ],
+  [
+    "CASE",
+    "Petit carré d'une grille",
+    0
+  ],
+  [
+    "CAVE",
+    "Pièce située sous une maison",
+    0
+  ],
+  [
+    "CECI",
+    "Cette chose-ci",
+    0
+  ],
+  [
+    "CEUX",
+    "Les personnes désignées au masculin",
+    0
+  ],
+  [
+    "CHAR",
+    "Véhicule blindé ou véhicule de carnaval",
+    1
+  ],
+  [
+    "CHEF",
+    "Personne qui dirige une équipe",
+    0
+  ],
+  [
+    "CHIC",
+    "Élégant",
+    0
+  ],
+  [
+    "CHOC",
+    "Heurt violent",
+    0
+  ],
+  [
+    "CHOU",
+    "Légume qui pousse en boule",
+    0
+  ],
+  [
+    "CIME",
+    "Sommet d'un arbre",
+    1
+  ],
+  [
+    "CITE",
+    "Ville ou ensemble de logements",
+    1
+  ],
+  [
+    "CLAN",
+    "Groupe soudé de personnes",
+    1
+  ],
+  [
+    "CLEF",
+    "Autre orthographe de clé",
+    1
+  ],
+  [
+    "CLOS",
+    "Fermé",
+    1
+  ],
+  [
+    "CLUB",
+    "Association où l'on pratique une activité",
+    0
+  ],
+  [
+    "CODE",
+    "Suite de signes ou de chiffres",
+    0
+  ],
+  [
+    "COIN",
+    "Angle d'une pièce",
+    0
+  ],
+  [
+    "COLS",
+    "Parties de vêtements autour du cou",
+    0
+  ],
+  [
+    "COMA",
+    "État d'inconscience profonde",
+    0
+  ],
+  [
+    "CONE",
+    "Solide en forme de cornet",
+    1
+  ],
+  [
+    "COOL",
+    "Détendu, familièrement",
+    0
+  ],
+  [
+    "COUP",
+    "Action de frapper",
+    0
+  ],
+  [
+    "COUR",
+    "Espace où jouent les élèves à la récréation",
+    0
+  ],
+  [
+    "COUT",
+    "Prix à payer",
+    0
+  ],
+  [
+    "CRAN",
+    "Courage, familièrement",
+    1
+  ],
+  [
+    "CREE",
+    "Fabrique quelque chose de nouveau",
+    0
+  ],
+  [
+    "CRIC",
+    "Outil pour soulever une voiture",
+    1
+  ],
+  [
+    "CRIN",
+    "Poil long de la crinière d'un cheval",
+    1
+  ],
+  [
+    "CRIS",
+    "Sons forts de la voix",
+    0
+  ],
+  [
+    "CRUE",
+    "Montée des eaux d'une rivière",
+    1
+  ],
+  [
+    "CUBE",
+    "Solide à six faces carrées",
+    0
+  ],
+  [
+    "CUIR",
+    "Peau animale transformée en matière",
+    0
+  ],
+  [
+    "CUIT",
+    "Passé au four ou à la poêle",
+    0
+  ],
+  [
+    "CURE",
+    "Période de traitement",
+    1
+  ],
+  [
+    "CUVE",
+    "Grand récipient",
+    1
+  ],
+  [
+    "DAME",
+    "Femme, en langage poli",
+    0
+  ],
+  [
+    "DANS",
+    "À l'intérieur de",
+    0
+  ],
+  [
+    "DATE",
+    "Jour, mois et année",
+    0
+  ],
+  [
+    "DEJA",
+    "Plus tôt que prévu",
+    0
+  ],
+  [
+    "DEMI",
+    "La moitié d'un tout",
+    0
+  ],
+  [
+    "DEUX",
+    "Nombre après un",
+    0
+  ],
+  [
+    "DIEU",
+    "Divinité",
+    0
+  ],
+  [
+    "DINE",
+    "Prend le repas du soir",
+    0
+  ],
+  [
+    "DIRE",
+    "Exprimer des mots",
+    0
+  ],
+  [
+    "DITE",
+    "Prononcée",
+    0
+  ],
+  [
+    "DODO",
+    "Sommeil, pour un enfant",
+    0
+  ],
+  [
+    "DOME",
+    "Toit arrondi",
+    0
+  ],
+  [
+    "DONC",
+    "Mot qui introduit une conséquence",
+    0
+  ],
+  [
+    "DONS",
+    "Cadeaux offerts",
+    0
+  ],
+  [
+    "DORT",
+    "Est en train de dormir",
+    0
+  ],
+  [
+    "DOSE",
+    "Quantité mesurée",
+    0
+  ],
+  [
+    "DOTE",
+    "Équipe ou fournit",
+    1
+  ],
+  [
+    "DOUX",
+    "Contraire de rugueux ou d'agressif",
+    0
+  ],
+  [
+    "DUNE",
+    "Monticule de sable",
+    0
+  ],
+  [
+    "DURS",
+    "Qui ne sont pas mous, au pluriel",
+    0
+  ],
+  [
+    "ECHO",
+    "Son qui revient après avoir rebondi",
+    1
+  ],
+  [
+    "ELAN",
+    "Mouvement pour prendre de la vitesse",
+    1
+  ],
+  [
+    "ELLE",
+    "Pronom féminin",
+    0
+  ],
+  [
+    "EMIS",
+    "Envoyé ou diffusé",
+    1
+  ],
+  [
+    "ETAT",
+    "Situation ou condition",
+    0
+  ],
+  [
+    "ETRE",
+    "Verbe de « je suis »",
+    0
+  ],
+  [
+    "ETUI",
+    "Protection pour des lunettes",
+    1
+  ],
+  [
+    "EURO",
+    "Monnaie française actuelle",
+    0
+  ],
+  [
+    "EXPO",
+    "Exposition, en abrégé",
+    1
+  ],
+  [
+    "FACE",
+    "Côté avant ou visible",
+    0
+  ],
+  [
+    "FADE",
+    "Sans goût",
+    0
+  ],
+  [
+    "FAIM",
+    "Besoin de manger",
+    0
+  ],
+  [
+    "FAIT",
+    "Événement qui s'est produit",
+    0
+  ],
+  [
+    "FAON",
+    "Petit du cerf",
+    1
+  ],
+  [
+    "FAUX",
+    "Contraire de vrai",
+    0
+  ],
+  [
+    "FEE",
+    "Personnage magique de conte",
+    0
+  ],
+  [
+    "FEES",
+    "Personnages magiques de contes",
+    0
+  ],
+  [
+    "FETE",
+    "Moment pour célébrer",
+    0
+  ],
+  [
+    "FEUX",
+    "Lumières rouges, orange ou vertes de circulation",
+    0
+  ],
+  [
+    "FIER",
+    "Content de ce qu'il a accompli",
+    0
+  ],
+  [
+    "FILS",
+    "Enfant masculin",
+    0
+  ],
+  [
+    "FINE",
+    "Pas épaisse, au féminin",
+    0
+  ],
+  [
+    "FINS",
+    "Buts à atteindre",
+    0
+  ],
+  [
+    "FLAN",
+    "Dessert aux œufs",
+    0
+  ],
+  [
+    "FLOT",
+    "Masse d'eau en mouvement",
+    1
+  ],
+  [
+    "FOND",
+    "Partie la plus basse d'un récipient",
+    1
+  ],
+  [
+    "FONT",
+    "Ils réalisent une action",
+    0
+  ],
+  [
+    "FORT",
+    "Contraire de faible",
+    0
+  ],
+  [
+    "FUME",
+    "Dégage de la fumée",
+    1
+  ],
+  [
+    "GAGE",
+    "Défi donné dans un jeu",
+    1
+  ],
+  [
+    "GAIE",
+    "Joyeuse",
+    1
+  ],
+  [
+    "GAIN",
+    "Ce que l'on gagne",
+    0
+  ],
+  [
+    "GAIS",
+    "Joyeux, au pluriel",
+    1
+  ],
+  [
+    "GARS",
+    "Garçon, familièrement",
+    0
+  ],
+  [
+    "GELE",
+    "Devient solide avec le froid",
+    1
+  ],
+  [
+    "GENE",
+    "Embarras",
+    1
+  ],
+  [
+    "GERE",
+    "S'occupe d'une activité",
+    1
+  ],
+  [
+    "GOLF",
+    "Sport où l'on envoie une balle dans un trou",
+    0
+  ],
+  [
+    "GONG",
+    "Instrument métallique que l'on frappe",
+    1
+  ],
+  [
+    "GOUT",
+    "Sens qui permet de savourer",
+    0
+  ],
+  [
+    "GRAS",
+    "Riche en matière grasse",
+    0
+  ],
+  [
+    "GRIL",
+    "Grille pour cuire les aliments",
+    1
+  ],
+  [
+    "GROS",
+    "Contraire de petit",
+    0
+  ],
+  [
+    "HATE",
+    "Envie d'aller vite",
+    1
+  ],
+  [
+    "HAUT",
+    "Contraire de bas",
+    0
+  ],
+  [
+    "HIER",
+    "Jour qui précède aujourd'hui",
+    0
+  ],
+  [
+    "HOTE",
+    "Personne qui reçoit des invités",
+    1
+  ],
+  [
+    "HUIT",
+    "Nombre après sept",
+    0
+  ],
+  [
+    "IDEE",
+    "Pensée qui vient à l'esprit",
+    0
+  ],
+  [
+    "ILES",
+    "Terres entourées d'eau",
+    0
+  ],
+  [
+    "IVRE",
+    "Qui a trop bu d'alcool",
+    1
+  ],
+  [
+    "JAZZ",
+    "Genre musical qui laisse place à l'improvisation",
+    1
+  ],
+  [
+    "JEAN",
+    "Pantalon en denim",
+    1
+  ],
+  [
+    "JETS",
+    "Projections de liquide",
+    0
+  ],
+  [
+    "JEUX",
+    "Activités pour s'amuser",
+    0
+  ],
+  [
+    "JOLI",
+    "Beau à regarder",
+    0
+  ],
+  [
+    "JOUE",
+    "Partie du visage à côté de la bouche",
+    0
+  ],
+  [
+    "JUGE",
+    "Personne qui rend la justice",
+    0
+  ],
+  [
+    "JUIN",
+    "Mois qui précède juillet",
+    0
+  ],
+  [
+    "KAKI",
+    "Couleur vert-brun",
+    1
+  ],
+  [
+    "KART",
+    "Petit véhicule de course",
+    1
+  ],
+  [
+    "KILO",
+    "Mille grammes",
+    0
+  ],
+  [
+    "LAID",
+    "Contraire de beau",
+    0
+  ],
+  [
+    "LAME",
+    "Partie coupante d'un couteau",
+    1
+  ],
+  [
+    "LAVE",
+    "Roche en fusion qui sort d'un volcan",
+    1
+  ],
+  [
+    "LENT",
+    "Contraire de rapide",
+    0
+  ],
+  [
+    "LEUR",
+    "Ce qui leur appartient",
+    0
+  ],
+  [
+    "LEVE",
+    "Se met debout",
+    0
+  ],
+  [
+    "LIEN",
+    "Attache ou relation",
+    0
+  ],
+  [
+    "LIEU",
+    "Endroit",
+    0
+  ],
+  [
+    "LIER",
+    "Attacher ensemble",
+    0
+  ],
+  [
+    "LIME",
+    "Outil pour polir ou limer",
+    1
+  ],
+  [
+    "LIRE",
+    "Comprendre un texte écrit",
+    0
+  ],
+  [
+    "LITS",
+    "Meubles pour dormir",
+    0
+  ],
+  [
+    "LOGE",
+    "Petite pièce pour se changer au théâtre",
+    1
+  ],
+  [
+    "LOIN",
+    "Contraire de près",
+    0
+  ],
+  [
+    "LONG",
+    "Contraire de court",
+    0
+  ],
+  [
+    "LOUE",
+    "Prend en location ou fait des compliments",
+    0
+  ],
+  [
+    "LUGE",
+    "Petit véhicule de glisse sur neige",
+    0
+  ],
+  [
+    "LUXE",
+    "Grand confort souvent coûteux",
+    1
+  ],
+  [
+    "LYNX",
+    "Félin aux oreilles pointues",
+    1
+  ],
+  [
+    "MAIS",
+    "Mot qui introduit une opposition",
+    0
+  ],
+  [
+    "MALE",
+    "Contraire de femelle",
+    0
+  ],
+  [
+    "MARE",
+    "Petite étendue d'eau",
+    0
+  ],
+  [
+    "MARI",
+    "Époux",
+    0
+  ],
+  [
+    "MARS",
+    "Mois après février",
+    0
+  ],
+  [
+    "MEC",
+    "Garçon, familièrement",
+    0
+  ],
+  [
+    "MERS",
+    "Grandes étendues d'eau salée",
+    0
+  ],
+  [
+    "METS",
+    "Plat servi à table",
+    0
+  ],
+  [
+    "MINE",
+    "Endroit où l'on extrait du minerai",
+    1
+  ],
+  [
+    "MISE",
+    "Somme engagée dans un jeu",
+    1
+  ],
+  [
+    "MIXE",
+    "Mélange avec un mixeur",
+    0
+  ],
+  [
+    "MODE",
+    "Façon de s'habiller en vogue",
+    0
+  ],
+  [
+    "MONT",
+    "Haute montagne",
+    0
+  ],
+  [
+    "MORD",
+    "Pince avec les dents",
+    1
+  ],
+  [
+    "MORT",
+    "Contraire de vivant",
+    0
+  ],
+  [
+    "MOTO",
+    "Véhicule à deux roues et moteur",
+    0
+  ],
+  [
+    "MOTS",
+    "Unités de langage",
+    0
+  ],
+  [
+    "MOUS",
+    "Pas durs, au pluriel",
+    0
+  ],
+  [
+    "MURS",
+    "Parois verticales",
+    1
+  ],
+  [
+    "NAGE",
+    "Se déplace dans l'eau",
+    1
+  ],
+  [
+    "NAIF",
+    "Qui fait facilement confiance",
+    1
+  ],
+  [
+    "NAIN",
+    "Personnage de petite taille dans un conte",
+    1
+  ],
+  [
+    "NATTE",
+    "Tresse de cheveux",
+    0
+  ],
+  [
+    "NEUF",
+    "Nombre avant dix",
+    0
+  ],
+  [
+    "NIDS",
+    "Maisons des oiseaux",
+    0
+  ],
+  [
+    "NOIX",
+    "Fruit sec à coque",
+    0
+  ],
+  [
+    "NOMS",
+    "Mots qui désignent des choses ou personnes",
+    0
+  ],
+  [
+    "NORD",
+    "Direction opposée au sud",
+    0
+  ],
+  [
+    "NOTE",
+    "Signe musical ou résultat d'un devoir",
+    0
+  ],
+  [
+    "NOUS",
+    "Pronom qui désigne un groupe incluant soi-même",
+    0
+  ],
+  [
+    "NULS",
+    "Qui valent zéro",
+    1
+  ],
+  [
+    "OGRE",
+    "Géant méchant des contes",
+    1
+  ],
+  [
+    "OIES",
+    "Oiseaux de basse-cour qui cacardent",
+    0
+  ],
+  [
+    "ONZE",
+    "Nombre après dix",
+    0
+  ],
+  [
+    "OPTE",
+    "Fait un choix",
+    1
+  ],
+  [
+    "ORAL",
+    "Qui se fait en parlant",
+    1
+  ],
+  [
+    "OSER",
+    "Avoir le courage de faire",
+    1
+  ],
+  [
+    "OTER",
+    "Enlever",
+    1
+  ],
+  [
+    "PAGE",
+    "Feuille numérotée d'un livre",
+    0
+  ],
+  [
+    "PAIE",
+    "Salaire versé",
+    1
+  ],
+  [
+    "PAIX",
+    "Contraire de guerre",
+    0
+  ],
+  [
+    "PAPA",
+    "Père",
+    0
+  ],
+  [
+    "PAPE",
+    "Chef de l'Église catholique",
+    1
+  ],
+  [
+    "PARC",
+    "Jardin public ou espace naturel aménagé",
+    0
+  ],
+  [
+    "PARS",
+    "Tu t'en vas",
+    0
+  ],
+  [
+    "PART",
+    "Portion d'un gâteau",
+    0
+  ],
+  [
+    "PATE",
+    "Mélange de farine et d'eau",
+    1
+  ],
+  [
+    "PELE",
+    "Enlève la peau d'un fruit",
+    1
+  ],
+  [
+    "PERD",
+    "Contraire de gagne",
+    0
+  ],
+  [
+    "PEUR",
+    "Sentiment face à un danger",
+    0
+  ],
+  [
+    "PILE",
+    "Petite source électrique",
+    0
+  ],
+  [
+    "PION",
+    "Petite pièce d'un jeu",
+    1
+  ],
+  [
+    "PIRE",
+    "Encore plus mauvais",
+    0
+  ],
+  [
+    "PLAN",
+    "Dessin qui représente un lieu",
+    0
+  ],
+  [
+    "PLIS",
+    "Marques d'un tissu plié",
+    1
+  ],
+  [
+    "PLUS",
+    "Contraire de moins",
+    0
+  ],
+  [
+    "PNEU",
+    "Anneau de caoutchouc d'une roue",
+    1
+  ],
+  [
+    "POIL",
+    "Petit filament sur la peau",
+    0
+  ],
+  [
+    "POIS",
+    "Petite graine ronde et verte",
+    1
+  ],
+  [
+    "PORT",
+    "Lieu où les bateaux s'amarrent",
+    0
+  ],
+  [
+    "POSE",
+    "Dépose sur une surface",
+    0
+  ],
+  [
+    "POTS",
+    "Récipients pour plantes ou confiture",
+    0
+  ],
+  [
+    "POUF",
+    "Petit siège sans dossier",
+    1
+  ],
+  [
+    "POUR",
+    "Contraire de contre",
+    0
+  ],
+  [
+    "PRET",
+    "Préparé à partir",
+    1
+  ],
+  [
+    "PRIE",
+    "Adresse une prière",
+    1
+  ],
+  [
+    "PRIS",
+    "Saisi ou attrapé",
+    1
+  ],
+  [
+    "PRIX",
+    "Somme que coûte un objet",
+    0
+  ],
+  [
+    "PUCE",
+    "Petit insecte qui saute",
+    1
+  ],
+  [
+    "PUIS",
+    "Ensuite",
+    0
+  ],
+  [
+    "QUAI",
+    "Bord où l'on attend le train",
+    1
+  ],
+  [
+    "QUEL",
+    "Mot interrogatif masculin",
+    1
+  ],
+  [
+    "QUIZ",
+    "Jeu de questions",
+    1
+  ],
+  [
+    "RAIL",
+    "Barre métallique sur laquelle roule un train",
+    1
+  ],
+  [
+    "RAIE",
+    "Poisson plat ou ligne dans les cheveux",
+    1
+  ],
+  [
+    "RANG",
+    "Place dans une file",
+    1
+  ],
+  [
+    "RATE",
+    "Organe près de l'estomac",
+    1
+  ],
+  [
+    "RATS",
+    "Rongeurs à longue queue",
+    0
+  ],
+  [
+    "REIN",
+    "Organe qui filtre le sang",
+    1
+  ],
+  [
+    "REND",
+    "Donne en retour",
+    0
+  ],
+  [
+    "REVE",
+    "Histoire imaginée pendant le sommeil",
+    0
+  ],
+  [
+    "RIDE",
+    "Pli de la peau",
+    1
+  ],
+  [
+    "RIEN",
+    "Aucune chose",
+    0
+  ],
+  [
+    "RIME",
+    "Mot qui se termine avec le même son qu'un autre",
+    0
+  ],
+  [
+    "RING",
+    "Lieu de combat de boxe",
+    1
+  ],
+  [
+    "RIRE",
+    "Expression de l'amusement",
+    0
+  ],
+  [
+    "RIVE",
+    "Bord d'une rivière",
+    0
+  ],
+  [
+    "ROCK",
+    "Genre musical avec guitares électriques",
+    0
+  ],
+  [
+    "ROLE",
+    "Personnage joué par un acteur",
+    0
+  ],
+  [
+    "ROUE",
+    "Objet rond qui fait rouler un véhicule",
+    0
+  ],
+  [
+    "ROUX",
+    "De couleur rousse",
+    1
+  ],
+  [
+    "RUES",
+    "Voies d'une ville",
+    0
+  ],
+  [
+    "SACS",
+    "Objets pour transporter des affaires",
+    0
+  ],
+  [
+    "SAGE",
+    "Qui se comporte bien",
+    1
+  ],
+  [
+    "SAIN",
+    "En bonne santé",
+    1
+  ],
+  [
+    "SALE",
+    "Contraire de propre",
+    1
+  ],
+  [
+    "SANS",
+    "Contraire d'avec",
+    0
+  ],
+  [
+    "SAUT",
+    "Action de s'élever du sol",
+    1
+  ],
+  [
+    "SEAU",
+    "Récipient avec une anse",
+    0
+  ],
+  [
+    "SENS",
+    "Direction ou signification",
+    0
+  ],
+  [
+    "SEPT",
+    "Nombre après six",
+    0
+  ],
+  [
+    "SERT",
+    "Est utile à quelque chose",
+    1
+  ],
+  [
+    "SEUL",
+    "Sans compagnie",
+    0
+  ],
+  [
+    "SILO",
+    "Réservoir pour des céréales",
+    1
+  ],
+  [
+    "SITE",
+    "Lieu ou ensemble de pages web",
+    0
+  ],
+  [
+    "SKIS",
+    "Objets allongés pour glisser sur neige",
+    0
+  ],
+  [
+    "SLIP",
+    "Sous-vêtement",
+    0
+  ],
+  [
+    "SNOB",
+    "Qui veut paraître chic",
+    1
+  ],
+  [
+    "SOIE",
+    "Tissu provenant d'un cocon",
+    1
+  ],
+  [
+    "SOIN",
+    "Action pour soigner",
+    0
+  ],
+  [
+    "SOLE",
+    "Poisson plat que l'on mange",
+    1
+  ],
+  [
+    "SOLO",
+    "Passage joué par un seul musicien",
+    1
+  ],
+  [
+    "SONS",
+    "Bruits que l'on entend",
+    0
+  ],
+  [
+    "SONT",
+    "Ils ... en vacances",
+    0
+  ],
+  [
+    "SORT",
+    "Quitte un lieu",
+    1
+  ],
+  [
+    "SOUS",
+    "Contraire de dessus",
+    0
+  ],
+  [
+    "STAR",
+    "Personne célèbre du spectacle",
+    0
+  ],
+  [
+    "STOP",
+    "Mot sur un panneau qui impose l'arrêt",
+    0
+  ],
+  [
+    "SUER",
+    "Transpirer",
+    0
+  ],
+  [
+    "SUIS",
+    "Je ... content",
+    0
+  ],
+  [
+    "SUIE",
+    "Poudre noire laissée par la fumée",
+    1
+  ],
+  [
+    "SURE",
+    "Certaine, au féminin",
+    1
+  ],
+  [
+    "TAIE",
+    "Enveloppe d'un oreiller",
+    1
+  ],
+  [
+    "TANT",
+    "Une telle quantité",
+    0
+  ],
+  [
+    "TAPE",
+    "Frappe avec la main",
+    0
+  ],
+  [
+    "TARD",
+    "Contraire de tôt",
+    0
+  ],
+  [
+    "TAXE",
+    "Somme prélevée par l'État",
+    1
+  ],
+  [
+    "TELS",
+    "De ce genre, au pluriel",
+    1
+  ],
+  [
+    "TEND",
+    "Met en tension",
+    0
+  ],
+  [
+    "TENU",
+    "Maintenu en place",
+    1
+  ],
+  [
+    "TEST",
+    "Épreuve pour vérifier",
+    0
+  ],
+  [
+    "THES",
+    "Boissons chaudes infusées",
+    1
+  ],
+  [
+    "TIGE",
+    "Partie qui porte la fleur",
+    0
+  ],
+  [
+    "TIRE",
+    "Exerce une traction",
+    1
+  ],
+  [
+    "TOLE",
+    "Plaque de métal",
+    1
+  ],
+  [
+    "TOME",
+    "Volume d'une série de livres",
+    1
+  ],
+  [
+    "TONS",
+    "Nuances de couleurs",
+    1
+  ],
+  [
+    "TORD",
+    "Déforme en tournant",
+    1
+  ],
+  [
+    "TORT",
+    "Contraire de raison dans « avoir tort »",
+    1
+  ],
+  [
+    "TOUR",
+    "Bâtiment très haut ou mouvement circulaire",
+    0
+  ],
+  [
+    "TOUS",
+    "Ensemble des personnes",
+    0
+  ],
+  [
+    "TOUT",
+    "La totalité",
+    0
+  ],
+  [
+    "TRAC",
+    "Peur avant de monter sur scène",
+    1
+  ],
+  [
+    "TRIE",
+    "Sépare selon des catégories",
+    1
+  ],
+  [
+    "TRIO",
+    "Groupe de trois personnes",
+    1
+  ],
+  [
+    "TROC",
+    "Échange sans argent",
+    1
+  ],
+  [
+    "TROP",
+    "Plus qu'il n'en faut",
+    0
+  ],
+  [
+    "TROU",
+    "Ouverture dans une surface",
+    0
+  ],
+  [
+    "TUBA",
+    "Instrument de musique grave à vent",
+    1
+  ],
+  [
+    "TUBE",
+    "Objet long et creux",
+    0
+  ],
+  [
+    "TUER",
+    "Donner la mort",
+    0
+  ],
+  [
+    "TYPE",
+    "Catégorie ou genre",
+    1
+  ],
+  [
+    "VASE",
+    "Récipient pour mettre des fleurs",
+    0
+  ],
+  [
+    "VEAU",
+    "Petit de la vache",
+    1
+  ],
+  [
+    "VERS",
+    "En direction de",
+    1
+  ],
+  [
+    "VIDE",
+    "Qui ne contient rien",
+    0
+  ],
+  [
+    "VIES",
+    "Existences",
+    0
+  ],
+  [
+    "VIRE",
+    "Change de direction",
+    1
+  ],
+  [
+    "VISA",
+    "Autorisation d'entrer dans un pays",
+    1
+  ],
+  [
+    "VISE",
+    "Cherche à atteindre",
+    1
+  ],
+  [
+    "VITE",
+    "Rapidement",
+    0
+  ],
+  [
+    "VIVE",
+    "Pleine d'énergie, au féminin",
+    1
+  ],
+  [
+    "VOEU",
+    "Souhait formulé",
+    1
+  ],
+  [
+    "VOIE",
+    "Chemin ou route",
+    0
+  ],
+  [
+    "VOIR",
+    "Percevoir avec les yeux",
+    0
+  ],
+  [
+    "VOIS",
+    "Je ... le soleil",
+    0
+  ],
+  [
+    "VOIT",
+    "Il ... le soleil",
+    0
+  ],
+  [
+    "VOIX",
+    "Son produit en parlant",
+    0
+  ],
+  [
+    "VOLE",
+    "Se déplace dans les airs ou dérobe",
+    0
+  ],
+  [
+    "VOLS",
+    "Déplacements en avion",
+    0
+  ],
+  [
+    "VOTE",
+    "Choix exprimé lors d'une élection",
+    0
+  ],
+  [
+    "VOUS",
+    "Pronom pour parler à plusieurs personnes",
+    0
+  ],
+  [
+    "VRAI",
+    "Contraire de faux",
+    0
+  ],
+  [
+    "VRAC",
+    "Sans emballage individuel",
+    1
+  ],
+  [
+    "YOGA",
+    "Activité qui combine postures et respiration",
+    1
+  ],
+  [
+    "ZERO",
+    "Nombre avant un",
+    0
+  ],
+  [
+    "ZONE",
+    "Partie d'un espace",
+    1
+  ],
+  [
+    "ABIME",
+    "Rend moins beau ou moins pratique",
+    0
+  ],
+  [
+    "ABRIS",
+    "Lieux où l'on se protège de la pluie",
+    0
+  ],
+  [
+    "ACIDE",
+    "Goût qui rappelle le citron",
+    0
+  ],
+  [
+    "ADIEU",
+    "Mot pour dire au revoir longtemps",
+    0
+  ],
+  [
+    "ADORE",
+    "Aime énormément",
+    0
+  ],
+  [
+    "ADRES",
+    "Début d'adresse",
+    0
+  ],
+  [
+    "AGENT",
+    "Personne chargée d'une mission",
+    0
+  ],
+  [
+    "AIDER",
+    "Donner un coup de main",
+    0
+  ],
+  [
+    "AILES",
+    "Parties du corps pour voler",
+    0
+  ],
+  [
+    "AIMER",
+    "Éprouver de l'affection",
+    0
+  ],
+  [
+    "AINSI",
+    "De cette manière",
+    0
+  ],
+  [
+    "AJOUT",
+    "Ce que l'on ajoute",
+    0
+  ],
+  [
+    "ALBUM",
+    "Livre de photos ou de musique",
+    0
+  ],
+  [
+    "ALGUE",
+    "Plante ou organisme qui vit souvent dans l'eau",
+    0
+  ],
+  [
+    "ALLER",
+    "Se rendre quelque part",
+    0
+  ],
+  [
+    "ALLIE",
+    "Personne qui nous soutient",
+    0
+  ],
+  [
+    "ALORS",
+    "À ce moment-là",
+    0
+  ],
+  [
+    "AMENE",
+    "Apporte quelque chose ou quelqu'un",
+    0
+  ],
+  [
+    "ANGES",
+    "Personnages célestes avec des ailes",
+    0
+  ],
+  [
+    "ANGLE",
+    "Coin formé par deux lignes",
+    0
+  ],
+  [
+    "ANIME",
+    "Donne de la vie",
+    0
+  ],
+  [
+    "APPEL",
+    "Action de téléphoner",
+    0
+  ],
+  [
+    "ARENE",
+    "Lieu où ont lieu certains combats ou spectacles",
+    0
+  ],
+  [
+    "ARIDE",
+    "Très sec",
+    0
+  ],
+  [
+    "ARMEES",
+    "Groupes de soldats",
+    0
+  ],
+  [
+    "ARMES",
+    "Objets qui servent à combattre",
+    0
+  ],
+  [
+    "AROME",
+    "Odeur agréable d'un aliment",
+    0
+  ],
+  [
+    "ARRET",
+    "Moment où une action cesse",
+    0
+  ],
+  [
+    "ASILE",
+    "Lieu de refuge",
+    0
+  ],
+  [
+    "ATOUT",
+    "Avantage ou carte importante",
+    0
+  ],
+  [
+    "AUCUN",
+    "Pas un seul",
+    0
+  ],
+  [
+    "AUDIO",
+    "Qui concerne le son",
+    0
+  ],
+  [
+    "AUTRE",
+    "Différent, pas le même",
+    0
+  ],
+  [
+    "AVANT",
+    "Contraire d'après",
+    0
+  ],
+  [
+    "AVIDE",
+    "Qui désire beaucoup",
+    0
+  ],
+  [
+    "AVOIR",
+    "Verbe de « j'ai »",
+    0
+  ],
+  [
+    "AVRIL",
+    "Quatrième mois de l'année",
+    0
+  ],
+  [
+    "BACLE",
+    "Fait trop vite et mal",
+    0
+  ],
+  [
+    "BAGUE",
+    "Bijou porté au doigt",
+    0
+  ],
+  [
+    "BAINS",
+    "Moments où l'on se lave dans une baignoire",
+    0
+  ],
+  [
+    "BANCS",
+    "Longs sièges",
+    0
+  ],
+  [
+    "BANDE",
+    "Groupe de personnes ou longue bande de tissu",
+    0
+  ],
+  [
+    "BANJO",
+    "Instrument à cordes au son pincé",
+    0
+  ],
+  [
+    "BARBE",
+    "Poils sur le bas du visage",
+    0
+  ],
+  [
+    "BARIL",
+    "Grand tonneau",
+    0
+  ],
+  [
+    "BARRE",
+    "Long morceau rigide",
+    0
+  ],
+  [
+    "BASER",
+    "Fonder sur quelque chose",
+    0
+  ],
+  [
+    "BASSE",
+    "Contraire de haute",
+    0
+  ],
+  [
+    "BAVES",
+    "Salives qui coulent",
+    0
+  ],
+  [
+    "BELLE",
+    "Contraire de laide",
+    0
+  ],
+  [
+    "BERCE",
+    "Balance doucement un bébé",
+    0
+  ],
+  [
+    "BETES",
+    "Animaux ou personnes peu intelligentes",
+    0
+  ],
+  [
+    "BETON",
+    "Matériau de construction gris",
+    0
+  ],
+  [
+    "BILLE",
+    "Petite boule pour jouer",
+    0
+  ],
+  [
+    "BIJOU",
+    "Petit objet décoratif à porter",
+    0
+  ],
+  [
+    "BLEUE",
+    "De la couleur du ciel, féminin",
+    0
+  ],
+  [
+    "BLOND",
+    "De couleur jaune clair, pour des cheveux",
+    0
+  ],
+  [
+    "BOIRE",
+    "Avaler un liquide",
+    0
+  ],
+  [
+    "BOITE",
+    "Récipient avec un couvercle",
+    0
+  ],
+  [
+    "BONNE",
+    "Contraire de mauvaise",
+    0
+  ],
+  [
+    "BOSSE",
+    "Petite boule après un coup",
+    0
+  ],
+  [
+    "BOTTE",
+    "Chaussure haute",
+    0
+  ],
+  [
+    "BOULE",
+    "Objet rond en trois dimensions",
+    0
+  ],
+  [
+    "BOXER",
+    "Pratiquer la boxe",
+    0
+  ],
+  [
+    "BRAVE",
+    "Courageux",
+    0
+  ],
+  [
+    "BREFS",
+    "Courts, au pluriel",
+    0
+  ],
+  [
+    "BRUIT",
+    "Son que l'on entend",
+    0
+  ],
+  [
+    "BRUME",
+    "Brouillard léger",
+    0
+  ],
+  [
+    "BRUNE",
+    "De couleur marron, féminin",
+    0
+  ],
+  [
+    "BULLE",
+    "Petit ballon d'air dans l'eau",
+    0
+  ],
+  [
+    "BUTER",
+    "Heurter un obstacle",
+    0
+  ],
+  [
+    "CABLE",
+    "Fil électrique ou gros fil métallique",
+    0
+  ],
+  [
+    "CACAO",
+    "Poudre avec laquelle on fait du chocolat",
+    0
+  ],
+  [
+    "CACHE",
+    "Lieu pour dissimuler quelque chose",
+    0
+  ],
+  [
+    "CADRE",
+    "Encadrement d'une photo",
+    0
+  ],
+  [
+    "CAFES",
+    "Boissons chaudes à base de café",
+    0
+  ],
+  [
+    "CALIN",
+    "Geste tendre dans les bras",
+    0
+  ],
+  [
+    "CALME",
+    "Sans bruit ni agitation",
+    0
+  ],
+  [
+    "CANAL",
+    "Cours d'eau artificiel",
+    0
+  ],
+  [
+    "CANNE",
+    "Bâton qui aide à marcher",
+    0
+  ],
+  [
+    "CASER",
+    "Trouver une place",
+    0
+  ],
+  [
+    "CASSE",
+    "Brise en morceaux",
+    0
+  ],
+  [
+    "CAUSE",
+    "Raison pour laquelle quelque chose arrive",
+    0
+  ],
+  [
+    "CELLE",
+    "Pronom pour désigner une personne féminine",
+    0
+  ],
+  [
+    "CERFS",
+    "Animaux qui portent des bois",
+    0
+  ],
+  [
+    "CESSE",
+    "S'arrête",
+    0
+  ],
+  [
+    "CHAMP",
+    "Terrain agricole",
+    0
+  ],
+  [
+    "CHAOS",
+    "Grand désordre",
+    0
+  ],
+  [
+    "CHATS",
+    "Animaux qui miaulent",
+    0
+  ],
+  [
+    "CHAUD",
+    "Contraire de froid",
+    0
+  ],
+  [
+    "CHEFS",
+    "Personnes qui dirigent",
+    0
+  ],
+  [
+    "CHENE",
+    "Arbre qui porte des glands",
+    0
+  ],
+  [
+    "CHERE",
+    "Qui coûte beaucoup, féminin",
+    0
+  ],
+  [
+    "CHIPS",
+    "Fines tranches de pomme de terre frites",
+    0
+  ],
+  [
+    "CHOIX",
+    "Action de choisir",
+    0
+  ],
+  [
+    "CHUTE",
+    "Action de tomber",
+    0
+  ],
+  [
+    "CIBLE",
+    "Objet que l'on vise",
+    0
+  ],
+  [
+    "CIRER",
+    "Faire briller avec de la cire",
+    0
+  ],
+  [
+    "CLAIR",
+    "Contraire de sombre",
+    0
+  ],
+  [
+    "CLONE",
+    "Copie identique",
+    0
+  ],
+  [
+    "CLOUS",
+    "Objets en métal que l'on enfonce au marteau",
+    0
+  ],
+  [
+    "COLLE",
+    "Produit pour faire tenir deux objets ensemble",
+    0
+  ],
+  [
+    "COLIS",
+    "Paquet envoyé par la poste",
+    0
+  ],
+  [
+    "COMME",
+    "De la même manière que",
+    0
+  ],
+  [
+    "CONGE",
+    "Temps de repos accordé",
+    0
+  ],
+  [
+    "CONTE",
+    "Histoire imaginaire",
+    0
+  ],
+  [
+    "COPIE",
+    "Reproduction d'un original",
+    0
+  ],
+  [
+    "CORDE",
+    "Lien épais et solide",
+    0
+  ],
+  [
+    "CORNE",
+    "Pointe dure sur la tête d'un animal",
+    0
+  ],
+  [
+    "CORPS",
+    "Ensemble des parties physiques d'un être vivant",
+    0
+  ],
+  [
+    "COTON",
+    "Matière textile issue d'une plante",
+    0
+  ],
+  [
+    "COUDE",
+    "Articulation au milieu du bras",
+    0
+  ],
+  [
+    "COULE",
+    "Se déplace comme un liquide",
+    0
+  ],
+  [
+    "COUPE",
+    "Découpe ou récipient pour remporter un prix",
+    0
+  ],
+  [
+    "COURS",
+    "Leçon à l'école",
+    0
+  ],
+  [
+    "COURT",
+    "Contraire de long",
+    0
+  ],
+  [
+    "COUSU",
+    "Assemblé avec du fil",
+    0
+  ],
+  [
+    "COUTE",
+    "A un certain prix",
+    0
+  ],
+  [
+    "CRAIE",
+    "Bâton blanc pour écrire au tableau",
+    0
+  ],
+  [
+    "CRANE",
+    "Os qui protège le cerveau",
+    0
+  ],
+  [
+    "CREME",
+    "Partie grasse du lait",
+    0
+  ],
+  [
+    "CREUX",
+    "Vide à l'intérieur",
+    0
+  ],
+  [
+    "CROIX",
+    "Deux lignes qui se croisent",
+    0
+  ],
+  [
+    "CUITE",
+    "Passée au four, féminin",
+    0
+  ],
+  [
+    "CYCLE",
+    "Suite d'étapes qui se répètent",
+    0
+  ],
+  [
+    "DEBUT",
+    "Contraire de fin",
+    0
+  ],
+  [
+    "DECOR",
+    "Ce qui aménage un lieu de spectacle",
+    0
+  ],
+  [
+    "DEDIE",
+    "Consacre à quelqu'un",
+    0
+  ],
+  [
+    "DEGAT",
+    "Dommage causé",
+    0
+  ],
+  [
+    "DENSE",
+    "Avec beaucoup de choses dans peu d'espace",
+    0
+  ],
+  [
+    "DENTS",
+    "Éléments durs qui servent à mâcher",
+    0
+  ],
+  [
+    "DEPOT",
+    "Lieu où l'on laisse des objets",
+    0
+  ],
+  [
+    "DESIR",
+    "Envie forte",
+    0
+  ],
+  [
+    "DIEUX",
+    "Divinités",
+    0
+  ],
+  [
+    "DINER",
+    "Repas du soir",
+    0
+  ],
+  [
+    "DIVAN",
+    "Canapé",
+    0
+  ],
+  [
+    "DOIGT",
+    "Une main en a cinq",
+    0
+  ],
+  [
+    "DONNE",
+    "Offre quelque chose",
+    0
+  ],
+  [
+    "DOUTE",
+    "Manque de certitude",
+    0
+  ],
+  [
+    "DRAPS",
+    "Tissus qui couvrent les lits",
+    0
+  ],
+  [
+    "DROIT",
+    "Contraire de gauche",
+    0
+  ],
+  [
+    "DROLE",
+    "Qui fait rire",
+    0
+  ],
+  [
+    "DURER",
+    "Continuer dans le temps",
+    0
+  ],
+  [
+    "ECART",
+    "Différence entre deux choses",
+    0
+  ],
+  [
+    "ECHAR",
+    "Début d'écharpe",
+    0
+  ],
+  [
+    "ECRAN",
+    "Surface sur laquelle s'affiche une image",
+    0
+  ],
+  [
+    "ECRIT",
+    "Mis par écrit",
+    0
+  ],
+  [
+    "EFFET",
+    "Résultat produit par une action",
+    0
+  ],
+  [
+    "EGOUT",
+    "Canal souterrain pour eaux usées",
+    0
+  ],
+  [
+    "ELANS",
+    "Mouvements pour prendre de la vitesse",
+    0
+  ],
+  [
+    "ELIRE",
+    "Choisir par un vote",
+    0
+  ],
+  [
+    "EMAIL",
+    "Message électronique",
+    0
+  ],
+  [
+    "EMEUT",
+    "Provoque une émotion",
+    0
+  ],
+  [
+    "EMOIS",
+    "Émotions intenses",
+    0
+  ],
+  [
+    "ENCRE",
+    "Liquide qui sert à écrire",
+    0
+  ],
+  [
+    "ENFIN",
+    "À la fin, ou finalement",
+    0
+  ],
+  [
+    "ENTRE",
+    "Au milieu de deux choses",
+    0
+  ],
+  [
+    "ENVIE",
+    "Désir de faire ou d'avoir une chose",
+    0
+  ],
+  [
+    "EPAIS",
+    "Contraire de fin",
+    0
+  ],
+  [
+    "EPEES",
+    "Armes à longues lames",
+    0
+  ],
+  [
+    "ESSAI",
+    "Tentative",
+    0
+  ],
+  [
+    "ETAGE",
+    "Niveau d'un immeuble",
+    0
+  ],
+  [
+    "ETANG",
+    "Petite étendue d'eau",
+    0
+  ],
+  [
+    "ETAPE",
+    "Partie d'un parcours",
+    0
+  ],
+  [
+    "ETUDE",
+    "Travail pour apprendre",
+    0
+  ],
+  [
+    "EVIER",
+    "Bac de cuisine pour laver la vaisselle",
+    0
+  ],
+  [
+    "EXIST",
+    "Début d'existe",
+    0
+  ],
+  [
+    "FACON",
+    "Manière de faire",
+    0
+  ],
+  [
+    "FADES",
+    "Sans goût au pluriel",
+    0
+  ],
+  [
+    "FAIRE",
+    "Réaliser quelque chose",
+    0
+  ],
+  [
+    "FAITE",
+    "Réalisée, au féminin",
+    0
+  ],
+  [
+    "FAONS",
+    "Petits des cerfs",
+    0
+  ],
+  [
+    "FARCE",
+    "Blague ou garniture d'un plat",
+    0
+  ],
+  [
+    "FAUTE",
+    "Erreur commise",
+    0
+  ],
+  [
+    "FEMME",
+    "Personne adulte de genre féminin",
+    0
+  ],
+  [
+    "FERME",
+    "Lieu agricole",
+    0
+  ],
+  [
+    "FETES",
+    "Célébrations",
+    0
+  ],
+  [
+    "FICHE",
+    "Petit document de renseignements",
+    0
+  ],
+  [
+    "FILLE",
+    "Enfant féminin",
+    0
+  ],
+  [
+    "FILME",
+    "Enregistre une vidéo",
+    0
+  ],
+  [
+    "FILTRE",
+    "Objet qui retient certaines particules",
+    0
+  ],
+  [
+    "FINAL",
+    "Dernier moment",
+    0
+  ],
+  [
+    "FINES",
+    "Pas épaisses",
+    0
+  ],
+  [
+    "FLAIR",
+    "Capacité à sentir les odeurs",
+    0
+  ],
+  [
+    "FLANC",
+    "Côté du corps",
+    0
+  ],
+  [
+    "FLOUS",
+    "Pas nets, au pluriel",
+    0
+  ],
+  [
+    "FOIRE",
+    "Grande vente ou fête",
+    0
+  ],
+  [
+    "FONCE",
+    "Va très vite",
+    0
+  ],
+  [
+    "FORCE",
+    "Puissance physique",
+    0
+  ],
+  [
+    "FORME",
+    "Aspect extérieur d'un objet",
+    0
+  ],
+  [
+    "FORTE",
+    "Contraire de faible, féminin",
+    0
+  ],
+  [
+    "FOULE",
+    "Grand rassemblement de gens",
+    0
+  ],
+  [
+    "FRAIS",
+    "Pas chaud ou récemment produit",
+    0
+  ],
+  [
+    "FRITE",
+    "Bâton de pomme de terre cuit dans l'huile",
+    0
+  ],
+  [
+    "FROID",
+    "Contraire de chaud",
+    0
+  ],
+  [
+    "FRONT",
+    "Partie du visage au-dessus des yeux",
+    0
+  ],
+  [
+    "FRUIT",
+    "Pomme ou poire, par exemple",
+    0
+  ],
+  [
+    "FUMEE",
+    "Gaz visible qui monte d'un feu",
+    0
+  ]
+]
