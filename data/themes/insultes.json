@@ -735,6 +735,483 @@
     [
       "DEGAGE",
       "Injonction familière à quitter un lieu"
+    ],
+    [
+      "BLAIREAU",
+      "Insulte française désignant un lourdaud"
+    ],
+    [
+      "BOLOSS",
+      "Insulte familière pour une personne que l'on juge ridicule"
+    ],
+    [
+      "FUMISTE",
+      "Personne qui ne prend rien au sérieux"
+    ],
+    [
+      "MUFLE",
+      "Personne particulièrement grossière"
+    ],
+    [
+      "BRANLEUR",
+      "Insulte vulgaire visant une personne jugée paresseuse"
+    ],
+    [
+      "BRANLEUSE",
+      "Forme féminine du précédent juron visant la paresse"
+    ],
+    [
+      "NOOB",
+      "Joueur débutant, terme parfois moqueur"
+    ],
+    [
+      "BUSE",
+      "Oiseau de proie dont le nom désigne aussi un sot"
+    ],
+    [
+      "POMME",
+      "Insulte gentille pour quelqu'un de naïf"
+    ],
+    [
+      "POIRE",
+      "Surnom moqueur d'une personne facile à duper"
+    ],
+    [
+      "DINDON",
+      "Oiseau dont le nom évoque parfois une personne dupée"
+    ],
+    [
+      "CRAPULE",
+      "Personne malhonnête et méprisable"
+    ],
+    [
+      "COUARD",
+      "Personne qui manque de courage"
+    ],
+    [
+      "FAINEANT",
+      "Personne qui évite l'effort"
+    ],
+    [
+      "MARGOULIN",
+      "Personne qui manque de scrupules dans les affaires"
+    ],
+    [
+      "GROSNAZE",
+      "Insulte française pour une personne jugée particulièrement nulle"
+    ],
+    [
+      "RABATJOIE",
+      "Personne qui gâche l'ambiance"
+    ],
+    [
+      "GUEULARD",
+      "Personne qui crie très fort et souvent"
+    ],
+    [
+      "BARATINEUR",
+      "Quelqu'un qui raconte n'importe quoi pour convaincre"
+    ],
+    [
+      "EMMERDANT",
+      "Qui provoque beaucoup d'agacement"
+    ],
+    [
+      "FOUTAISES",
+      "Propos sans valeur, au pluriel"
+    ],
+    [
+      "FUCK",
+      "Juron anglais très vulgaire de colère"
+    ],
+    [
+      "SHIT",
+      "Équivalent anglais du juron « merde »"
+    ],
+    [
+      "DAMN",
+      "Interjection anglaise que l'on peut traduire par « zut » ou « bon sang »"
+    ],
+    [
+      "HELL",
+      "Enfer en anglais, fréquent dans certaines exclamations"
+    ],
+    [
+      "CRAP",
+      "Mot familier anglais désignant quelque chose de nul"
+    ],
+    [
+      "BOLLOCKS",
+      "Juron britannique servant notamment à dire « n'importe quoi »"
+    ],
+    [
+      "BLOODY",
+      "Adjectif intensificateur courant dans les jurons britanniques"
+    ],
+    [
+      "BUGGER",
+      "Juron britannique familier exprimant souvent la contrariété"
+    ],
+    [
+      "ARSE",
+      "Mot britannique vulgaire pour les fesses"
+    ],
+    [
+      "ASS",
+      "Mot américain familier pour le derrière"
+    ],
+    [
+      "ASSHOLE",
+      "Très grosse insulte américaine pour un individu détestable"
+    ],
+    [
+      "DUMBASS",
+      "Insulte américaine pour quelqu'un jugé particulièrement stupide"
+    ],
+    [
+      "DICKHEAD",
+      "Injure anglaise très grossière envers une personne idiote ou désagréable"
+    ],
+    [
+      "PRICK",
+      "Insulte anglaise vulgaire visant un individu odieux"
+    ],
+    [
+      "JERK",
+      "Mot anglais péjoratif pour un type désagréable"
+    ],
+    [
+      "JACKASS",
+      "Insulte américaine équivalente à « âne » au sens figuré"
+    ],
+    [
+      "WANKER",
+      "Insulte britannique vulgaire pour une personne méprisable"
+    ],
+    [
+      "TWAT",
+      "Injure britannique grossière visant une personne idiote"
+    ],
+    [
+      "FUCKER",
+      "Injure anglaise dérivée de fuck"
+    ],
+    [
+      "SHITHEAD",
+      "Injure anglaise qui correspond à « tête de merde »"
+    ],
+    [
+      "BULLSHIT",
+      "Mot anglais vulgaire pour des propos mensongers ou absurdes"
+    ],
+    [
+      "FUCKOFF",
+      "Façon très grossière de dire « dégage » en anglais"
+    ],
+    [
+      "SHUTUP",
+      "Expression anglaise signifiant « tais-toi »"
+    ],
+    [
+      "SCUMBAG",
+      "Insulte anglaise visant quelqu'un de malhonnête ou de méprisable"
+    ],
+    [
+      "BASTARD",
+      "Injure anglaise équivalente à « salaud »"
+    ],
+    [
+      "BONEHEAD",
+      "Insulte anglaise pour une personne peu maligne"
+    ],
+    [
+      "MUPPET",
+      "Nom de marionnette utilisé en Grande-Bretagne pour traiter quelqu'un d'idiot"
+    ],
+    [
+      "CREEP",
+      "Mot anglais péjoratif pour une personne inquiétante ou désagréable"
+    ],
+    [
+      "FOOL",
+      "Équivalent anglais du mot « sot »"
+    ],
+    [
+      "MIERDA",
+      "« Merde » en espagnol"
+    ],
+    [
+      "JODER",
+      "Juron espagnol exprimant l'énervement"
+    ],
+    [
+      "CONO",
+      "Juron espagnol très courant écrit coño hors de la grille"
+    ],
+    [
+      "GILIPOLLAS",
+      "Grosse insulte espagnole pour quelqu'un de particulièrement stupide"
+    ],
+    [
+      "CABRON",
+      "Injure espagnole proche de « salaud »"
+    ],
+    [
+      "CAPULLO",
+      "Insulte espagnole visant un individu jugé sot ou désagréable"
+    ],
+    [
+      "PENDEJO",
+      "Insulte fréquente dans plusieurs pays d'Amérique latine"
+    ],
+    [
+      "BOLUDO",
+      "Insulte ou apostrophe familière courante en Argentine"
+    ],
+    [
+      "PELOTUDO",
+      "Insulte argentine pour une personne jugée stupide"
+    ],
+    [
+      "TONTO",
+      "« Bête » en espagnol, au masculin"
+    ],
+    [
+      "IDIOTA",
+      "« Idiot » en espagnol et en italien"
+    ],
+    [
+      "ESTUPIDO",
+      "« Stupide » en espagnol, avec accent dans l'orthographe originale"
+    ],
+    [
+      "MALDITO",
+      "Mot espagnol signifiant « maudit »"
+    ],
+    [
+      "CAGADA",
+      "Mot vulgaire espagnol pour une grosse erreur"
+    ],
+    [
+      "HOSTIA",
+      "Juron espagnol dont le sens littéral est hostie"
+    ],
+    [
+      "COJONES",
+      "Juron vulgaire espagnol désignant les testicules"
+    ],
+    [
+      "CARAY",
+      "Interjection espagnole plus douce exprimant la surprise"
+    ],
+    [
+      "PESADO",
+      "Mot espagnol pour une personne pénible ou lourde"
+    ],
+    [
+      "MERDA",
+      "Équivalent de « merde » en italien et portugais"
+    ],
+    [
+      "CAZZO",
+      "Juron italien très courant et vulgaire"
+    ],
+    [
+      "STRONZO",
+      "Insulte italienne grossière proche de « connard »"
+    ],
+    [
+      "STRONZA",
+      "Forme féminine de l'insulte italienne stronzo"
+    ],
+    [
+      "VAFFANCULO",
+      "Expression italienne très grossière pour envoyer quelqu'un promener"
+    ],
+    [
+      "FANCULO",
+      "Forme abrégée du juron italien vaffanculo"
+    ],
+    [
+      "COGLIONE",
+      "Injure italienne vulgaire visant un imbécile"
+    ],
+    [
+      "CRETINO",
+      "Forme italienne du mot « crétin »"
+    ],
+    [
+      "SCEMO",
+      "Insulte italienne pour une personne idiote ou sotte"
+    ],
+    [
+      "PIRLA",
+      "Injure régionale du nord de l'Italie pour un idiot"
+    ],
+    [
+      "BASTARDO",
+      "Injure italienne proche de « salaud »"
+    ],
+    [
+      "TESTADICAZZO",
+      "Expression italienne vulgaire comparable à « tête de con »"
+    ],
+    [
+      "CAZZONE",
+      "Injure italienne grossière pour un imbécile"
+    ],
+    [
+      "FESSO",
+      "Mot familier italien désignant une personne naïve ou sotte"
+    ],
+    [
+      "SCHEISSE",
+      "« Merde » en allemand, avec ß remplacé par ss"
+    ],
+    [
+      "MIST",
+      "Juron allemand modéré exprimant la contrariété"
+    ],
+    [
+      "ARSCH",
+      "Mot allemand vulgaire pour les fesses"
+    ],
+    [
+      "ARSCHLOCH",
+      "Injure allemande grossière équivalente à « trou du cul »"
+    ],
+    [
+      "ARSCHGESICHT",
+      "Injure allemande signifiant littéralement « face de cul »"
+    ],
+    [
+      "DUMMKOPF",
+      "Insulte allemande signifiant « tête stupide »"
+    ],
+    [
+      "TROTTEL",
+      "Mot allemand péjoratif pour un idiot maladroit"
+    ],
+    [
+      "VERDAMMT",
+      "Équivalent allemand de « bon sang ! » ou « maudit »"
+    ],
+    [
+      "BLOEDMANN",
+      "Injure allemande pour un sot, avec ö transcrit oe"
+    ],
+    [
+      "SCHWEIN",
+      "« Cochon » en allemand, utilisé aussi comme injure"
+    ],
+    [
+      "SAU",
+      "Mot allemand péjoratif désignant littéralement une truie"
+    ],
+    [
+      "HALTDIEKLAPPE",
+      "Expression allemande signifiant « ferme-la »"
+    ],
+    [
+      "ARMLEUCHTER",
+      "Injure allemande voilée désignant un idiot, littéralement chandelier"
+    ],
+    [
+      "PORRA",
+      "Juron vulgaire portugais exprimant l'agacement ou la surprise"
+    ],
+    [
+      "CARALHO",
+      "Juron portugais très grossier"
+    ],
+    [
+      "BOSTA",
+      "Mot portugais péjoratif désignant notamment quelque chose de mauvais"
+    ],
+    [
+      "BABACA",
+      "Insulte brésilienne pour une personne jugée idiote"
+    ],
+    [
+      "OTARIO",
+      "Injure portugaise ou brésilienne pour un individu jugé naïf"
+    ],
+    [
+      "DROGA",
+      "Juron portugais relativement modéré pour exprimer l'énervement"
+    ],
+    [
+      "FODA",
+      "Mot portugais vulgaire utilisé dans diverses exclamations"
+    ],
+    [
+      "KLOOTZAK",
+      "Injure néerlandaise très vulgaire pour un individu odieux"
+    ],
+    [
+      "EIKEL",
+      "Mot néerlandais désignant littéralement un gland, utilisé comme insulte"
+    ],
+    [
+      "SUKKEL",
+      "Moquerie néerlandaise pour un maladroit ou un idiot"
+    ],
+    [
+      "STOMMERIK",
+      "Insulte néerlandaise pour quelqu'un de stupide"
+    ],
+    [
+      "ROTOP",
+      "Expression néerlandaise grossière signifiant « dégage »"
+    ],
+    [
+      "GODVERDOMME",
+      "Juron néerlandais exprimant une forte contrariété"
+    ],
+    [
+      "SUKA",
+      "Insulte russe vulgaire en translittération latine"
+    ],
+    [
+      "BLYAT",
+      "Juron russe équivalent selon le contexte à « putain »"
+    ],
+    [
+      "DURAK",
+      "« Idiot » en russe, translittéré"
+    ],
+    [
+      "KURWA",
+      "Juron polonais très vulgaire exprimant notamment la contrariété"
+    ],
+    [
+      "DUPEK",
+      "Insulte polonaise familière pour un individu désagréable"
+    ],
+    [
+      "CHOLERA",
+      "Juron polonais exprimant l'énervement"
+    ],
+    [
+      "MUDAK",
+      "Grosse insulte russe visant un individu détestable"
+    ],
+    [
+      "GOVNO",
+      "« Merde » en russe, translittéré"
+    ],
+    [
+      "KUT",
+      "Juron néerlandais vulgaire exprimant notamment la contrariété"
     ]
-  ]
+  ],
+  "sources": [
+    "https://dictionary.cambridge.org/dictionary/english/wanker",
+    "https://dictionary.cambridge.org/dictionary/english/scumbag",
+    "https://www.treccani.it/vocabolario/stronzo/",
+    "https://www.treccani.it/vocabolario/vaffanculo/",
+    "https://www.duden.de/synonyme/Arschloch",
+    "https://dle.rae.es/"
+  ],
+  "note": "Vocabulaire de jurons et insultes générales, avec leur langue et registre. Pas d'ajout d'insultes racistes ou homophobes."
 }

@@ -331,6 +331,884 @@
     [
       "SIDA",
       "Syndrome d'immunodéficience acquise"
+    ],
+    [
+      "AMOUR",
+      "Sentiment d'attachement profond"
+    ],
+    [
+      "AIMER",
+      "Éprouver de l'affection ou de l'amour"
+    ],
+    [
+      "AMANT",
+      "Partenaire dans une relation amoureuse ou intime"
+    ],
+    [
+      "AMANTE",
+      "Partenaire féminine d'une relation amoureuse"
+    ],
+    [
+      "AMOUREUX",
+      "Qui éprouve un sentiment amoureux"
+    ],
+    [
+      "AMOUREUSE",
+      "Femme ou personne qui éprouve un sentiment amoureux"
+    ],
+    [
+      "LIAISON",
+      "Relation amoureuse entre deux personnes"
+    ],
+    [
+      "RELATION",
+      "Lien entretenu entre personnes"
+    ],
+    [
+      "MARIAGE",
+      "Union civile ou célébration de deux partenaires"
+    ],
+    [
+      "UNION",
+      "Lien formé entre deux partenaires"
+    ],
+    [
+      "AFFECTION",
+      "Sentiment de tendresse porté à quelqu'un"
+    ],
+    [
+      "FANTASME",
+      "Représentation imaginaire d'un désir"
+    ],
+    [
+      "ENVIE",
+      "Désir ressenti de faire ou d'obtenir quelque chose"
+    ],
+    [
+      "EMOI",
+      "Émotion vive"
+    ],
+    [
+      "PASSION",
+      "Sentiment amoureux ou intérêt très intense"
+    ],
+    [
+      "EXCITATION",
+      "État d'activation physique ou psychique"
+    ],
+    [
+      "ATTIRANCE",
+      "Fait de se sentir attiré vers une personne"
+    ],
+    [
+      "CALIN",
+      "Geste tendre en serrant quelqu'un dans ses bras"
+    ],
+    [
+      "BISOU",
+      "Petit baiser affectueux"
+    ],
+    [
+      "BISOUS",
+      "Baisers affectueux, au pluriel"
+    ],
+    [
+      "MASSAGE",
+      "Manipulation douce ou ferme des tissus du corps"
+    ],
+    [
+      "MASSAGEEROTIQUE",
+      "Massage à intention intime ou sensuelle"
+    ],
+    [
+      "DATE",
+      "Rendez-vous amoureux, dans le langage courant"
+    ],
+    [
+      "RDV",
+      "Rendez-vous, en abrégé"
+    ],
+    [
+      "LOVE",
+      "Amour, en anglais"
+    ],
+    [
+      "KISS",
+      "Baiser, en anglais"
+    ],
+    [
+      "SEXY",
+      "Qui est perçu comme séduisant"
+    ],
+    [
+      "SEXO",
+      "Abréviation familière de sexologie"
+    ],
+    [
+      "SEXTO",
+      "Message intime ou suggestif"
+    ],
+    [
+      "SEXTING",
+      "Échange consenti de messages intimes entre adultes"
+    ],
+    [
+      "CYBERSEXE",
+      "Intimité sexuelle entre adultes à distance par voie numérique"
+    ],
+    [
+      "PRELIMINAIRE",
+      "Moment d'intimité pouvant précéder une relation sexuelle"
+    ],
+    [
+      "PRELIMINAIRES",
+      "Gestes intimes pouvant précéder un rapport"
+    ],
+    [
+      "RAPPORT",
+      "Mot courant pour une relation sexuelle"
+    ],
+    [
+      "ACTE",
+      "Action ou pratique, notamment dans « acte sexuel »"
+    ],
+    [
+      "COITAL",
+      "Relatif au coït"
+    ],
+    [
+      "COPULATION",
+      "Terme biologique désignant l'acte sexuel"
+    ],
+    [
+      "PENETRATION",
+      "Terme clinique décrivant l'intromission lors de certaines pratiques"
+    ],
+    [
+      "ORAL",
+      "Qui concerne la bouche"
+    ],
+    [
+      "ANAL",
+      "Qui concerne l'anus"
+    ],
+    [
+      "VAGINAL",
+      "Relatif au vagin"
+    ],
+    [
+      "BUCCAL",
+      "Relatif à la cavité de la bouche"
+    ],
+    [
+      "MANUEL",
+      "Qui fait intervenir les mains"
+    ],
+    [
+      "FROTTAGE",
+      "Terme désignant une pratique intime fondée sur le contact des corps entre adultes consentants"
+    ],
+    [
+      "PETTING",
+      "Mot anglais désignant des caresses intimes entre adultes"
+    ],
+    [
+      "AUTOSTIMULATION",
+      "Stimulation de son propre corps"
+    ],
+    [
+      "SOLO",
+      "Pratique réalisée seul"
+    ],
+    [
+      "DUO",
+      "Ensemble de deux personnes"
+    ],
+    [
+      "TRIO",
+      "Ensemble de trois partenaires adultes"
+    ],
+    [
+      "ANILINGUS",
+      "Pratique oro-anale entre adultes consentants"
+    ],
+    [
+      "RIMMING",
+      "Anilingus, en anglais"
+    ],
+    [
+      "PIPE",
+      "Appellation familière et vulgaire de la fellation"
+    ],
+    [
+      "EDGING",
+      "Pratique consistant à retarder volontairement l'orgasme"
+    ],
+    [
+      "TEASING",
+      "Jeu de suggestion dans une intimité consentie, en anglais"
+    ],
+    [
+      "TANTRA",
+      "Ensemble de traditions spirituelles dont certaines approches sont associées à l'intimité"
+    ],
+    [
+      "TANTRISME",
+      "Nom d'un courant spirituel lié aux traditions tantriques"
+    ],
+    [
+      "MISSIONNAIRE",
+      "Nom d'une position intime face à face"
+    ],
+    [
+      "CUILLERE",
+      "Position où les partenaires sont allongés sur le côté"
+    ],
+    [
+      "ANDROMAQUE",
+      "Nom d'une position où un partenaire est installé au-dessus de l'autre"
+    ],
+    [
+      "LEVRETTE",
+      "Appellation familière d'une position intime par l'arrière"
+    ],
+    [
+      "LOTUS",
+      "Position d'intimité inspirée d'une posture assise"
+    ],
+    [
+      "SOIXANTENEUF",
+      "Nom écrit en lettres d'une position de stimulation orale réciproque"
+    ],
+    [
+      "DEBOUT",
+      "Dans une position verticale sur ses pieds"
+    ],
+    [
+      "ASSIS",
+      "Installé sur un siège ou au sol"
+    ],
+    [
+      "ALLONGE",
+      "En position horizontale"
+    ],
+    [
+      "POSITION",
+      "Disposition des corps pendant une activité"
+    ],
+    [
+      "POSTURE",
+      "Manière de placer son corps"
+    ],
+    [
+      "JEUDEROLE",
+      "Scénario fictif joué entre adultes consentants"
+    ],
+    [
+      "ROLEPLAY",
+      "Jeu de rôle, en anglais"
+    ],
+    [
+      "COSPLAY",
+      "Interprétation d'un personnage avec un costume"
+    ],
+    [
+      "COSTUME",
+      "Tenue choisie pour un personnage"
+    ],
+    [
+      "STRIPTEASE",
+      "Spectacle de déshabillage destiné à un public adulte"
+    ],
+    [
+      "STRIP",
+      "Abréviation de striptease"
+    ],
+    [
+      "BURLESQUE",
+      "Spectacle artistique mêlant mise en scène, humour et sensualité"
+    ],
+    [
+      "BOUDOIR",
+      "Style de photographie mettant en scène une atmosphère intime"
+    ],
+    [
+      "LINGERIE",
+      "Ensemble de sous-vêtements"
+    ],
+    [
+      "DENTELLE",
+      "Tissu ajouré utilisé notamment pour certains sous-vêtements"
+    ],
+    [
+      "SATIN",
+      "Tissu lisse et brillant"
+    ],
+    [
+      "SOIE",
+      "Fibre textile fine et douce"
+    ],
+    [
+      "CORSET",
+      "Vêtement ajusté autour de la taille"
+    ],
+    [
+      "BUSTIER",
+      "Vêtement couvrant le buste généralement sans bretelles"
+    ],
+    [
+      "BAS",
+      "Vêtement fin porté sur les jambes"
+    ],
+    [
+      "COLLANT",
+      "Vêtement ajusté couvrant les jambes"
+    ],
+    [
+      "CULOTTE",
+      "Sous-vêtement couvrant le bassin"
+    ],
+    [
+      "SLIP",
+      "Sous-vêtement près du corps"
+    ],
+    [
+      "BOXER",
+      "Sous-vêtement à jambes courtes"
+    ],
+    [
+      "STRING",
+      "Sous-vêtement avec bande arrière étroite"
+    ],
+    [
+      "BODY",
+      "Vêtement d'un seul tenant ajusté au buste"
+    ],
+    [
+      "PEIGNOIR",
+      "Vêtement de détente porté notamment après la douche"
+    ],
+    [
+      "NUDE",
+      "Nu, en anglais"
+    ],
+    [
+      "NUE",
+      "Sans vêtements, au féminin"
+    ],
+    [
+      "NUS",
+      "Sans vêtements, au masculin pluriel"
+    ],
+    [
+      "ACCESSOIRE",
+      "Objet complémentaire à une activité ou à une tenue"
+    ],
+    [
+      "SEXTOY",
+      "Accessoire destiné au plaisir sexuel des adultes"
+    ],
+    [
+      "TOY",
+      "Jouet, en anglais"
+    ],
+    [
+      "VIBROMASSEUR",
+      "Accessoire utilisant des vibrations"
+    ],
+    [
+      "VIBRO",
+      "Abréviation familière de vibromasseur"
+    ],
+    [
+      "VIBRATEUR",
+      "Appareil destiné à produire des vibrations"
+    ],
+    [
+      "VIBRATION",
+      "Mouvement oscillatoire rapide"
+    ],
+    [
+      "PLUG",
+      "Nom anglais de certains accessoires anaux"
+    ],
+    [
+      "HARNAIS",
+      "Ensemble de sangles servant à maintenir un accessoire"
+    ],
+    [
+      "GODECEINTURE",
+      "Accessoire intime associé à un harnais"
+    ],
+    [
+      "STIMULATION",
+      "Action de provoquer une sensation ou une réponse corporelle"
+    ],
+    [
+      "LUBRIFICATION",
+      "Production ou apport de liquide réduisant les frottements"
+    ],
+    [
+      "LUB",
+      "Abréviation familière de lubrifiant"
+    ],
+    [
+      "BDSM",
+      "Sigle regroupant plusieurs pratiques consensuelles de domination, discipline et contention"
+    ],
+    [
+      "SM",
+      "Sadomasochisme, en abrégé"
+    ],
+    [
+      "KINK",
+      "Terme anglais pour un intérêt sexuel atypique entre adultes"
+    ],
+    [
+      "FETICHE",
+      "Objet, matière ou thème associé à un intérêt particulier"
+    ],
+    [
+      "FETICHISME",
+      "Attirance particulière pour un objet ou une matière"
+    ],
+    [
+      "BONDAGE",
+      "Pratique consensuelle de contention entre adultes"
+    ],
+    [
+      "DOMINATION",
+      "Rôle dominant consenti lors d'un jeu intime"
+    ],
+    [
+      "SOUMISSION",
+      "Rôle soumis choisi librement par un adulte"
+    ],
+    [
+      "DOM",
+      "Rôle dominant, en abrégé"
+    ],
+    [
+      "SUB",
+      "Rôle soumis, en anglais abrégé"
+    ],
+    [
+      "DOMME",
+      "Terme anglais pour une dominatrice adulte"
+    ],
+    [
+      "SWITCH",
+      "Adulte pouvant alterner les rôles dominant et soumis"
+    ],
+    [
+      "FEMDOM",
+      "Catégorie de domination féminine consentie"
+    ],
+    [
+      "MALEDOM",
+      "Catégorie de domination masculine consentie"
+    ],
+    [
+      "SAFEWORD",
+      "Mot convenu pour arrêter une activité intime"
+    ],
+    [
+      "AFTERCARE",
+      "Attention et réconfort après une pratique BDSM consentie"
+    ],
+    [
+      "VANILLE",
+      "Terme désignant une sexualité généralement conventionnelle"
+    ],
+    [
+      "SENSORYPLAY",
+      "Jeu consensuel mettant l'accent sur les sensations"
+    ],
+    [
+      "NEGOCIATION",
+      "Discussion préalable des attentes et des limites"
+    ],
+    [
+      "ACCORD",
+      "Consentement donné librement à une proposition"
+    ],
+    [
+      "REFUS",
+      "Décision de ne pas accepter ce qui est proposé"
+    ],
+    [
+      "OUI",
+      "Réponse affirmative"
+    ],
+    [
+      "NON",
+      "Réponse négative"
+    ],
+    [
+      "COMMUNICATION",
+      "Échange d'informations ou de ressentis"
+    ],
+    [
+      "RESPECTUEUX",
+      "Qui tient compte des limites d'autrui"
+    ],
+    [
+      "LIBERTINAGE",
+      "Mode de vie favorisant une certaine liberté dans les relations entre adultes"
+    ],
+    [
+      "ECHANGISME",
+      "Pratique relationnelle consensuelle d'échanges de partenaires adultes"
+    ],
+    [
+      "CANDAULISME",
+      "Pratique relationnelle consensuelle liée à la mise en scène de l'intimité d'un partenaire"
+    ],
+    [
+      "NONMONOGAMIE",
+      "Ensemble de formes relationnelles non exclusives"
+    ],
+    [
+      "EXCLUSIVITE",
+      "Accord visant à réserver une relation à des partenaires déterminés"
+    ],
+    [
+      "FIDELITE",
+      "Respect des engagements affectifs ou relationnels convenus"
+    ],
+    [
+      "HETERO",
+      "Abréviation usuelle d'hétérosexuel"
+    ],
+    [
+      "HOMO",
+      "Abréviation usuelle d'homosexuel"
+    ],
+    [
+      "BI",
+      "Bisexuel, en abrégé"
+    ],
+    [
+      "PAN",
+      "Pansexuel, en abrégé"
+    ],
+    [
+      "GAY",
+      "Terme désignant notamment une personne attirée par des personnes du même genre"
+    ],
+    [
+      "LESBIENNE",
+      "Femme attirée notamment par d'autres femmes"
+    ],
+    [
+      "BISEXUEL",
+      "Personne pouvant ressentir une attirance pour plusieurs genres"
+    ],
+    [
+      "PANSEXUEL",
+      "Personne dont l'attirance n'est pas limitée par le genre"
+    ],
+    [
+      "ASEXUEL",
+      "Personne ressentant peu ou pas d'attirance sexuelle"
+    ],
+    [
+      "ACE",
+      "Abréviation communautaire anglaise d'asexuel"
+    ],
+    [
+      "ARO",
+      "Abréviation communautaire anglaise d'aromantique"
+    ],
+    [
+      "AROMANTISME",
+      "Terme désignant peu ou pas d'attirance romantique"
+    ],
+    [
+      "AROMANTIQUE",
+      "Personne éprouvant peu ou pas d'attirance romantique"
+    ],
+    [
+      "DEMISEXUEL",
+      "Personne dont l'attirance sexuelle survient généralement après un lien émotionnel"
+    ],
+    [
+      "DEMISEXUALITE",
+      "Orientation désignant une attirance sexuelle liée à l'établissement d'un lien émotionnel"
+    ],
+    [
+      "QUEER",
+      "Terme générique parfois choisi pour désigner une identité ou une orientation minoritaire"
+    ],
+    [
+      "LGBT",
+      "Sigle réunissant plusieurs minorités sexuelles et de genre"
+    ],
+    [
+      "CIS",
+      "Cisgenre, en abrégé"
+    ],
+    [
+      "TRANSGENRE",
+      "Personne dont l'identité de genre diffère du sexe assigné à la naissance"
+    ],
+    [
+      "ORIENTATION",
+      "Manière de décrire les attirances affectives ou sexuelles"
+    ],
+    [
+      "IDENTITE",
+      "Manière dont une personne se définit"
+    ],
+    [
+      "GENRE",
+      "Dimension sociale et personnelle de l'identité"
+    ],
+    [
+      "ANUS",
+      "Orifice terminal du tube digestif"
+    ],
+    [
+      "PUBIS",
+      "Région située à l'avant du bassin"
+    ],
+    [
+      "PERINEE",
+      "Région anatomique située au niveau inférieur du bassin"
+    ],
+    [
+      "PROSTATE",
+      "Glande située notamment sous la vessie"
+    ],
+    [
+      "URETRE",
+      "Canal conduisant l'urine vers l'extérieur"
+    ],
+    [
+      "SCROTUM",
+      "Enveloppe cutanée contenant les testicules"
+    ],
+    [
+      "TESTICULES",
+      "Gonades masculines au pluriel"
+    ],
+    [
+      "GONADE",
+      "Organe produisant des cellules reproductrices"
+    ],
+    [
+      "GLANDE",
+      "Organe produisant certaines sécrétions"
+    ],
+    [
+      "MUQUEUSE",
+      "Tissu tapissant certaines cavités corporelles"
+    ],
+    [
+      "CERVIX",
+      "Terme anatomique désignant le col de l'utérus"
+    ],
+    [
+      "COL",
+      "Partie inférieure de l'utérus dans le contexte anatomique"
+    ],
+    [
+      "LEVRES",
+      "Replis anatomiques faisant partie de la vulve"
+    ],
+    [
+      "VULVAIRE",
+      "Relatif à la vulve"
+    ],
+    [
+      "OVARIEN",
+      "Relatif à un ovaire"
+    ],
+    [
+      "OVAIRE",
+      "Organe produisant notamment des ovocytes"
+    ],
+    [
+      "OVOCYTE",
+      "Cellule reproductrice femelle en maturation"
+    ],
+    [
+      "GAMETE",
+      "Cellule reproductrice"
+    ],
+    [
+      "SPERMATOZOIDE",
+      "Cellule reproductrice mâle"
+    ],
+    [
+      "SEMENCE",
+      "Terme courant associé au liquide séminal"
+    ],
+    [
+      "SEMINAL",
+      "Relatif au sperme"
+    ],
+    [
+      "FECONDATION",
+      "Union des gamètes participant à la reproduction"
+    ],
+    [
+      "CONCEPTION",
+      "Début d'une grossesse, dans le contexte de la reproduction"
+    ],
+    [
+      "GROSSESSE",
+      "Période de développement notamment embryonnaire et fœtal"
+    ],
+    [
+      "MENSTRUATION",
+      "Phénomène cyclique d'expulsion de sang et de tissus utérins"
+    ],
+    [
+      "REGLES",
+      "Appellation courante des menstruations"
+    ],
+    [
+      "MENOPAUSE",
+      "Arrêt définitif des cycles menstruels"
+    ],
+    [
+      "PUBERTE",
+      "Période de maturation reproductive du corps"
+    ],
+    [
+      "PROGESTERONE",
+      "Hormone impliquée notamment dans le cycle menstruel"
+    ],
+    [
+      "ESTRADIOL",
+      "Hormone appartenant au groupe des œstrogènes"
+    ],
+    [
+      "PROLACTINE",
+      "Hormone participant entre autres à la lactation"
+    ],
+    [
+      "LH",
+      "Sigle de l'hormone lutéinisante"
+    ],
+    [
+      "FSH",
+      "Sigle de l'hormone folliculostimulante"
+    ],
+    [
+      "PH",
+      "Indicateur d'acidité ou d'alcalinité"
+    ],
+    [
+      "CONTRACEPTIF",
+      "Moyen destiné à éviter une grossesse"
+    ],
+    [
+      "DIAPHRAGME",
+      "Dispositif contraceptif de type barrière"
+    ],
+    [
+      "IMPLANT",
+      "Petit dispositif médical pouvant notamment servir à la contraception"
+    ],
+    [
+      "PATCH",
+      "Dispositif appliqué sur la peau, notamment dans certaines contraceptions"
+    ],
+    [
+      "ANNEAU",
+      "Dispositif vaginal pouvant être utilisé pour la contraception"
+    ],
+    [
+      "CAPOTE",
+      "Appellation familière du préservatif"
+    ],
+    [
+      "CONDOM",
+      "Terme anglais pour préservatif"
+    ],
+    [
+      "VASECTOMIE",
+      "Intervention de contraception masculine visant les canaux déférents"
+    ],
+    [
+      "LIGATURE",
+      "Terme associé à certaines méthodes de contraception définitive"
+    ],
+    [
+      "IVG",
+      "Sigle de l'interruption volontaire de grossesse"
+    ],
+    [
+      "MST",
+      "Ancienne appellation des infections sexuellement transmissibles"
+    ],
+    [
+      "HPV",
+      "Sigle anglais du papillomavirus humain"
+    ],
+    [
+      "VPH",
+      "Abréviation française de virus du papillome humain"
+    ],
+    [
+      "HSV",
+      "Sigle anglais du virus de l'herpès simplex"
+    ],
+    [
+      "GODE",
+      "Nom familier du godemichet"
+    ],
+    [
+      "DILDO",
+      "Godemichet, en anglais"
+    ],
+    [
+      "GODEMICHET",
+      "Accessoire intime de forme phallique"
+    ],
+    [
+      "PEGGING",
+      "Pratique intime entre adultes associée à un gode-ceinture"
+    ],
+    [
+      "FISTING",
+      "Terme anglais d'une pratique de pénétration manuelle consentie"
+    ],
+    [
+      "DEEPTHROAT",
+      "Terme anglais désignant une variante de la fellation"
+    ],
+    [
+      "SQUIRT",
+      "Appellation abrégée d'un phénomène d'émission de liquide lié à l'excitation"
+    ],
+    [
+      "BAISE",
+      "Terme vulgaire pour un rapport sexuel"
+    ],
+    [
+      "ANORGASMIE",
+      "Difficulté persistante à atteindre l'orgasme"
+    ],
+    [
+      "VAGINISME",
+      "Contraction involontaire ou difficulté associée à certaines pénétrations vaginales"
+    ],
+    [
+      "DYSPAREUNIE",
+      "Douleur associée aux rapports sexuels"
+    ],
+    [
+      "DOIGTAGE",
+      "Terme courant pour une stimulation intime manuelle entre adultes consentants"
     ]
-  ]
+  ],
+  "sources": [
+    "https://www.questionsexualite.fr/lutter-contre-les-violences-et-discriminations/le-consentement/qu-est-ce-que-le-consentement",
+    "https://www.questionsexualite.fr/site/s-informer-sur-les-infections-et-les-maladies/qu-est-ce-qu-une-infection-sexuellement-transmissible/comment-attrape-t-on-une-ist",
+    "https://www.ameli.fr/assure/sante/themes/contraception/methodes-contraception-barrieres"
+  ],
+  "note": "Glossaire de sexualité entre adultes, définitions lexicales et non prescriptives."
 }

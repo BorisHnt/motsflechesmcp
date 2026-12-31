@@ -5128,5 +5128,3740 @@
     "FUMEE",
     "Gaz visible qui monte d'un feu",
     0
+  ],
+  [
+    "BD",
+    "Bande dessinée, en abrégé",
+    1
+  ],
+  [
+    "CD",
+    "Disque compact, en abrégé",
+    1
+  ],
+  [
+    "CV",
+    "Document présentant un parcours professionnel",
+    1
+  ],
+  [
+    "PC",
+    "Ordinateur personnel, en abrégé",
+    1
+  ],
+  [
+    "CB",
+    "Carte bancaire, en abrégé",
+    1
+  ],
+  [
+    "AR",
+    "Aller-retour, en abrégé",
+    1
+  ],
+  [
+    "DJ",
+    "Personne qui passe des disques en soirée",
+    1
+  ],
+  [
+    "FM",
+    "Type de modulation utilisé par certaines radios",
+    1
+  ],
+  [
+    "HD",
+    "Haute définition, en abrégé",
+    1
+  ],
+  [
+    "RC",
+    "Responsabilité civile, en abrégé",
+    1
+  ],
+  [
+    "CP",
+    "Cours préparatoire, classe de primaire",
+    1
+  ],
+  [
+    "PS",
+    "Mot ajouté à la fin d'une lettre, en abrégé",
+    1
+  ],
+  [
+    "UE",
+    "Union européenne, en abrégé",
+    1
+  ],
+  [
+    "QR",
+    "Type de code carré à scanner",
+    1
+  ],
+  [
+    "AIT",
+    "Qu'il ... une idée",
+    1
+  ],
+  [
+    "AGI",
+    "Passé à l'action, participe passé",
+    1
+  ],
+  [
+    "BIP",
+    "Petit signal sonore électronique",
+    1
+  ],
+  [
+    "BOB",
+    "Petit chapeau souple souvent porté l'été",
+    1
+  ],
+  [
+    "BUE",
+    "Avalée, pour une boisson",
+    1
+  ],
+  [
+    "CAF",
+    "Caisse d'allocations familiales",
+    1
+  ],
+  [
+    "COL",
+    "Partie d'un vêtement autour du cou",
+    1
+  ],
+  [
+    "CPU",
+    "Processeur principal d'un ordinateur, sigle anglais",
+    1
+  ],
+  [
+    "GPU",
+    "Processeur graphique, sigle anglais",
+    1
+  ],
+  [
+    "RAM",
+    "Mémoire vive, en anglais abrégé",
+    1
+  ],
+  [
+    "USB",
+    "Type de connexion pour de nombreux accessoires informatiques",
+    1
+  ],
+  [
+    "SMS",
+    "Court message envoyé par téléphone",
+    1
+  ],
+  [
+    "MMS",
+    "Message téléphonique pouvant comporter une image",
+    1
+  ],
+  [
+    "TNT",
+    "Télévision numérique terrestre",
+    1
+  ],
+  [
+    "SAV",
+    "Service après-vente",
+    1
+  ],
+  [
+    "TVA",
+    "Taxe sur la valeur ajoutée",
+    1
+  ],
+  [
+    "EDF",
+    "Électricité de France, en abrégé",
+    1
+  ],
+  [
+    "TGV",
+    "Train à grande vitesse",
+    1
+  ],
+  [
+    "TER",
+    "Transport express régional",
+    1
+  ],
+  [
+    "RER",
+    "Réseau express régional",
+    1
+  ],
+  [
+    "VTT",
+    "Vélo tout-terrain",
+    1
+  ],
+  [
+    "VTC",
+    "Véhicule de transport avec chauffeur, en abrégé",
+    1
+  ],
+  [
+    "GPS",
+    "Système de localisation par satellite",
+    1
+  ],
+  [
+    "DUO",
+    "Ensemble de deux personnes",
+    1
+  ],
+  [
+    "DUC",
+    "Titre de noblesse au masculin",
+    1
+  ],
+  [
+    "EPI",
+    "Partie du blé qui porte les grains",
+    1
+  ],
+  [
+    "ERE",
+    "Grande période de l'histoire",
+    1
+  ],
+  [
+    "HIC",
+    "Petit problème, dans l'expression « le hic »",
+    1
+  ],
+  [
+    "JOB",
+    "Petit boulot, en anglais familier",
+    1
+  ],
+  [
+    "KIF",
+    "Grand plaisir, familièrement",
+    1
+  ],
+  [
+    "LIN",
+    "Plante dont les fibres servent à faire du tissu",
+    1
+  ],
+  [
+    "LYS",
+    "Fleur dont le motif est un symbole royal",
+    1
+  ],
+  [
+    "MAT",
+    "Qui ne brille pas",
+    1
+  ],
+  [
+    "MAX",
+    "Maximum, familièrement",
+    1
+  ],
+  [
+    "MIN",
+    "Minimum, en abrégé",
+    1
+  ],
+  [
+    "OSE",
+    "Il a le courage de le faire",
+    1
+  ],
+  [
+    "OTE",
+    "Enlève quelque chose",
+    1
+  ],
+  [
+    "PVC",
+    "Matière plastique utilisée dans certains tuyaux",
+    1
+  ],
+  [
+    "RAP",
+    "Genre musical où le texte est rythmé",
+    1
+  ],
+  [
+    "RIT",
+    "Il éclate de rire",
+    1
+  ],
+  [
+    "SEC",
+    "Contraire d'humide",
+    1
+  ],
+  [
+    "SET",
+    "Manche d'un match de tennis",
+    1
+  ],
+  [
+    "SUE",
+    "Transpire",
+    1
+  ],
+  [
+    "TAC",
+    "Bruit qui suit « tic » dans celui d'une horloge",
+    1
+  ],
+  [
+    "TAF",
+    "Travail, familièrement",
+    1
+  ],
+  [
+    "TOC",
+    "Bruit quand on frappe à une porte",
+    1
+  ],
+  [
+    "USE",
+    "Usé par le temps ou l'utilisation",
+    1
+  ],
+  [
+    "UNE",
+    "Nombre un au féminin",
+    1
+  ],
+  [
+    "VAS",
+    "Tu ... à l'école",
+    1
+  ],
+  [
+    "VIA",
+    "En passant par",
+    1
+  ],
+  [
+    "VIP",
+    "Personne particulièrement importante, en anglais abrégé",
+    1
+  ],
+  [
+    "WOK",
+    "Poêle profonde originaire d'Asie",
+    1
+  ],
+  [
+    "YES",
+    "Oui en anglais",
+    1
+  ],
+  [
+    "ZEN",
+    "Détendu et calme",
+    1
+  ],
+  [
+    "ZAP",
+    "Passage rapide d'une chaîne de télévision à une autre",
+    1
+  ],
+  [
+    "ABAT",
+    "Fait tomber un arbre",
+    0
+  ],
+  [
+    "ABUS",
+    "Usage excessif",
+    0
+  ],
+  [
+    "AGIR",
+    "Faire quelque chose",
+    0
+  ],
+  [
+    "ALLE",
+    "Parti vers un autre lieu (aller)",
+    1
+  ],
+  [
+    "ALLEE",
+    "Chemin entre deux rangées d'arbres",
+    0
+  ],
+  [
+    "AMAS",
+    "Petit tas de choses regroupées",
+    0
+  ],
+  [
+    "AMEN",
+    "Mot de conclusion de certaines prières",
+    1
+  ],
+  [
+    "ANIS",
+    "Plante qui parfume notamment le pastis",
+    0
+  ],
+  [
+    "ANSE",
+    "Poignée arrondie d'une tasse",
+    1
+  ],
+  [
+    "APTE",
+    "Capable d'accomplir une tâche",
+    1
+  ],
+  [
+    "ARCS",
+    "Objets servant à lancer des flèches",
+    1
+  ],
+  [
+    "ARDU",
+    "Difficile à réaliser",
+    1
+  ],
+  [
+    "ARTS",
+    "Musique, peinture et sculpture, par exemple",
+    0
+  ],
+  [
+    "AVEU",
+    "Fait de reconnaître une vérité",
+    1
+  ],
+  [
+    "BAUX",
+    "Contrats de location, au pluriel",
+    1
+  ],
+  [
+    "BILAN",
+    "Résumé des résultats obtenus",
+    0
+  ],
+  [
+    "BOAS",
+    "Grands serpents, au pluriel",
+    1
+  ],
+  [
+    "BOBS",
+    "Chapeaux souples, au pluriel",
+    0
+  ],
+  [
+    "BOLS",
+    "Récipients ronds pour les céréales",
+    0
+  ],
+  [
+    "BONS",
+    "Qui ne sont pas mauvais",
+    0
+  ],
+  [
+    "BOUCLE",
+    "Forme fermée en anneau",
+    0
+  ],
+  [
+    "BOUEE",
+    "Objet flottant qui peut aider à rester à la surface",
+    0
+  ],
+  [
+    "BRIDE",
+    "Pièce qui sert à tenir ou diriger un cheval",
+    0
+  ],
+  [
+    "BRUNS",
+    "De couleur marron, au pluriel",
+    0
+  ],
+  [
+    "BUSE",
+    "Oiseau de proie que l'on peut voir planer",
+    1
+  ],
+  [
+    "CAGES",
+    "Enclos à barreaux pour animaux",
+    0
+  ],
+  [
+    "CANES",
+    "Femelles du canard",
+    0
+  ],
+  [
+    "CANOT",
+    "Petit bateau",
+    0
+  ],
+  [
+    "CAPES",
+    "Vêtements sans manches",
+    0
+  ],
+  [
+    "CAVES",
+    "Pièces sous une maison",
+    0
+  ],
+  [
+    "CELUI",
+    "Pronom masculin désignant une personne ou une chose",
+    0
+  ],
+  [
+    "CHAIR",
+    "Partie molle d'un fruit ou d'un corps",
+    0
+  ],
+  [
+    "CHALE",
+    "Grand tissu porté sur les épaules",
+    0
+  ],
+  [
+    "CHARS",
+    "Véhicules blindés ou de carnaval",
+    0
+  ],
+  [
+    "CHERS",
+    "Qui coûtent beaucoup",
+    0
+  ],
+  [
+    "CHINO",
+    "Pantalon en toile de coton",
+    1
+  ],
+  [
+    "CHOSE",
+    "Mot général pour désigner un objet",
+    0
+  ],
+  [
+    "CHOUX",
+    "Légumes à feuilles ou petits gâteaux",
+    0
+  ],
+  [
+    "CIMES",
+    "Sommets des arbres",
+    0
+  ],
+  [
+    "CINES",
+    "Cinémas, familièrement",
+    0
+  ],
+  [
+    "CIRE",
+    "Matière produite notamment par les abeilles",
+    0
+  ],
+  [
+    "CIRES",
+    "Matières utilisées pour fabriquer des bougies",
+    0
+  ],
+  [
+    "CITES",
+    "Lieux d'habitation urbains",
+    0
+  ],
+  [
+    "CLOU",
+    "Petite tige métallique à enfoncer au marteau",
+    0
+  ],
+  [
+    "COCHE",
+    "Marque une réponse dans un carré",
+    0
+  ],
+  [
+    "COGNE",
+    "Frappe fort",
+    0
+  ],
+  [
+    "COINS",
+    "Angles d'une pièce",
+    0
+  ],
+  [
+    "COLLA",
+    "Attacha avec de la colle",
+    0
+  ],
+  [
+    "CONNU",
+    "Que l'on connaît",
+    0
+  ],
+  [
+    "COSSE",
+    "Enveloppe d'un pois ou d'un haricot",
+    1
+  ],
+  [
+    "COTES",
+    "Os qui entourent une partie du thorax",
+    0
+  ],
+  [
+    "COUVE",
+    "Reste sur ses œufs pour les réchauffer",
+    0
+  ],
+  [
+    "CRASH",
+    "Accident brutal",
+    0
+  ],
+  [
+    "CRISE",
+    "Période de grande difficulté",
+    0
+  ],
+  [
+    "CRUES",
+    "Montées des eaux",
+    0
+  ],
+  [
+    "CUITS",
+    "Passés au four, masculins pluriels",
+    0
+  ],
+  [
+    "DAMES",
+    "Femmes au pluriel",
+    0
+  ],
+  [
+    "DATER",
+    "Indiquer le jour, le mois et l'année",
+    0
+  ],
+  [
+    "DATES",
+    "Jours associés à des événements",
+    0
+  ],
+  [
+    "DEBIT",
+    "Quantité qui s'écoule par unité de temps",
+    0
+  ],
+  [
+    "DELAI",
+    "Temps accordé avant une échéance",
+    1
+  ],
+  [
+    "DELIT",
+    "Infraction à la loi",
+    1
+  ],
+  [
+    "DEMON",
+    "Personnage maléfique d'une histoire",
+    0
+  ],
+  [
+    "DEUIL",
+    "Période de tristesse après une perte",
+    0
+  ],
+  [
+    "DEVIS",
+    "Estimation écrite d'un prix",
+    0
+  ],
+  [
+    "DEVIE",
+    "S'écarte de sa direction",
+    0
+  ],
+  [
+    "DIETE",
+    "Régime alimentaire particulier",
+    1
+  ],
+  [
+    "DIGUE",
+    "Construction qui protège d'une montée des eaux",
+    1
+  ],
+  [
+    "DIRAI",
+    "Je parlerai (dire au futur)",
+    0
+  ],
+  [
+    "DOTER",
+    "Donner ce qui est nécessaire",
+    1
+  ],
+  [
+    "DOUCE",
+    "Contraire de rude, féminin",
+    0
+  ],
+  [
+    "DRIVE",
+    "Service de retrait des achats en voiture",
+    0
+  ],
+  [
+    "DRONE",
+    "Appareil volant sans pilote à bord",
+    0
+  ],
+  [
+    "DUCHE",
+    "Territoire gouverné par un duc",
+    1
+  ],
+  [
+    "DURCI",
+    "Devenu plus dur",
+    1
+  ],
+  [
+    "DUREE",
+    "Temps pendant lequel quelque chose se déroule",
+    0
+  ],
+  [
+    "DURES",
+    "Pas molles, féminin pluriel",
+    0
+  ],
+  [
+    "ECLAT",
+    "Petit morceau brillant ou lumière vive",
+    0
+  ],
+  [
+    "ECUME",
+    "Mousse à la surface de la mer",
+    0
+  ],
+  [
+    "EGALE",
+    "Qui a la même valeur, au féminin",
+    1
+  ],
+  [
+    "ELUES",
+    "Choisies par un vote",
+    1
+  ],
+  [
+    "ENCAS",
+    "Petit repas pris entre deux grands repas",
+    0
+  ],
+  [
+    "ENFLE",
+    "Gonfle",
+    0
+  ],
+  [
+    "ENVOI",
+    "Action de faire partir un colis",
+    0
+  ],
+  [
+    "EPICE",
+    "Ingrédient qui parfume un plat",
+    0
+  ],
+  [
+    "EPIER",
+    "Observer discrètement",
+    1
+  ],
+  [
+    "EPOUX",
+    "Mari",
+    1
+  ],
+  [
+    "ETEND",
+    "Déploie sur une surface",
+    0
+  ],
+  [
+    "ETRES",
+    "Personnes ou organismes",
+    0
+  ],
+  [
+    "EVITE",
+    "Ne rencontre pas ou contourne",
+    0
+  ],
+  [
+    "EXACT",
+    "Qui est juste, sans erreur",
+    0
+  ],
+  [
+    "EXCLU",
+    "Mis en dehors d'un groupe",
+    0
+  ],
+  [
+    "EXIGE",
+    "Demande fermement",
+    0
+  ],
+  [
+    "EXPOS",
+    "Expositions, familièrement",
+    0
+  ],
+  [
+    "EXTRA",
+    "Supplémentaire ou excellent",
+    0
+  ],
+  [
+    "FABLE",
+    "Courte histoire avec une morale",
+    0
+  ],
+  [
+    "FASSE",
+    "Qu'il réalise, au subjonctif de faire",
+    0
+  ],
+  [
+    "FELEE",
+    "Légèrement fissurée",
+    0
+  ],
+  [
+    "FENTE",
+    "Ouverture longue et étroite",
+    1
+  ],
+  [
+    "FERAI",
+    "Je réaliserai (faire au futur)",
+    0
+  ],
+  [
+    "FERIE",
+    "Jour où l'on ne travaille généralement pas",
+    1
+  ],
+  [
+    "FIGUE",
+    "Fruit du figuier",
+    0
+  ],
+  [
+    "FILET",
+    "Objet à mailles pour attraper des poissons",
+    0
+  ],
+  [
+    "FINIR",
+    "Arriver au bout",
+    0
+  ],
+  [
+    "FIXER",
+    "Attacher solidement",
+    0
+  ],
+  [
+    "FLANE",
+    "Se promène sans but",
+    0
+  ],
+  [
+    "FLASH",
+    "Éclair produit notamment par un appareil photo",
+    0
+  ],
+  [
+    "FONTE",
+    "Passage d'un solide à l'état liquide",
+    0
+  ],
+  [
+    "FORMA",
+    "Donna une forme",
+    0
+  ],
+  [
+    "FORUM",
+    "Espace de discussion",
+    0
+  ],
+  [
+    "FOSSE",
+    "Grand trou dans le sol",
+    0
+  ],
+  [
+    "FRANC",
+    "Ancienne monnaie française",
+    0
+  ],
+  [
+    "FREIN",
+    "Dispositif servant à ralentir",
+    0
+  ],
+  [
+    "FUSEE",
+    "Véhicule propulsé qui peut aller dans l'espace",
+    0
+  ],
+  [
+    "FUTUR",
+    "Ce qui arrivera plus tard",
+    0
+  ],
+  [
+    "GACHE",
+    "Abîme ou gaspille",
+    0
+  ],
+  [
+    "GAFFE",
+    "Petit faux pas embarrassant",
+    0
+  ],
+  [
+    "GAGNE",
+    "Remporte quelque chose",
+    0
+  ],
+  [
+    "GAINE",
+    "Enveloppe protectrice",
+    0
+  ],
+  [
+    "GALAS",
+    "Soirées habillées",
+    0
+  ],
+  [
+    "GAMME",
+    "Suite de notes musicales",
+    0
+  ],
+  [
+    "GARDE",
+    "Surveille ou conserve",
+    0
+  ],
+  [
+    "GATES",
+    "Abîmés",
+    0
+  ],
+  [
+    "GAZON",
+    "Herbe courte d'une pelouse",
+    0
+  ],
+  [
+    "GEANT",
+    "Personne ou personnage de très grande taille",
+    0
+  ],
+  [
+    "GECKO",
+    "Petit lézard qui grimpe sur les murs",
+    0
+  ],
+  [
+    "GELES",
+    "Durcis par le froid, masculin pluriel",
+    0
+  ],
+  [
+    "GEMME",
+    "Pierre précieuse",
+    1
+  ],
+  [
+    "GENES",
+    "Éléments d'information héréditaire",
+    1
+  ],
+  [
+    "GENIE",
+    "Personne exceptionnellement créative",
+    0
+  ],
+  [
+    "GENOU",
+    "Articulation au milieu de la jambe",
+    0
+  ],
+  [
+    "GENRE",
+    "Catégorie d’œuvres",
+    0
+  ],
+  [
+    "GLAND",
+    "Fruit du chêne",
+    1
+  ],
+  [
+    "GORGE",
+    "Partie du corps au fond de la bouche",
+    0
+  ],
+  [
+    "GOUTE",
+    "Teste la saveur d'un aliment",
+    0
+  ],
+  [
+    "GOUTS",
+    "Saveurs ou préférences",
+    0
+  ],
+  [
+    "GRADE",
+    "Rang dans une organisation",
+    0
+  ],
+  [
+    "GRAIN",
+    "Petit élément d'une céréale",
+    0
+  ],
+  [
+    "GREVE",
+    "Arrêt collectif du travail",
+    0
+  ],
+  [
+    "GRILS",
+    "Grilles pour cuire les aliments",
+    0
+  ],
+  [
+    "GRISE",
+    "De couleur entre blanc et noir, féminin",
+    0
+  ],
+  [
+    "GROIN",
+    "Nez du cochon",
+    0
+  ],
+  [
+    "GUEPE",
+    "Insecte jaune et noir pouvant piquer",
+    0
+  ],
+  [
+    "GUIDE",
+    "Personne qui montre le chemin",
+    0
+  ],
+  [
+    "HABIT",
+    "Vêtement",
+    0
+  ],
+  [
+    "HAINE",
+    "Très forte hostilité",
+    0
+  ],
+  [
+    "HAIES",
+    "Rangées d'arbustes",
+    0
+  ],
+  [
+    "HALLE",
+    "Marché couvert",
+    0
+  ],
+  [
+    "HANTE",
+    "Revient souvent dans un esprit",
+    0
+  ],
+  [
+    "HARPE",
+    "Instrument à nombreuses cordes pincées",
+    0
+  ],
+  [
+    "HAUTE",
+    "Contraire de basse",
+    0
+  ],
+  [
+    "HEROS",
+    "Personnage principal d'un récit",
+    0
+  ],
+  [
+    "HETRE",
+    "Grand arbre à feuilles caduques",
+    1
+  ],
+  [
+    "HOMME",
+    "Personne adulte de genre masculin",
+    0
+  ],
+  [
+    "HOTES",
+    "Personnes qui reçoivent des invités ou sont reçues",
+    0
+  ],
+  [
+    "HOULE",
+    "Mouvement régulier des vagues",
+    0
+  ],
+  [
+    "HUILE",
+    "Liquide gras utilisé pour cuisiner",
+    0
+  ],
+  [
+    "HUMER",
+    "Respirer une odeur",
+    0
+  ],
+  [
+    "HUTTE",
+    "Petit abri rudimentaire",
+    0
+  ],
+  [
+    "IDEAL",
+    "Qui correspond à ce que l'on souhaite",
+    0
+  ],
+  [
+    "IMAGE",
+    "Représentation visuelle",
+    0
+  ],
+  [
+    "IMPOT",
+    "Prélèvement destiné à financer les services publics",
+    0
+  ],
+  [
+    "INDEX",
+    "Doigt à côté du pouce",
+    0
+  ],
+  [
+    "INFOS",
+    "Informations, familièrement",
+    0
+  ],
+  [
+    "INOUI",
+    "Très extraordinaire",
+    0
+  ],
+  [
+    "ISSUE",
+    "Sortie d'un lieu",
+    0
+  ],
+  [
+    "ABUSER",
+    "Faire un usage excessif",
+    0
+  ],
+  [
+    "ABRITE",
+    "Protège contre les intempéries",
+    0
+  ],
+  [
+    "ABSENT",
+    "Qui n'est pas là",
+    0
+  ],
+  [
+    "ACCENT",
+    "Particularité de la prononciation ou signe sur une lettre",
+    0
+  ],
+  [
+    "ACCORD",
+    "Entente entre personnes",
+    0
+  ],
+  [
+    "ACHATS",
+    "Choses achetées",
+    0
+  ],
+  [
+    "ACHETE",
+    "Obtient contre de l'argent",
+    0
+  ],
+  [
+    "ACIDES",
+    "Qui ont le goût du citron, au pluriel",
+    0
+  ],
+  [
+    "ACTION",
+    "Fait d'agir",
+    0
+  ],
+  [
+    "ACTIFS",
+    "Qui agissent, masculin pluriel",
+    0
+  ],
+  [
+    "ACTEUR",
+    "Personne qui joue un rôle au cinéma",
+    0
+  ],
+  [
+    "ADIEUX",
+    "Mots prononcés avant une séparation définitive",
+    0
+  ],
+  [
+    "ADMIRE",
+    "Regarde avec beaucoup d'estime",
+    0
+  ],
+  [
+    "ADOPTE",
+    "Choisit ou accueille définitivement",
+    0
+  ],
+  [
+    "ADORER",
+    "Aimer énormément",
+    0
+  ],
+  [
+    "ADULTE",
+    "Personne majeure",
+    0
+  ],
+  [
+    "AFFAME",
+    "Qui a très faim",
+    0
+  ],
+  [
+    "AGENCE",
+    "Entreprise spécialisée dans un service",
+    0
+  ],
+  [
+    "AGITER",
+    "Secouer ou faire bouger",
+    0
+  ],
+  [
+    "AIGLES",
+    "Grands rapaces au pluriel",
+    0
+  ],
+  [
+    "AIMENT",
+    "Éprouvent de l'affection",
+    0
+  ],
+  [
+    "AIMANT",
+    "Objet qui attire notamment le fer",
+    0
+  ],
+  [
+    "AJOUTE",
+    "Met quelque chose en plus",
+    0
+  ],
+  [
+    "ALARME",
+    "Signal qui avertit d'un danger",
+    0
+  ],
+  [
+    "ALERTE",
+    "Avertissement d'un risque",
+    0
+  ],
+  [
+    "ALLUME",
+    "Met en marche une lumière",
+    0
+  ],
+  [
+    "ALPAGE",
+    "Pâturage de montagne en été",
+    0
+  ],
+  [
+    "AMANTS",
+    "Personnes unies par une relation amoureuse",
+    0
+  ],
+  [
+    "AMENDE",
+    "Somme à payer après une infraction",
+    0
+  ],
+  [
+    "AMENER",
+    "Faire venir quelqu'un avec soi",
+    0
+  ],
+  [
+    "AMITIE",
+    "Relation affectueuse entre amis",
+    0
+  ],
+  [
+    "AMUSER",
+    "Faire rire ou divertir",
+    0
+  ],
+  [
+    "ANCRES",
+    "Objets qui immobilisent les bateaux",
+    0
+  ],
+  [
+    "ANCIEN",
+    "Qui existe depuis longtemps",
+    0
+  ],
+  [
+    "ANIMAL",
+    "Être vivant qui n'est pas une plante",
+    0
+  ],
+  [
+    "ANNEAU",
+    "Objet en forme de cercle",
+    0
+  ],
+  [
+    "ANNEES",
+    "Périodes de douze mois",
+    0
+  ],
+  [
+    "ANNEXE",
+    "Partie ajoutée à un document",
+    0
+  ],
+  [
+    "ANNUEL",
+    "Qui a lieu chaque année",
+    0
+  ],
+  [
+    "APPELS",
+    "Tentatives de contacter quelqu'un par téléphone",
+    0
+  ],
+  [
+    "APPUIE",
+    "Presse ou s'appuie sur quelque chose",
+    0
+  ],
+  [
+    "ARBRES",
+    "Plantes à tronc et à branches",
+    0
+  ],
+  [
+    "ARCADE",
+    "Ouverture en forme d'arc",
+    0
+  ],
+  [
+    "ARCHER",
+    "Personne qui tire avec un arc",
+    0
+  ],
+  [
+    "ARGENT",
+    "Métal précieux blanc ou monnaie",
+    0
+  ],
+  [
+    "ARRETE",
+    "Cesse de faire quelque chose",
+    0
+  ],
+  [
+    "ARRIVE",
+    "Atteint sa destination",
+    0
+  ],
+  [
+    "ASSISE",
+    "Installée sur un siège",
+    0
+  ],
+  [
+    "ASSURE",
+    "Garantit la réalisation d'une chose",
+    0
+  ],
+  [
+    "ATTEND",
+    "Reste jusqu'à l'arrivée de quelqu'un",
+    0
+  ],
+  [
+    "AVIONS",
+    "Moyens de transport aérien",
+    0
+  ],
+  [
+    "AVISER",
+    "Informer quelqu'un",
+    0
+  ],
+  [
+    "AVOCAT",
+    "Fruit vert à gros noyau ou professionnel du droit",
+    0
+  ],
+  [
+    "AVOINE",
+    "Céréale souvent consommée en flocons",
+    0
+  ],
+  [
+    "BAIGNE",
+    "Est plongé dans l'eau",
+    0
+  ],
+  [
+    "BALCON",
+    "Plateforme extérieure d'un appartement",
+    0
+  ],
+  [
+    "BALISE",
+    "Signal qui indique un passage",
+    0
+  ],
+  [
+    "BANCAL",
+    "Qui manque de stabilité",
+    0
+  ],
+  [
+    "BANDES",
+    "Longues portions de matière",
+    0
+  ],
+  [
+    "BANQUE",
+    "Établissement où l'on gère son argent",
+    0
+  ],
+  [
+    "BARBES",
+    "Poils sous le visage",
+    0
+  ],
+  [
+    "BARQUE",
+    "Petit bateau souvent muni de rames",
+    0
+  ],
+  [
+    "BARRER",
+    "Tracer un trait sur une chose ou empêcher le passage",
+    0
+  ],
+  [
+    "BASSES",
+    "Pas hautes, féminin pluriel",
+    0
+  ],
+  [
+    "BATONS",
+    "Longs bouts de bois",
+    0
+  ],
+  [
+    "BAVARD",
+    "Personne qui parle beaucoup",
+    0
+  ],
+  [
+    "BELLES",
+    "Jolies, féminin pluriel",
+    0
+  ],
+  [
+    "BESOIN",
+    "Ce dont on a nécessité",
+    0
+  ],
+  [
+    "BETISE",
+    "Action imprudente ou ridicule",
+    0
+  ],
+  [
+    "BIJOUX",
+    "Objets décoratifs portés sur soi",
+    0
+  ],
+  [
+    "BILLET",
+    "Document permettant de prendre le train ou billet de banque",
+    0
+  ],
+  [
+    "BILLES",
+    "Petites boules de jeu",
+    0
+  ],
+  [
+    "BISEAU",
+    "Bord coupé en pente",
+    0
+  ],
+  [
+    "BISOUS",
+    "Petits baisers affectueux",
+    0
+  ],
+  [
+    "BLANCS",
+    "De la couleur de la neige, masculin pluriel",
+    0
+  ],
+  [
+    "BLESSE",
+    "Fait mal ou cause une blessure",
+    0
+  ],
+  [
+    "BLEUES",
+    "Couleur du ciel au féminin pluriel",
+    0
+  ],
+  [
+    "BLONDE",
+    "Qui a les cheveux clairs, au féminin",
+    0
+  ],
+  [
+    "BLONDS",
+    "Qui ont les cheveux clairs, masculin pluriel",
+    0
+  ],
+  [
+    "BLOQUE",
+    "Empêche de passer",
+    0
+  ],
+  [
+    "BOBINE",
+    "Support autour duquel on enroule un fil",
+    0
+  ],
+  [
+    "BOISER",
+    "Planter des arbres",
+    0
+  ],
+  [
+    "BOITES",
+    "Récipients avec des couvercles",
+    0
+  ],
+  [
+    "BONBON",
+    "Petite confiserie sucrée",
+    0
+  ],
+  [
+    "BONNES",
+    "Contraire de mauvaises",
+    0
+  ],
+  [
+    "BORDER",
+    "Placer le long d'un bord",
+    0
+  ],
+  [
+    "BORNER",
+    "Délimiter un terrain",
+    0
+  ],
+  [
+    "BOTTES",
+    "Chaussures qui montent sur la jambe",
+    0
+  ],
+  [
+    "BOUGER",
+    "Se déplacer",
+    0
+  ],
+  [
+    "BOUGIE",
+    "Objet en cire qui produit une petite flamme",
+    0
+  ],
+  [
+    "BOULES",
+    "Objets ronds en trois dimensions",
+    0
+  ],
+  [
+    "BOUTON",
+    "Objet qui ferme un vêtement ou commande un appareil",
+    0
+  ],
+  [
+    "BRASSE",
+    "Style de nage avec mouvements symétriques",
+    0
+  ],
+  [
+    "BRECHE",
+    "Ouverture dans une séparation",
+    0
+  ],
+  [
+    "BRETON",
+    "Originaire de Bretagne",
+    0
+  ],
+  [
+    "BRIDER",
+    "Limiter la liberté de mouvement",
+    0
+  ],
+  [
+    "BRIQUE",
+    "Bloc utilisé pour construire des murs",
+    0
+  ],
+  [
+    "BROCHE",
+    "Bijou que l'on fixe sur un vêtement",
+    0
+  ],
+  [
+    "BRODER",
+    "Décorer un tissu avec du fil",
+    0
+  ],
+  [
+    "BRONZE",
+    "Alliage notamment utilisé pour des médailles",
+    0
+  ],
+  [
+    "BRUINE",
+    "Pluie très fine",
+    0
+  ],
+  [
+    "BRUNES",
+    "De couleur marron, féminin pluriel",
+    0
+  ],
+  [
+    "BULLES",
+    "Petites sphères d'air dans un liquide",
+    0
+  ],
+  [
+    "BUREAU",
+    "Meuble où l'on travaille",
+    0
+  ],
+  [
+    "CABANE",
+    "Petite construction en bois",
+    0
+  ],
+  [
+    "CABLES",
+    "Fils servant notamment à conduire l'électricité",
+    0
+  ],
+  [
+    "CACHER",
+    "Mettre quelque chose hors de vue",
+    0
+  ],
+  [
+    "CACHET",
+    "Petit comprimé ou rémunération d'un artiste",
+    0
+  ],
+  [
+    "CADEAU",
+    "Objet offert",
+    0
+  ],
+  [
+    "CADRES",
+    "Encadrements de photos",
+    0
+  ],
+  [
+    "CAISSE",
+    "Récipient ou endroit où l'on paie des achats",
+    0
+  ],
+  [
+    "CALINS",
+    "Gestes tendres",
+    0
+  ],
+  [
+    "CALMER",
+    "Rendre plus tranquille",
+    0
+  ],
+  [
+    "CAMERA",
+    "Appareil qui enregistre des images animées",
+    0
+  ],
+  [
+    "CANTON",
+    "Division territoriale",
+    1
+  ],
+  [
+    "CAPTER",
+    "Recevoir un signal ou comprendre",
+    0
+  ],
+  [
+    "CARREE",
+    "De forme à quatre côtés égaux et quatre angles droits",
+    0
+  ],
+  [
+    "CARTES",
+    "Objets utilisés notamment dans certains jeux",
+    0
+  ],
+  [
+    "CASQUE",
+    "Protection que l'on porte sur la tête",
+    0
+  ],
+  [
+    "CASSER",
+    "Briser en morceaux",
+    0
+  ],
+  [
+    "CAVALE",
+    "Fuite, familièrement",
+    0
+  ],
+  [
+    "CAVIAR",
+    "Œufs de poissons traditionnellement consommés",
+    1
+  ],
+  [
+    "CELLES",
+    "Pronom féminin pluriel",
+    0
+  ],
+  [
+    "CENTRE",
+    "Milieu d'un espace",
+    0
+  ],
+  [
+    "CERCLE",
+    "Figure ronde",
+    0
+  ],
+  [
+    "CESSES",
+    "Tu arrêtes une action",
+    0
+  ],
+  [
+    "CHAINE",
+    "Suite d'anneaux métalliques reliés",
+    0
+  ],
+  [
+    "CHALET",
+    "Maison de montagne, souvent en bois",
+    0
+  ],
+  [
+    "CHAMPS",
+    "Terrains cultivés",
+    0
+  ],
+  [
+    "CHANCE",
+    "Possibilité favorable ou réussite fortuite",
+    0
+  ],
+  [
+    "CHANGE",
+    "Remplace une chose par une autre",
+    0
+  ],
+  [
+    "CHANTE",
+    "Produit des sons mélodieux avec la voix",
+    0
+  ],
+  [
+    "CHARGE",
+    "Poids transporté ou responsabilité",
+    0
+  ],
+  [
+    "CHARME",
+    "Attrait qui séduit",
+    0
+  ],
+  [
+    "CHASSE",
+    "Poursuite d'animaux ou action de chasser",
+    0
+  ],
+  [
+    "CHATON",
+    "Petit du chat",
+    0
+  ],
+  [
+    "CHAUDS",
+    "Contraire de froids",
+    0
+  ],
+  [
+    "CHEMIN",
+    "Voie que l'on emprunte pour se déplacer",
+    0
+  ],
+  [
+    "CHEVEU",
+    "Filament qui pousse sur la tête",
+    0
+  ],
+  [
+    "CHOISI",
+    "Sélectionné parmi plusieurs possibilités",
+    0
+  ],
+  [
+    "CHOMER",
+    "Être sans travail",
+    0
+  ],
+  [
+    "CHORAL",
+    "Qui est chanté en chœur",
+    1
+  ],
+  [
+    "CHUTER",
+    "Tomber",
+    0
+  ],
+  [
+    "CIBLES",
+    "Objets que l'on cherche à atteindre",
+    0
+  ],
+  [
+    "CIGARE",
+    "Rouleau de feuilles de tabac",
+    0
+  ],
+  [
+    "CIMENT",
+    "Matière qui durcit et lie les matériaux de construction",
+    0
+  ],
+  [
+    "CINTRE",
+    "Objet sur lequel on suspend les vêtements",
+    0
+  ],
+  [
+    "CLIENT",
+    "Personne qui achète auprès d'un commerçant",
+    0
+  ],
+  [
+    "CLIQUE",
+    "Appuie sur le bouton d'une souris",
+    0
+  ],
+  [
+    "CLOCHE",
+    "Instrument métallique qui sonne",
+    0
+  ],
+  [
+    "CODAGE",
+    "Transformation en un code",
+    0
+  ],
+  [
+    "COFFRE",
+    "Récipient fermé ou partie d'une voiture",
+    0
+  ],
+  [
+    "COLERE",
+    "Émotion face à une contrariété",
+    0
+  ],
+  [
+    "COLLER",
+    "Faire adhérer avec une colle",
+    0
+  ],
+  [
+    "COMETE",
+    "Astre dont la queue est parfois visible",
+    0
+  ],
+  [
+    "COMMIS",
+    "Personne chargée d'un travail d'assistant",
+    0
+  ],
+  [
+    "COMMUN",
+    "Partagé par plusieurs personnes",
+    0
+  ],
+  [
+    "COMPAS",
+    "Instrument pour tracer des cercles",
+    0
+  ],
+  [
+    "CONFIE",
+    "Remet à quelqu'un en toute confiance",
+    0
+  ],
+  [
+    "CONGES",
+    "Périodes de repos autorisées",
+    0
+  ],
+  [
+    "CONSUL",
+    "Personne représentant un pays dans une ville étrangère",
+    0
+  ],
+  [
+    "CONTER",
+    "Raconter une histoire",
+    0
+  ],
+  [
+    "CONTRE",
+    "Opposé à",
+    0
+  ],
+  [
+    "COPAIN",
+    "Ami, familièrement",
+    0
+  ],
+  [
+    "COPIER",
+    "Reproduire un original",
+    0
+  ],
+  [
+    "CORDES",
+    "Liens épais et solides",
+    0
+  ],
+  [
+    "CORNES",
+    "Pointes dures sur la tête de certains animaux",
+    0
+  ],
+  [
+    "COSSES",
+    "Enveloppes de pois ou de haricots",
+    0
+  ],
+  [
+    "COTEAU",
+    "Petite pente d'une colline",
+    0
+  ],
+  [
+    "COTONS",
+    "Fibres textiles au pluriel",
+    0
+  ],
+  [
+    "COUCHE",
+    "Épaisseur de matière ou action de se mettre au lit",
+    0
+  ],
+  [
+    "COUDES",
+    "Articulations au milieu des bras",
+    0
+  ],
+  [
+    "COUDRE",
+    "Assembler avec du fil et une aiguille",
+    0
+  ],
+  [
+    "COULEE",
+    "Écoulement d'une matière",
+    0
+  ],
+  [
+    "COUPER",
+    "Séparer avec un outil tranchant",
+    0
+  ],
+  [
+    "COUPLE",
+    "Deux personnes unies par une relation",
+    0
+  ],
+  [
+    "COURIR",
+    "Se déplacer vite à pied",
+    0
+  ],
+  [
+    "COURBE",
+    "Ligne qui n'est pas droite",
+    0
+  ],
+  [
+    "COURSE",
+    "Déplacement rapide ou compétition",
+    0
+  ],
+  [
+    "COURTS",
+    "Contraire de longs",
+    0
+  ],
+  [
+    "COUSIN",
+    "Enfant de son oncle ou de sa tante",
+    0
+  ],
+  [
+    "COUTER",
+    "Avoir un prix",
+    0
+  ],
+  [
+    "CRABES",
+    "Animaux marins à pinces",
+    0
+  ],
+  [
+    "CRAIES",
+    "Bâtons qui servent à écrire au tableau",
+    0
+  ],
+  [
+    "CREDIT",
+    "Somme prêtée",
+    0
+  ],
+  [
+    "CREMES",
+    "Préparations onctueuses",
+    0
+  ],
+  [
+    "CRETES",
+    "Sommets de montagnes ou parties rouges sur la tête d'un coq",
+    0
+  ],
+  [
+    "CREUSE",
+    "Qui présente un vide à l'intérieur, féminin",
+    0
+  ],
+  [
+    "CREVER",
+    "Se dégonfler en cas de crevaison",
+    0
+  ],
+  [
+    "CRIER",
+    "Émettre un son fort",
+    0
+  ],
+  [
+    "CRIMES",
+    "Infractions très graves",
+    0
+  ],
+  [
+    "CROCHE",
+    "Qui a la forme d'un crochet",
+    0
+  ],
+  [
+    "CROIRE",
+    "Tenir pour vrai",
+    0
+  ],
+  [
+    "CROISE",
+    "Fait rencontrer deux trajectoires",
+    0
+  ],
+  [
+    "CROUTE",
+    "Partie dure à la surface du pain",
+    0
+  ],
+  [
+    "CUISSE",
+    "Partie de la jambe entre hanche et genou",
+    0
+  ],
+  [
+    "CUITES",
+    "Passées au four, féminin pluriel",
+    0
+  ],
+  [
+    "CUIVRE",
+    "Métal rougeâtre utilisé notamment dans les fils",
+    0
+  ],
+  [
+    "CYCLES",
+    "Suites d'étapes qui se répètent",
+    0
+  ],
+  [
+    "DALLES",
+    "Plaques plates couvrant un sol",
+    0
+  ],
+  [
+    "DANGER",
+    "Situation susceptible de causer un dommage",
+    0
+  ],
+  [
+    "DANSES",
+    "Mouvements pratiqués en musique",
+    0
+  ],
+  [
+    "DANSER",
+    "Bouger en rythme",
+    0
+  ],
+  [
+    "DATTES",
+    "Fruits du palmier dattier",
+    0
+  ],
+  [
+    "DEBOUT",
+    "Dans la position verticale sur ses pieds",
+    0
+  ],
+  [
+    "DEBRIS",
+    "Morceaux résultant d'une casse",
+    0
+  ],
+  [
+    "DECORS",
+    "Éléments qui aménagent une scène",
+    0
+  ],
+  [
+    "DEFAUT",
+    "Imperfection d'un objet",
+    0
+  ],
+  [
+    "DEFEND",
+    "Protège ou empêche de faire",
+    0
+  ],
+  [
+    "DEGATS",
+    "Dommages causés",
+    0
+  ],
+  [
+    "DEGRES",
+    "Unités de mesure notamment des angles ou de la température",
+    0
+  ],
+  [
+    "DELAIS",
+    "Temps accordés avant des échéances",
+    0
+  ],
+  [
+    "DELICE",
+    "Chose très agréable à manger",
+    0
+  ],
+  [
+    "DELITS",
+    "Infractions à la loi",
+    0
+  ],
+  [
+    "DEMAIN",
+    "Jour qui suit aujourd'hui",
+    0
+  ],
+  [
+    "DENSES",
+    "Très compactes, au féminin pluriel",
+    0
+  ],
+  [
+    "DEPART",
+    "Moment où l'on s'en va",
+    0
+  ],
+  [
+    "DEPOTS",
+    "Lieux où l'on entrepose des objets",
+    0
+  ],
+  [
+    "DESERT",
+    "Grande région très peu arrosée",
+    0
+  ],
+  [
+    "DESIRS",
+    "Envies fortes",
+    0
+  ],
+  [
+    "DESTIN",
+    "Ce qui serait écrit d'avance pour quelqu'un",
+    0
+  ],
+  [
+    "DETAIL",
+    "Petit élément d'un ensemble",
+    0
+  ],
+  [
+    "DETOUR",
+    "Trajet plus long pour contourner",
+    0
+  ],
+  [
+    "DEVANT",
+    "À l'avant de quelque chose",
+    0
+  ],
+  [
+    "DEVINE",
+    "Trouve une réponse sans la connaître avec certitude",
+    0
+  ],
+  [
+    "DEVOIR",
+    "Travail scolaire à faire",
+    0
+  ],
+  [
+    "DIABLE",
+    "Personnage maléfique de certains récits",
+    0
+  ],
+  [
+    "DICTEE",
+    "Exercice d'orthographe",
+    0
+  ],
+  [
+    "DIESES",
+    "Signes musicaux qui élèvent une note d'un demi-ton",
+    1
+  ],
+  [
+    "DIGUES",
+    "Constructions qui protègent des eaux",
+    0
+  ],
+  [
+    "DIRECT",
+    "Sans intermédiaire",
+    0
+  ],
+  [
+    "DISQUE",
+    "Objet plat et rond",
+    0
+  ],
+  [
+    "DIVISE",
+    "Sépare en plusieurs parties",
+    0
+  ],
+  [
+    "DOIGTS",
+    "Une main en a généralement cinq",
+    0
+  ],
+  [
+    "DONNER",
+    "Offrir quelque chose",
+    0
+  ],
+  [
+    "DORMIR",
+    "Être plongé dans le sommeil",
+    0
+  ],
+  [
+    "DOUCES",
+    "Pas rudes, féminin pluriel",
+    0
+  ],
+  [
+    "DOUTER",
+    "Manquer de certitude",
+    0
+  ],
+  [
+    "DRAGON",
+    "Créature imaginaire qui crache souvent du feu",
+    0
+  ],
+  [
+    "DRAMES",
+    "Événements très tristes",
+    0
+  ],
+  [
+    "DROITS",
+    "Prérogatives reconnues",
+    0
+  ],
+  [
+    "DROLES",
+    "Qui font rire",
+    0
+  ],
+  [
+    "DURANT",
+    "Pendant",
+    0
+  ],
+  [
+    "DUREES",
+    "Temps écoulés",
+    0
+  ],
+  [
+    "ECARTS",
+    "Différences entre deux valeurs",
+    0
+  ],
+  [
+    "ECHECS",
+    "Jeu de stratégie avec des rois et des reines",
+    0
+  ],
+  [
+    "ECLAIR",
+    "Lumière produite par la foudre",
+    0
+  ],
+  [
+    "ECLATE",
+    "Se brise sous un choc",
+    0
+  ],
+  [
+    "ECOLES",
+    "Lieux où l'on apprend",
+    0
+  ],
+  [
+    "ECOUTE",
+    "Prête attention aux paroles ou aux sons",
+    0
+  ],
+  [
+    "ECRANS",
+    "Surfaces où s'affichent des images",
+    0
+  ],
+  [
+    "ECRASE",
+    "Aplatit sous une pression",
+    0
+  ],
+  [
+    "ECRIRE",
+    "Tracer des mots",
+    0
+  ],
+  [
+    "ECRITS",
+    "Textes rédigés",
+    0
+  ],
+  [
+    "ECROUS",
+    "Objets métalliques qui se vissent sur des boulons",
+    1
+  ],
+  [
+    "EFFACE",
+    "Fait disparaître une inscription",
+    0
+  ],
+  [
+    "EFFETS",
+    "Résultats d'une cause",
+    0
+  ],
+  [
+    "EGALES",
+    "De même valeur, au féminin pluriel",
+    0
+  ],
+  [
+    "EGARES",
+    "Perdus, masculin pluriel",
+    0
+  ],
+  [
+    "EGOUTS",
+    "Conduits qui transportent des eaux usées",
+    0
+  ],
+  [
+    "ELEVES",
+    "Personnes qui suivent les cours d'une école",
+    0
+  ],
+  [
+    "EMAILS",
+    "Messages électroniques",
+    0
+  ],
+  [
+    "EMBOUT",
+    "Pièce située à l'extrémité d'un objet",
+    0
+  ],
+  [
+    "EMPLOI",
+    "Travail rémunéré",
+    0
+  ],
+  [
+    "ENCRES",
+    "Liquides utilisés pour écrire",
+    0
+  ],
+  [
+    "ENFERS",
+    "Lieux de supplice dans certaines croyances",
+    0
+  ],
+  [
+    "ENFLER",
+    "Augmenter de volume",
+    0
+  ],
+  [
+    "ENJEUX",
+    "Éléments que l'on risque ou peut gagner",
+    0
+  ],
+  [
+    "ENLEVE",
+    "Retire quelque chose",
+    0
+  ],
+  [
+    "ENNUIS",
+    "Problèmes ou soucis",
+    0
+  ],
+  [
+    "ENTIER",
+    "Complet, qui n'est pas divisé",
+    0
+  ],
+  [
+    "ENTREE",
+    "Accès à un lieu ou premier plat d'un repas",
+    0
+  ],
+  [
+    "ENTRER",
+    "Passer à l'intérieur d'un lieu",
+    0
+  ],
+  [
+    "ENVAHI",
+    "Occupé par une foule ou un grand nombre",
+    0
+  ],
+  [
+    "ENVIES",
+    "Désirs",
+    0
+  ],
+  [
+    "ENVOIE",
+    "Fait partir une lettre ou un colis",
+    0
+  ],
+  [
+    "ENVOLS",
+    "Départs dans les airs",
+    0
+  ],
+  [
+    "EPAULE",
+    "Partie du corps qui relie le bras au tronc",
+    0
+  ],
+  [
+    "EPICES",
+    "Ingrédients qui donnent du goût aux plats",
+    0
+  ],
+  [
+    "EPINES",
+    "Pointes d'une plante comme le rosier",
+    0
+  ],
+  [
+    "EPOUSE",
+    "Femme mariée",
+    0
+  ],
+  [
+    "EPUISE",
+    "Rend très fatigué",
+    0
+  ],
+  [
+    "EQUIPE",
+    "Groupe qui travaille ou joue ensemble",
+    0
+  ],
+  [
+    "ESPACE",
+    "Étendue entre deux objets",
+    0
+  ],
+  [
+    "ESPOIR",
+    "Attente positive pour l'avenir",
+    0
+  ],
+  [
+    "ESPRIT",
+    "Activité mentale ou façon de penser",
+    0
+  ],
+  [
+    "ESSAIS",
+    "Tentatives",
+    0
+  ],
+  [
+    "ESSORE",
+    "Retire l'eau d'un tissu en le pressant",
+    0
+  ],
+  [
+    "ESSUIE",
+    "Sèche une surface à l'aide d'un linge",
+    0
+  ],
+  [
+    "ETAGES",
+    "Niveaux d'un bâtiment",
+    0
+  ],
+  [
+    "ETANGS",
+    "Petites étendues d'eau",
+    0
+  ],
+  [
+    "ETAPES",
+    "Parties successives d'un parcours",
+    0
+  ],
+  [
+    "ETEINT",
+    "Qui ne produit plus de lumière",
+    0
+  ],
+  [
+    "ETONNE",
+    "Cause une surprise",
+    0
+  ],
+  [
+    "ETROIT",
+    "Contraire de large",
+    1
+  ],
+  [
+    "ETUDES",
+    "Travail accompli pour apprendre",
+    0
+  ],
+  [
+    "ETUVEE",
+    "Mode de cuisson, moins fréquent",
+    1
+  ],
+  [
+    "EXCUSE",
+    "Demande de pardon ou justification",
+    0
+  ],
+  [
+    "EXPORT",
+    "Vente vers l'étranger",
+    0
+  ],
+  [
+    "EXPOSE",
+    "Présentation d'un sujet",
+    0
+  ],
+  [
+    "FACILE",
+    "Contraire de difficile",
+    0
+  ],
+  [
+    "FAIBLE",
+    "Contraire de fort",
+    0
+  ],
+  [
+    "FAILLE",
+    "Fissure ou défaut",
+    0
+  ],
+  [
+    "FAITES",
+    "Vous réalisez",
+    0
+  ],
+  [
+    "FAMEUX",
+    "Très connu ou excellent",
+    0
+  ],
+  [
+    "FAUTES",
+    "Erreurs",
+    0
+  ],
+  [
+    "FAVEUR",
+    "Avantage donné à quelqu'un",
+    0
+  ],
+  [
+    "FEMMES",
+    "Personnes adultes de genre féminin",
+    0
+  ],
+  [
+    "FERMEE",
+    "Qui n'est pas ouverte, féminin",
+    0
+  ],
+  [
+    "FERMER",
+    "Mettre en position fermée",
+    0
+  ],
+  [
+    "FIBRES",
+    "Petits filaments composant certaines matières",
+    0
+  ],
+  [
+    "FICHES",
+    "Petits documents contenant des informations",
+    0
+  ],
+  [
+    "FIGUES",
+    "Fruits du figuier",
+    0
+  ],
+  [
+    "FIGURE",
+    "Visage ou représentation dans un dessin",
+    0
+  ],
+  [
+    "FILMER",
+    "Enregistrer une vidéo",
+    0
+  ],
+  [
+    "FINALE",
+    "Dernière épreuve d'une compétition",
+    0
+  ],
+  [
+    "FISCAL",
+    "Relatif aux impôts",
+    1
+  ],
+  [
+    "FIXEES",
+    "Attachées solidement, féminin pluriel",
+    0
+  ],
+  [
+    "FLAMME",
+    "Partie lumineuse et chaude d'un feu",
+    0
+  ],
+  [
+    "FLEURS",
+    "Parties colorées de certaines plantes",
+    0
+  ],
+  [
+    "FLIPPE",
+    "A peur, familièrement",
+    0
+  ],
+  [
+    "FLOCON",
+    "Petit amas de neige qui tombe du ciel",
+    0
+  ],
+  [
+    "FLOTTE",
+    "Reste à la surface de l'eau",
+    0
+  ],
+  [
+    "FLUTES",
+    "Instruments à vent",
+    0
+  ],
+  [
+    "FOIRES",
+    "Grandes manifestations commerciales ou fêtes",
+    0
+  ],
+  [
+    "FOLLES",
+    "Qui ont perdu la raison, féminin pluriel",
+    0
+  ],
+  [
+    "FONCEE",
+    "De couleur sombre, féminin",
+    0
+  ],
+  [
+    "FONCER",
+    "Aller très vite",
+    0
+  ],
+  [
+    "FONDRE",
+    "Passer de l'état solide à l'état liquide",
+    0
+  ],
+  [
+    "FORCES",
+    "Puissances physiques",
+    0
+  ],
+  [
+    "FORMES",
+    "Aspects visibles d'objets",
+    0
+  ],
+  [
+    "FORTES",
+    "Contraire de faibles, féminin pluriel",
+    0
+  ],
+  [
+    "FOSSES",
+    "Grands trous creusés dans le sol",
+    0
+  ],
+  [
+    "FRANCS",
+    "Anciennes unités monétaires françaises",
+    0
+  ],
+  [
+    "FRAPPE",
+    "Donne un coup",
+    0
+  ],
+  [
+    "FREINS",
+    "Dispositifs qui ralentissent un véhicule",
+    0
+  ],
+  [
+    "FRERES",
+    "Garçons ayant les mêmes parents",
+    0
+  ],
+  [
+    "FRITES",
+    "Bâtonnets de pommes de terre frits",
+    0
+  ],
+  [
+    "FROIDS",
+    "Pas chauds, masculin pluriel",
+    0
+  ],
+  [
+    "FRUITS",
+    "Aliments comme les pommes ou les poires",
+    0
+  ],
+  [
+    "FUMEES",
+    "Gaz visibles issus notamment d'un feu",
+    0
+  ],
+  [
+    "FUREUR",
+    "Colère très intense",
+    0
+  ],
+  [
+    "FUSEES",
+    "Véhicules propulsés vers l'espace",
+    0
+  ],
+  [
+    "GAGNER",
+    "Remporter une victoire",
+    0
+  ],
+  [
+    "GALERE",
+    "Grande difficulté, familièrement",
+    0
+  ],
+  [
+    "GALOPE",
+    "Court très vite, pour un cheval",
+    0
+  ],
+  [
+    "GAMMES",
+    "Suites de notes musicales",
+    0
+  ],
+  [
+    "GARAGE",
+    "Lieu où l'on range ou répare une voiture",
+    0
+  ],
+  [
+    "GARCON",
+    "Enfant ou jeune personne de genre masculin",
+    0
+  ],
+  [
+    "GARDER",
+    "Conserver ou surveiller",
+    0
+  ],
+  [
+    "GAUCHE",
+    "Contraire de droite",
+    0
+  ],
+  [
+    "GAZONS",
+    "Étendues d'herbe courte",
+    0
+  ],
+  [
+    "GENOUX",
+    "Articulations au milieu des jambes",
+    0
+  ],
+  [
+    "GENTIL",
+    "Aimable",
+    0
+  ],
+  [
+    "GESTES",
+    "Mouvements effectués avec le corps",
+    0
+  ],
+  [
+    "GILETS",
+    "Vêtements sans manches ou en maille",
+    0
+  ],
+  [
+    "GLACES",
+    "Desserts froids ou surfaces gelées",
+    0
+  ],
+  [
+    "GLACER",
+    "Rendre très froid ou geler",
+    0
+  ],
+  [
+    "GORGEE",
+    "Quantité de boisson avalée d'une fois",
+    0
+  ],
+  [
+    "GOUTER",
+    "Manger un petit repas l'après-midi",
+    0
+  ],
+  [
+    "GRAINS",
+    "Petites particules ou graines de céréale",
+    0
+  ],
+  [
+    "GRANDS",
+    "Contraire de petits",
+    0
+  ],
+  [
+    "GRANGE",
+    "Bâtiment pour stocker des produits agricoles",
+    0
+  ],
+  [
+    "GRATTE",
+    "Frotte avec les ongles ou une surface rugueuse",
+    0
+  ],
+  [
+    "GRAVES",
+    "Sérieux ou de fréquence basse, au pluriel",
+    0
+  ],
+  [
+    "GRELES",
+    "Précipitations sous forme de petits morceaux de glace",
+    0
+  ],
+  [
+    "GRILLE",
+    "Réseau de barres ou de cases",
+    0
+  ],
+  [
+    "GROSSE",
+    "Contraire de petite",
+    0
+  ],
+  [
+    "GROUPE",
+    "Ensemble de plusieurs éléments ou personnes",
+    0
+  ],
+  [
+    "GUEPES",
+    "Insectes jaunes et noirs qui piquent parfois",
+    0
+  ],
+  [
+    "GUEULE",
+    "Bouche d'un animal, familièrement",
+    0
+  ],
+  [
+    "GUIDER",
+    "Montrer le chemin",
+    0
+  ],
+  [
+    "AM",
+    "Radio à modulation d'amplitude",
+    1
+  ],
+  [
+    "AV",
+    "Abréviation d'avenue",
+    1
+  ],
+  [
+    "BP",
+    "Boîte postale, en abrégé",
+    1
+  ],
+  [
+    "HP",
+    "Haut-parleur, en abrégé",
+    1
+  ],
+  [
+    "MC",
+    "Maître de cérémonie, en abrégé",
+    1
+  ],
+  [
+    "RN",
+    "Route nationale, en abrégé",
+    1
+  ],
+  [
+    "RD",
+    "Route départementale, en abrégé",
+    1
+  ],
+  [
+    "RU",
+    "Restaurant universitaire, en abrégé",
+    1
+  ],
+  [
+    "OT",
+    "Office de tourisme, en abrégé",
+    1
+  ],
+  [
+    "SD",
+    "Définition standard d'une vidéo, en abrégé",
+    1
+  ],
+  [
+    "VS",
+    "Contre, dans un duel (en abrégé)",
+    1
+  ],
+  [
+    "UK",
+    "Royaume-Uni, en anglais abrégé",
+    1
+  ],
+  [
+    "US",
+    "États-Unis, en anglais abrégé",
+    1
+  ],
+  [
+    "GO",
+    "Allez ! en anglais",
+    1
+  ],
+  [
+    "NO",
+    "Non, en anglais",
+    1
+  ],
+  [
+    "HI",
+    "Salut en anglais",
+    1
+  ],
+  [
+    "GIF",
+    "Format d'image animée",
+    0
+  ],
+  [
+    "BIC",
+    "Marque très connue de stylos à bille",
+    0
+  ],
+  [
+    "AERE",
+    "Ventilé avec de l'air frais",
+    1
+  ],
+  [
+    "AGIS",
+    "Tu accomplis une action",
+    1
+  ],
+  [
+    "AIDA",
+    "Porta assistance",
+    1
+  ],
+  [
+    "AIES",
+    "Il faut que tu ... confiance",
+    1
+  ],
+  [
+    "AIMA",
+    "Éprouva de l'affection",
+    1
+  ],
+  [
+    "AIRE",
+    "Surface d'un espace",
+    0
+  ],
+  [
+    "ANES",
+    "Animaux de ferme aux longues oreilles",
+    0
+  ],
+  [
+    "AXER",
+    "Orienter vers un but",
+    1
+  ],
+  [
+    "BUES",
+    "Avalées, pour des boissons",
+    1
+  ],
+  [
+    "BUTE",
+    "Rencontre un obstacle",
+    0
+  ],
+  [
+    "CARS",
+    "Véhicules pour le transport de groupes",
+    0
+  ],
+  [
+    "CITA",
+    "Mentionna un auteur",
+    1
+  ],
+  [
+    "CLES",
+    "Petits objets pour ouvrir des serrures",
+    0
+  ],
+  [
+    "COLA",
+    "Boisson gazeuse généralement brune",
+    0
+  ],
+  [
+    "CREA",
+    "Inventa quelque chose",
+    1
+  ],
+  [
+    "CUIS",
+    "Je prépare un repas à la chaleur",
+    1
+  ],
+  [
+    "DARD",
+    "Pointe qui permet à une guêpe de piquer",
+    1
+  ],
+  [
+    "DIME",
+    "Ancien impôt représentant un dixième",
+    1
+  ],
+  [
+    "DITS",
+    "Prononcés à voix haute",
+    1
+  ],
+  [
+    "DORE",
+    "De couleur or",
+    0
+  ],
+  [
+    "DORS",
+    "Tu es dans le sommeil",
+    0
+  ],
+  [
+    "DUES",
+    "Qui doivent être payées, au féminin pluriel",
+    0
+  ],
+  [
+    "DUOS",
+    "Groupes composés de deux personnes",
+    0
+  ],
+  [
+    "ELUS",
+    "Choisis par un vote, masculin pluriel",
+    1
+  ],
+  [
+    "EMUE",
+    "Touchée par une émotion",
+    1
+  ],
+  [
+    "EMUS",
+    "Touchés par une émotion, masculin pluriel",
+    1
+  ],
+  [
+    "ETES",
+    "Vous ... prêts à partir",
+    0
+  ],
+  [
+    "EUES",
+    "Obtenues, participe passé d'avoir",
+    1
+  ],
+  [
+    "EXES",
+    "Anciens amoureux ou anciennes amoureuses",
+    1
+  ],
+  [
+    "FAIS",
+    "Tu réalises une action",
+    0
+  ],
+  [
+    "FANE",
+    "Perd sa fraîcheur, comme une fleur",
+    0
+  ],
+  [
+    "FANS",
+    "Admirateurs passionnés au pluriel",
+    0
+  ],
+  [
+    "FARD",
+    "Produit de maquillage",
+    1
+  ],
+  [
+    "FELE",
+    "Fissuré sans être entièrement brisé",
+    1
+  ],
+  [
+    "FEND",
+    "Ouvre une fente",
+    1
+  ],
+  [
+    "FERS",
+    "Objets en métal, au pluriel",
+    0
+  ],
+  [
+    "FIGE",
+    "Immobilise",
+    1
+  ],
+  [
+    "FLOP",
+    "Échec d'un spectacle ou d'un projet",
+    0
+  ],
+  [
+    "FOUS",
+    "Personnes déraisonnables, masculin pluriel",
+    0
+  ],
+  [
+    "GALE",
+    "Maladie de peau contagieuse",
+    0
+  ],
+  [
+    "GELS",
+    "Produits gélatineux ou périodes de froid",
+    0
+  ],
+  [
+    "GENS",
+    "Ensemble de personnes",
+    0
+  ],
+  [
+    "GITE",
+    "Hébergement loué pour un séjour",
+    0
+  ],
+  [
+    "GRUE",
+    "Machine qui soulève de lourdes charges",
+    0
+  ],
+  [
+    "HALO",
+    "Cercle de lumière autour d'un objet",
+    1
+  ],
+  [
+    "HORS",
+    "À l'extérieur de",
+    1
+  ],
+  [
+    "HUER",
+    "Protester avec des cris",
+    1
+  ],
+  [
+    "HUME",
+    "Respire une odeur",
+    1
+  ],
+  [
+    "IDEM",
+    "La même chose",
+    0
+  ],
+  [
+    "INDE",
+    "Pays dont la capitale est New Delhi",
+    0
+  ],
+  [
+    "INNE",
+    "Présent dès la naissance",
+    1
+  ],
+  [
+    "JEEP",
+    "Véhicule tout-terrain",
+    0
+  ],
+  [
+    "LAVA",
+    "Nettoya à l'eau, au passé simple",
+    0
+  ],
+  [
+    "LEST",
+    "Poids qui permet de stabiliser un objet",
+    1
+  ],
+  [
+    "LIES",
+    "Attachés ensemble",
+    1
+  ],
+  [
+    "LISE",
+    "Il faut qu'elle ... son livre",
+    1
+  ],
+  [
+    "LOTO",
+    "Jeu de hasard où l'on tire des numéros",
+    0
+  ],
+  [
+    "MALI",
+    "Pays d'Afrique occidentale dont la capitale est Bamako",
+    1
+  ],
+  [
+    "MIMA",
+    "Fit des gestes sans parler",
+    1
+  ],
+  [
+    "MURE",
+    "Arrivée à maturité, féminin",
+    1
+  ],
+  [
+    "MUSE",
+    "Personne inspirant un artiste",
+    0
+  ],
+  [
+    "NANO",
+    "Préfixe désignant un milliardième",
+    1
+  ],
+  [
+    "NIEE",
+    "Contestée comme vraie, au féminin",
+    1
+  ],
+  [
+    "NIES",
+    "Tu refuses de reconnaître un fait",
+    1
+  ],
+  [
+    "NOUE",
+    "Attache avec un nœud",
+    1
+  ],
+  [
+    "NUEE",
+    "Grand rassemblement d'animaux volants ou d'autres éléments",
+    0
+  ],
+  [
+    "NUES",
+    "Sans vêtements, féminin pluriel",
+    1
+  ],
+  [
+    "ORDO",
+    "Ordonnance, familièrement",
+    1
+  ],
+  [
+    "ORNE",
+    "Décore",
+    0
+  ],
+  [
+    "OSES",
+    "Tu fais preuve de courage",
+    0
+  ],
+  [
+    "OTEE",
+    "Enlevée, au féminin",
+    1
+  ],
+  [
+    "OUPS",
+    "Interjection après une petite maladresse",
+    1
+  ],
+  [
+    "PALE",
+    "Sans beaucoup de couleur",
+    0
+  ],
+  [
+    "PAPI",
+    "Grand-père, familièrement",
+    0
+  ],
+  [
+    "PAYS",
+    "Territoire politique et géographique",
+    0
+  ],
+  [
+    "PEPE",
+    "Grand-père, en langage familier",
+    0
+  ],
+  [
+    "PESE",
+    "A une certaine masse",
+    0
+  ],
+  [
+    "PEUX",
+    "Tu as la possibilité de le faire",
+    0
+  ],
+  [
+    "PICS",
+    "Sommets pointus",
+    0
+  ],
+  [
+    "PIGE",
+    "Comprend, familièrement",
+    0
+  ],
+  [
+    "PUMA",
+    "Félin d'Amérique",
+    0
+  ],
+  [
+    "QUOI",
+    "Mot utilisé pour demander de quelle chose il s'agit",
+    0
+  ],
+  [
+    "RAGE",
+    "Grande colère",
+    0
+  ],
+  [
+    "RAME",
+    "Objet qui sert à faire avancer une barque",
+    0
+  ],
+  [
+    "RASE",
+    "Coupe au ras de la peau",
+    0
+  ],
+  [
+    "REEL",
+    "Qui existe véritablement",
+    0
+  ],
+  [
+    "REVA",
+    "Fit un rêve",
+    0
+  ],
+  [
+    "RIES",
+    "Il faut que tu exprimes ton amusement",
+    1
+  ],
+  [
+    "ROTI",
+    "Cuit au four",
+    0
+  ],
+  [
+    "ROTS",
+    "Gaz expulsés par la bouche",
+    0
+  ],
+  [
+    "RUSE",
+    "Astuce pour tromper",
+    0
+  ],
+  [
+    "SALI",
+    "Rendu sale",
+    0
+  ],
+  [
+    "SCIE",
+    "Outil muni de dents pour couper",
+    0
+  ],
+  [
+    "SECS",
+    "Privés d'humidité, masculin pluriel",
+    0
+  ],
+  [
+    "SELS",
+    "Plusieurs composés salins",
+    0
+  ],
+  [
+    "SERS",
+    "Tu donnes à table",
+    0
+  ],
+  [
+    "SIEN",
+    "Ce qui lui appartient",
+    0
+  ],
+  [
+    "TACO",
+    "Spécialité notamment mexicaine préparée avec une tortilla",
+    0
+  ],
+  [
+    "TAGS",
+    "Mots-clés ou inscriptions peintes",
+    0
+  ],
+  [
+    "TANK",
+    "Char, en anglais",
+    0
+  ],
+  [
+    "TAUX",
+    "Proportion exprimée notamment en pourcentage",
+    0
+  ],
+  [
+    "THYM",
+    "Plante aromatique",
+    0
+  ],
+  [
+    "TOCS",
+    "Rituels répétitifs, familièrement",
+    0
+  ],
+  [
+    "TOGE",
+    "Vêtement porté notamment dans la Rome ancienne",
+    0
+  ],
+  [
+    "TOND",
+    "Coupe l'herbe de la pelouse",
+    0
+  ],
+  [
+    "TRES",
+    "Fortement ou beaucoup",
+    0
+  ],
+  [
+    "TUNE",
+    "Argent, familièrement",
+    0
+  ],
+  [
+    "UNIE",
+    "Sans motifs, au féminin",
+    0
+  ],
+  [
+    "UNIS",
+    "Ensemble et solidaires",
+    0
+  ],
+  [
+    "URNE",
+    "Boîte où l'on dépose un bulletin de vote",
+    0
+  ],
+  [
+    "USEE",
+    "Abîmée à force d'usage, féminin",
+    1
+  ],
+  [
+    "USER",
+    "Abîmer progressivement",
+    0
+  ],
+  [
+    "USES",
+    "Abîmés à force d'utilisation",
+    1
+  ],
+  [
+    "VAIN",
+    "Inutile,",
+    0
+  ],
+  [
+    "VAIS",
+    "Je me rends quelque part",
+    0
+  ],
+  [
+    "VAUT",
+    "A pour valeur",
+    0
+  ],
+  [
+    "VELU",
+    "Couvert de poils",
+    0
+  ],
+  [
+    "VETU",
+    "Habillé",
+    1
+  ],
+  [
+    "VEUF",
+    "Homme dont le conjoint est décédé",
+    0
+  ],
+  [
+    "VINS",
+    "Boissons obtenues par fermentation du raisin",
+    0
+  ],
+  [
+    "VUES",
+    "Paysages aperçus",
+    0
+  ],
+  [
+    "YVES",
+    "Prénom masculin",
+    0
   ]
 ]
